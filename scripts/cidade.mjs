@@ -7,7 +7,7 @@
 //   lugares/<cidade>.json             só os lugares, sem processos: é o que o site público usa (modo ao vivo)
 //   lugares/cidades.json              índice das cidades cobertas, para o app achar a cidade pela posição
 
-import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { converterProcesso, maisRecentes } from "../js/dados/converter.js";
 import { tribunaisDaUf, nomeDeEmpresaSeguro } from "../js/dados/djen.js";
 
@@ -93,21 +93,27 @@ await writeFile(`dados-reais/cidade-${slug}.json`, JSON.stringify(empresas));
 // busca no DJEN é pelo nome; a ficha não a mostra quando é nome de pessoa (decisão de privacidade "A").
 const lugares = empresas.map(({ processos, totalProcessos, consultado, ...e }) => e);
 await mkdir("lugares", { recursive: true });
-await writeFile(`lugares/${slug}.json`, JSON.stringify(lugares));
-
-// Índice: centro e raio de cada cidade (até o lugar mais longe do centro, com folga de 1 km).
-const centro = { lat: lugares.reduce((s, e) => s + e.lat, 0) / lugares.length, lng: lugares.reduce((s, e) => s + e.lng, 0) / lugares.length };
-const kx = 111320 * Math.cos((centro.lat * Math.PI) / 180);
-const raio = Math.round(Math.max(...lugares.map((e) => Math.hypot((e.lng - centro.lng) * kx, (e.lat - centro.lat) * 110540))) + 1000);
 const arqIndice = "lugares/cidades.json";
 const indice = (await readFile(arqIndice, "utf8").then(JSON.parse, () => [])).filter((c) => c.slug !== slug);
-indice.push({ slug, nome: NOME, uf: UF, lat: +centro.lat.toFixed(5), lng: +centro.lng.toFixed(5), raio, lugares: lugares.length, revisada });
+// Cidade sem nenhum lugar (comum no RS inteiro: cidade pequena sem ligação de confiança alta) não entra
+// no índice: centro e raio sairiam NaN, e o app mostraria um mapa vazio em vez da tela de cobertura.
+if (!lugares.length) {
+  await rm(`lugares/${slug}.json`, { force: true });
+  console.log(`${NOME}: nenhum lugar publicável; fica fora do índice.`);
+} else {
+  await writeFile(`lugares/${slug}.json`, JSON.stringify(lugares));
+  // Índice: centro e raio de cada cidade (até o lugar mais longe do centro, com folga de 1 km).
+  const centro = { lat: lugares.reduce((s, e) => s + e.lat, 0) / lugares.length, lng: lugares.reduce((s, e) => s + e.lng, 0) / lugares.length };
+  const kx = 111320 * Math.cos((centro.lat * Math.PI) / 180);
+  const raio = Math.round(Math.max(...lugares.map((e) => Math.hypot((e.lng - centro.lng) * kx, (e.lat - centro.lat) * 110540))) + 1000);
+  indice.push({ slug, nome: NOME, uf: UF, lat: +centro.lat.toFixed(5), lng: +centro.lng.toFixed(5), raio, lugares: lugares.length, revisada });
+  console.log(`${NOME}: ${revisada ? "revisada" : "sem revisão, só ligações de confiança alta"}; lugares/${slug}.json com ${lugares.length} lugares (raio ${(raio / 1000).toFixed(1)} km).`);
+}
 indice.sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
 // Só fica no índice quem tem arquivo (uma cidade apagada à mão some daqui também).
-const existem = new Set((await readdir("lugares")).map((f) => f.replace(/\.json$/, "")));
+const existem = new Set((await readdir("lugares")).filter((f) => f !== "cidades.json").map((f) => f.replace(/\.json$/, "")));
 await writeFile(arqIndice, JSON.stringify(indice.filter((c) => existem.has(c.slug)), null, 1));
 const total = empresas.reduce((s, e) => s + e.processos.length, 0);
 const porCat = empresas.flatMap((e) => e.processos).reduce((a, p) => ((a[p.categoria] = (a[p.categoria] || 0) + 1), a), {});
 if (comNomeDePessoa) console.log(`${comNomeDePessoa} consultório(s)/escritório(s) com nome de pessoa ficaram fora do mapa.`);
-console.log(`${NOME}: ${revisada ? "revisada" : "sem revisão, só ligações de confiança alta"}; lugares/${slug}.json com ${lugares.length} lugares (raio ${(raio / 1000).toFixed(1)} km).`);
 console.log(`${empresas.length} lugares no mapa, ${total} processos (${JSON.stringify(porCat)}); ${semConsulta} lugares ainda sem consulta (vão para o mapa e podem ser buscados ao vivo).`);
