@@ -8,7 +8,7 @@
   --linha: rgba(160, 190, 230, 0.13);
   --texto: #e8edf4;
   --texto-2: #9fb0c6;
-  --texto-3: #6c7f98;
+  --texto-3: #8193ab;   /* 5,6:1 sobre o painel escuro (era 4,3:1) */
   --sombra: 0 10px 30px -14px rgba(0, 0, 0, 0.6);
   --vinheta: rgba(6, 12, 22, 0.55);
 
@@ -39,7 +39,7 @@
   --linha: rgba(15, 23, 42, 0.1);
   --texto: #0f172a;
   --texto-2: #475569;
-  --texto-3: #7a8699;
+  --texto-3: #5e6a7d;   /* 5,5:1 sobre branco (era 3,7:1) */
   --sombra: 0 10px 30px -16px rgba(15, 23, 42, 0.35);
   --vinheta: rgba(200, 210, 225, 0.35);
 
@@ -48,7 +48,7 @@
   --tributario: #7253e0;
   --civel: #1e9a6b;
   --sem: #9aa6b6;
-  --ativo: #15905f;
+  --ativo: #0f7a50;   /* 5,4:1 sobre branco (era 4,0:1) */
 
   color-scheme: light;
 }
@@ -317,6 +317,9 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
 .proc-botao:hover { background: var(--superficie-hover); }
 .proc-topo { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--texto-2); }
 .proc-tipo { color: var(--cor); font-weight: 600; }
+/* No tema claro, as cores de categoria são claras demais para texto (o amarelo dava 2,9:1): o texto usa
+   a mesma cor escurecida (6:1 ou mais). Pinos e tarjas continuam com a cor cheia. */
+:root[data-tema="claro"] .proc-tipo { color: color-mix(in srgb, var(--cor) 62%, #000); }
 .proc-assunto { margin-top: 2px; font-weight: 500; font-size: 14.5px; line-height: 1.35; }
 .status { white-space: nowrap; }
 .status::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 6px; vertical-align: middle; background: currentColor; }
