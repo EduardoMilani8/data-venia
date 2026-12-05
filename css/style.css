@@ -250,6 +250,7 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
 }
 .gaveta.aberta { transform: none; }
 .gaveta-alca { display: none; }
+.gaveta.arrastando { transition: none; }
 .gaveta-fechar {
   position: sticky; top: 14px; float: right; margin: 14px 14px 0 0; z-index: 2;
   width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--linha);
@@ -434,11 +435,22 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
 @media (max-width: 720px) {
   .resumo { top: auto; bottom: 128px; right: 16px; padding: 9px 13px; gap: 14px; }
   .resumo .num { font-size: 19px; }
+  /* Folha de baixo: abre na metade (a loja tocada continua à vista em cima) e expande pela alça. */
   .gaveta {
-    top: auto; left: 0; right: 0; bottom: 0; width: 100%; max-height: 80vh;
+    top: auto; left: 0; right: 0; bottom: 0; width: 100%; height: 58vh; height: 58dvh;
     border-radius: 22px 22px 0 0; transform: translateY(105%);
+    transition: transform 520ms var(--ease), height 380ms var(--ease);
   }
-  .gaveta-alca { display: block; width: 40px; height: 4px; border-radius: 9px; background: var(--linha); margin: 9px auto 0; }
+  .gaveta.cheia { height: 92vh; height: 92dvh; }
+  .gaveta-alca {
+    display: block; position: sticky; top: 0; z-index: 3; width: 100%; height: 26px; margin: 0;
+    border: 0; background: var(--painel-forte); cursor: grab; touch-action: none;
+  }
+  .gaveta-alca::before {
+    content: ""; display: block; width: 44px; height: 5px; border-radius: 9px; margin: 0 auto;
+    background: var(--texto-3); opacity: 0.6;
+  }
+  .gaveta-fechar { top: 30px; margin-top: 4px; }
   .filtros-linha, .filtros-acoes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .selo-demo { top: 146px; bottom: auto; right: 16px; }
   body.com-aviso-local .selo-demo { display: none; }

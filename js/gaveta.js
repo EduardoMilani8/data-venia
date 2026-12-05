@@ -48,9 +48,46 @@ const MOVIMENTOS_VISIVEIS = 3;
 export const gavetaAberta = () => gaveta.classList.contains("aberta");
 
 export function fecharGaveta() {
-  gaveta.classList.remove("aberta");
+  gaveta.classList.remove("aberta", "cheia");
+  gaveta.style.transform = "";
   gaveta.setAttribute("aria-hidden", "true");
 }
+
+// ---------- Alça (celular): a ficha abre na metade da tela; arrastar para cima expande, para baixo
+// recolhe ou fecha. Tocar na alça alterna entre metade e tela cheia (vale também pelo teclado).
+const alca = document.getElementById("gaveta-alca");
+const ehFolha = () => matchMedia("(max-width: 720px)").matches;
+function cheia(sim) {
+  gaveta.classList.toggle("cheia", sim);
+  alca.setAttribute("aria-label", sim ? "Recolher a ficha" : "Expandir a ficha");
+}
+alca.addEventListener("click", () => { if (!arrastou) cheia(!gaveta.classList.contains("cheia")); });
+let inicio = null, arrastou = false;
+alca.addEventListener("pointerdown", (ev) => {
+  if (!ehFolha()) return;
+  inicio = ev.clientY; arrastou = false;
+  alca.setPointerCapture(ev.pointerId);
+  gaveta.classList.add("arrastando");
+});
+alca.addEventListener("pointermove", (ev) => {
+  if (inicio == null) return;
+  const dy = ev.clientY - inicio;
+  if (Math.abs(dy) > 6) arrastou = true;
+  if (dy > 0) gaveta.style.transform = `translateY(${dy}px)`;   // só acompanha o dedo para baixo
+});
+const soltar = (ev) => {
+  if (inicio == null) return;
+  const dy = ev.clientY - inicio;
+  inicio = null;
+  gaveta.classList.remove("arrastando");
+  gaveta.style.transform = "";
+  if (!arrastou) return;
+  if (dy < -40) cheia(true);
+  else if (dy > 70) gaveta.classList.contains("cheia") ? cheia(false) : aoFechar?.();
+  setTimeout(() => (arrastou = false), 0);
+};
+alca.addEventListener("pointerup", soltar);
+alca.addEventListener("pointercancel", soltar);
 
 // "COMERCIAL ZAFFARI LTDA" → "Comercial Zaffari Ltda" (siglas curtas como S/A ficam em maiúsculas).
 const nomeBonito = (s) => s.toLowerCase().replace(/(^|[\s/.-])(\p{L})/gu, (_, a, l) => a + l.toUpperCase())

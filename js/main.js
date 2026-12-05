@@ -467,8 +467,10 @@ function selecionar(eid) {
   abrirSelecionada();
   document.body.classList.add("gaveta-aberta");
 
+  // Celular: a loja fica no meio da faixa entre a busca (em cima) e a ficha (que abre em 58% da tela).
+  const topoLivre = document.querySelector(".topbar")?.getBoundingClientRect().bottom ?? 0;
   const padding = celular()
-    ? { top: 40, bottom: innerHeight * 0.55, left: 20, right: 20 }
+    ? { top: topoLivre + 8, bottom: innerHeight * 0.58 + 8, left: 20, right: 20 }
     : { top: 60, bottom: 60, left: 60, right: 460 };
   map.flyTo({
     center: [emp.lng, emp.lat], zoom: Math.max(map.getZoom(), 17.2), pitch: 62,
