@@ -16,6 +16,15 @@ const VALIDADE_MS = 24 * 3600 * 1000;
 const PAUSA_LIMITE_S = 15;           // espera quando o DJEN responde 429; o cabeçalho de reset não é exposto ao navegador
 const TENTATIVAS = 6;
 const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
+// Um pedido que não responde nunca seguraria a gaveta girando e a varredura parada para sempre.
+// A busca fria do DJEN leva ~15 s; passou disso com folga, conta como falha de rede e tenta de novo.
+const PRAZO_PEDIDO_MS = 25_000;
+function sinalComPrazo(ms) {
+  if (typeof AbortSignal.timeout === "function") return AbortSignal.timeout(ms);
+  const c = new AbortController();
+  setTimeout(() => c.abort(), ms);
+  return c.signal;
+}
 
 // ---------- Orçamento de pedidos ----------
 // Janela deslizante de 60 s. O clique pode usar quase tudo (19 de 20); a varredura só até 10, e
@@ -48,7 +57,7 @@ function criarPedir(busca) {
       const aoAviso = (t) => busca.aoAviso?.(t);
       await aguardarVez(busca, aoAviso);
       let r;
-      try { r = await fetch(url, { headers: { Accept: "application/json" } }); }
+      try { r = await fetch(url, { headers: { Accept: "application/json" }, signal: sinalComPrazo(PRAZO_PEDIDO_MS) }); }
       catch { if (tentativa >= TENTATIVAS) throw new Error("Sem conexão com o DJEN."); await espera(2000 * tentativa); continue; }
       if (r.ok) return r.json();
       if ((r.status === 429 || r.status >= 500) && tentativa < TENTATIVAS) {
