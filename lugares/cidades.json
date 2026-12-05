@@ -1,5 +1,2035 @@
 [
  {
+  "slug": "acegua",
+  "nome": "Aceguá",
+  "uf": "RS",
+  "lat": -31.87154,
+  "lng": -54.15972,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "agua-santa",
+  "nome": "Água Santa",
+  "uf": "RS",
+  "lat": -28.17727,
+  "lng": -52.03496,
+  "raio": 1139,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "agudo",
+  "nome": "Agudo",
+  "uf": "RS",
+  "lat": -29.64891,
+  "lng": -53.25011,
+  "raio": 8449,
+  "lugares": 18,
+  "revisada": false
+ },
+ {
+  "slug": "ajuricaba",
+  "nome": "Ajuricaba",
+  "uf": "RS",
+  "lat": -28.24076,
+  "lng": -53.76506,
+  "raio": 1584,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "alecrim",
+  "nome": "Alecrim",
+  "uf": "RS",
+  "lat": -27.658,
+  "lng": -54.76491,
+  "raio": 1303,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "alegrete",
+  "nome": "Alegrete",
+  "uf": "RS",
+  "lat": -29.78706,
+  "lng": -55.78676,
+  "raio": 3933,
+  "lugares": 30,
+  "revisada": false
+ },
+ {
+  "slug": "almirante-tamandare-do-sul",
+  "nome": "Almirante Tamandaré do Sul",
+  "uf": "RS",
+  "lat": -28.12148,
+  "lng": -52.85099,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "alto-alegre",
+  "nome": "Alto Alegre",
+  "uf": "RS",
+  "lat": -28.77648,
+  "lng": -52.98935,
+  "raio": 1703,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "alto-feliz",
+  "nome": "Alto Feliz",
+  "uf": "RS",
+  "lat": -29.37711,
+  "lng": -51.31383,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "alvorada",
+  "nome": "Alvorada",
+  "uf": "RS",
+  "lat": -30.004,
+  "lng": -51.07407,
+  "raio": 4444,
+  "lugares": 132,
+  "revisada": false
+ },
+ {
+  "slug": "amaral-ferrador",
+  "nome": "Amaral Ferrador",
+  "uf": "RS",
+  "lat": -30.87672,
+  "lng": -52.25328,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "ametista-do-sul",
+  "nome": "Ametista do Sul",
+  "uf": "RS",
+  "lat": -27.36413,
+  "lng": -53.18483,
+  "raio": 2433,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "anta-gorda",
+  "nome": "Anta Gorda",
+  "uf": "RS",
+  "lat": -28.9726,
+  "lng": -52.00499,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "antonio-prado",
+  "nome": "Antônio Prado",
+  "uf": "RS",
+  "lat": -28.85979,
+  "lng": -51.27992,
+  "raio": 14429,
+  "lugares": 28,
+  "revisada": false
+ },
+ {
+  "slug": "ararica",
+  "nome": "Araricá",
+  "uf": "RS",
+  "lat": -29.62436,
+  "lng": -50.93037,
+  "raio": 2377,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "aratiba",
+  "nome": "Aratiba",
+  "uf": "RS",
+  "lat": -27.39484,
+  "lng": -52.30049,
+  "raio": 1454,
+  "lugares": 10,
+  "revisada": false
+ },
+ {
+  "slug": "arroio-do-meio",
+  "nome": "Arroio do Meio",
+  "uf": "RS",
+  "lat": -29.39907,
+  "lng": -51.94716,
+  "raio": 4064,
+  "lugares": 29,
+  "revisada": false
+ },
+ {
+  "slug": "arroio-do-sal",
+  "nome": "Arroio do Sal",
+  "uf": "RS",
+  "lat": -29.5363,
+  "lng": -49.88257,
+  "raio": 12511,
+  "lugares": 19,
+  "revisada": false
+ },
+ {
+  "slug": "arroio-dos-ratos",
+  "nome": "Arroio dos Ratos",
+  "uf": "RS",
+  "lat": -30.0932,
+  "lng": -51.73104,
+  "raio": 2413,
+  "lugares": 16,
+  "revisada": false
+ },
+ {
+  "slug": "arroio-grande",
+  "nome": "Arroio Grande",
+  "uf": "RS",
+  "lat": -32.23823,
+  "lng": -53.086,
+  "raio": 1047,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "arvorezinha",
+  "nome": "Arvorezinha",
+  "uf": "RS",
+  "lat": -28.86968,
+  "lng": -52.18403,
+  "raio": 1511,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "bage",
+  "nome": "Bagé",
+  "uf": "RS",
+  "lat": -31.32105,
+  "lng": -54.09805,
+  "raio": 4684,
+  "lugares": 23,
+  "revisada": false
+ },
+ {
+  "slug": "balneario-pinhal",
+  "nome": "Balneário Pinhal",
+  "uf": "RS",
+  "lat": -30.26598,
+  "lng": -50.24328,
+  "raio": 3923,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "barao",
+  "nome": "Barão",
+  "uf": "RS",
+  "lat": -29.37805,
+  "lng": -51.49702,
+  "raio": 1339,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "barra-do-guarita",
+  "nome": "Barra do Guarita",
+  "uf": "RS",
+  "lat": -27.1867,
+  "lng": -53.71595,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "barra-do-quarai",
+  "nome": "Barra do Quaraí",
+  "uf": "RS",
+  "lat": -30.20839,
+  "lng": -57.55084,
+  "raio": 1362,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "barra-do-ribeiro",
+  "nome": "Barra do Ribeiro",
+  "uf": "RS",
+  "lat": -30.31818,
+  "lng": -51.32979,
+  "raio": 19797,
+  "lugares": 13,
+  "revisada": false
+ },
+ {
+  "slug": "barra-do-rio-azul",
+  "nome": "Barra do Rio Azul",
+  "uf": "RS",
+  "lat": -27.41114,
+  "lng": -52.41328,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "barra-funda",
+  "nome": "Barra Funda",
+  "uf": "RS",
+  "lat": -27.92418,
+  "lng": -53.03575,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "bento-goncalves",
+  "nome": "Bento Gonçalves",
+  "uf": "RS",
+  "lat": -29.16736,
+  "lng": -51.51636,
+  "raio": 11861,
+  "lugares": 129,
+  "revisada": false
+ },
+ {
+  "slug": "boa-vista-do-burica",
+  "nome": "Boa Vista do Buricá",
+  "uf": "RS",
+  "lat": -27.66847,
+  "lng": -54.1108,
+  "raio": 1413,
+  "lugares": 7,
+  "revisada": false
+ },
+ {
+  "slug": "bom-jesus",
+  "nome": "Bom Jesus",
+  "uf": "RS",
+  "lat": -28.66879,
+  "lng": -50.43594,
+  "raio": 1522,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "bom-principio",
+  "nome": "Bom Princípio",
+  "uf": "RS",
+  "lat": -29.46484,
+  "lng": -51.35739,
+  "raio": 3704,
+  "lugares": 12,
+  "revisada": false
+ },
+ {
+  "slug": "bom-progresso",
+  "nome": "Bom Progresso",
+  "uf": "RS",
+  "lat": -27.5502,
+  "lng": -53.86448,
+  "raio": 1394,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "bom-retiro-do-sul",
+  "nome": "Bom Retiro do Sul",
+  "uf": "RS",
+  "lat": -29.60324,
+  "lng": -51.93837,
+  "raio": 1112,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "boqueirao-do-leao",
+  "nome": "Boqueirão do Leão",
+  "uf": "RS",
+  "lat": -29.30181,
+  "lng": -52.4309,
+  "raio": 1131,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "bossoroca",
+  "nome": "Bossoroca",
+  "uf": "RS",
+  "lat": -28.72947,
+  "lng": -54.91064,
+  "raio": 1926,
+  "lugares": 15,
+  "revisada": false
+ },
+ {
+  "slug": "braga",
+  "nome": "Braga",
+  "uf": "RS",
+  "lat": -27.61547,
+  "lng": -53.74098,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "brochier",
+  "nome": "Brochier",
+  "uf": "RS",
+  "lat": -29.55463,
+  "lng": -51.5943,
+  "raio": 1437,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "butia",
+  "nome": "Butiá",
+  "uf": "RS",
+  "lat": -30.11953,
+  "lng": -51.96584,
+  "raio": 1945,
+  "lugares": 8,
+  "revisada": false
+ },
+ {
+  "slug": "cacapava-do-sul",
+  "nome": "Caçapava do Sul",
+  "uf": "RS",
+  "lat": -30.51948,
+  "lng": -53.47292,
+  "raio": 19488,
+  "lugares": 12,
+  "revisada": false
+ },
+ {
+  "slug": "cacequi",
+  "nome": "Cacequi",
+  "uf": "RS",
+  "lat": -29.88736,
+  "lng": -54.82528,
+  "raio": 1839,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "cachoeira-do-sul",
+  "nome": "Cachoeira do Sul",
+  "uf": "RS",
+  "lat": -30.03616,
+  "lng": -52.90497,
+  "raio": 49357,
+  "lugares": 272,
+  "revisada": false
+ },
+ {
+  "slug": "cachoeirinha",
+  "nome": "Cachoeirinha",
+  "uf": "RS",
+  "lat": -29.9353,
+  "lng": -51.09217,
+  "raio": 7525,
+  "lugares": 39,
+  "revisada": false
+ },
+ {
+  "slug": "caibate",
+  "nome": "Caibaté",
+  "uf": "RS",
+  "lat": -28.28983,
+  "lng": -54.6356,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "caicara",
+  "nome": "Caiçara",
+  "uf": "RS",
+  "lat": -27.27406,
+  "lng": -53.4324,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "camaqua",
+  "nome": "Camaquã",
+  "uf": "RS",
+  "lat": -30.85224,
+  "lng": -51.80666,
+  "raio": 10067,
+  "lugares": 23,
+  "revisada": false
+ },
+ {
+  "slug": "camargo",
+  "nome": "Camargo",
+  "uf": "RS",
+  "lat": -28.58642,
+  "lng": -52.20531,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "cambara-do-sul",
+  "nome": "Cambará do Sul",
+  "uf": "RS",
+  "lat": -29.0688,
+  "lng": -50.15637,
+  "raio": 27240,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "campina-das-missoes",
+  "nome": "Campina das Missões",
+  "uf": "RS",
+  "lat": -27.98975,
+  "lng": -54.83982,
+  "raio": 1458,
+  "lugares": 13,
+  "revisada": false
+ },
+ {
+  "slug": "campinas-do-sul",
+  "nome": "Campinas do Sul",
+  "uf": "RS",
+  "lat": -27.71725,
+  "lng": -52.62508,
+  "raio": 1691,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "campo-bom",
+  "nome": "Campo Bom",
+  "uf": "RS",
+  "lat": -29.67419,
+  "lng": -51.06135,
+  "raio": 3633,
+  "lugares": 13,
+  "revisada": false
+ },
+ {
+  "slug": "campo-novo",
+  "nome": "Campo Novo",
+  "uf": "RS",
+  "lat": -27.67679,
+  "lng": -53.80767,
+  "raio": 1714,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "campos-borges",
+  "nome": "Campos Borges",
+  "uf": "RS",
+  "lat": -28.89063,
+  "lng": -53.00385,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "candelaria",
+  "nome": "Candelária",
+  "uf": "RS",
+  "lat": -29.67552,
+  "lng": -52.79851,
+  "raio": 10492,
+  "lugares": 10,
+  "revisada": false
+ },
+ {
+  "slug": "candido-godoi",
+  "nome": "Cândido Godói",
+  "uf": "RS",
+  "lat": -27.94917,
+  "lng": -54.75379,
+  "raio": 1316,
+  "lugares": 7,
+  "revisada": false
+ },
+ {
+  "slug": "candiota",
+  "nome": "Candiota",
+  "uf": "RS",
+  "lat": -31.53964,
+  "lng": -53.71084,
+  "raio": 10374,
+  "lugares": 13,
+  "revisada": false
+ },
+ {
+  "slug": "canela",
+  "nome": "Canela",
+  "uf": "RS",
+  "lat": -29.36098,
+  "lng": -50.81476,
+  "raio": 6328,
+  "lugares": 105,
+  "revisada": false
+ },
+ {
+  "slug": "cangucu",
+  "nome": "Canguçu",
+  "uf": "RS",
+  "lat": -31.39316,
+  "lng": -52.67921,
+  "raio": 21037,
+  "lugares": 62,
+  "revisada": false
+ },
+ {
+  "slug": "canoas",
+  "nome": "Canoas",
+  "uf": "RS",
+  "lat": -29.92367,
+  "lng": -51.17417,
+  "raio": 6208,
+  "lugares": 127,
+  "revisada": false
+ },
+ {
+  "slug": "canudos-do-vale",
+  "nome": "Canudos do Vale",
+  "uf": "RS",
+  "lat": -29.32347,
+  "lng": -52.2369,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "capao-bonito-do-sul",
+  "nome": "Capão Bonito do Sul",
+  "uf": "RS",
+  "lat": -28.12964,
+  "lng": -51.39301,
+  "raio": 1283,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "capao-da-canoa",
+  "nome": "Capão da Canoa",
+  "uf": "RS",
+  "lat": -29.72367,
+  "lng": -49.99998,
+  "raio": 13552,
+  "lugares": 48,
+  "revisada": false
+ },
+ {
+  "slug": "capao-do-leao",
+  "nome": "Capão do Leão",
+  "uf": "RS",
+  "lat": -31.76233,
+  "lng": -52.43414,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "capela-de-santana",
+  "nome": "Capela de Santana",
+  "uf": "RS",
+  "lat": -29.69255,
+  "lng": -51.32174,
+  "raio": 1246,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "capivari-do-sul",
+  "nome": "Capivari do Sul",
+  "uf": "RS",
+  "lat": -30.1474,
+  "lng": -50.51708,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "caraa",
+  "nome": "Caraá",
+  "uf": "RS",
+  "lat": -29.79002,
+  "lng": -50.43161,
+  "raio": 1455,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "carazinho",
+  "nome": "Carazinho",
+  "uf": "RS",
+  "lat": -28.29096,
+  "lng": -52.79266,
+  "raio": 4012,
+  "lugares": 58,
+  "revisada": false
+ },
+ {
+  "slug": "carlos-barbosa",
+  "nome": "Carlos Barbosa",
+  "uf": "RS",
+  "lat": -29.29885,
+  "lng": -51.5013,
+  "raio": 5285,
+  "lugares": 13,
+  "revisada": false
+ },
+ {
+  "slug": "casca",
+  "nome": "Casca",
+  "uf": "RS",
+  "lat": -28.56423,
+  "lng": -51.97719,
+  "raio": 1297,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "catuipe",
+  "nome": "Catuípe",
+  "uf": "RS",
+  "lat": -28.25434,
+  "lng": -54.01291,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "caxias-do-sul",
+  "nome": "Caxias do Sul",
+  "uf": "RS",
+  "lat": -29.16895,
+  "lng": -51.17876,
+  "raio": 23904,
+  "lugares": 691,
+  "revisada": false
+ },
+ {
+  "slug": "cerrito",
+  "nome": "Cerrito",
+  "uf": "RS",
+  "lat": -31.85563,
+  "lng": -52.81443,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "cerro-grande-do-sul",
+  "nome": "Cerro Grande do Sul",
+  "uf": "RS",
+  "lat": -30.60059,
+  "lng": -51.74794,
+  "raio": 5496,
+  "lugares": 8,
+  "revisada": false
+ },
+ {
+  "slug": "cerro-largo",
+  "nome": "Cerro Largo",
+  "uf": "RS",
+  "lat": -28.14524,
+  "lng": -54.7389,
+  "raio": 5227,
+  "lugares": 49,
+  "revisada": false
+ },
+ {
+  "slug": "chapada",
+  "nome": "Chapada",
+  "uf": "RS",
+  "lat": -28.05907,
+  "lng": -53.06821,
+  "raio": 1153,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "charqueadas",
+  "nome": "Charqueadas",
+  "uf": "RS",
+  "lat": -29.96051,
+  "lng": -51.62751,
+  "raio": 2898,
+  "lugares": 25,
+  "revisada": false
+ },
+ {
+  "slug": "chui",
+  "nome": "Chuí",
+  "uf": "RS",
+  "lat": -33.69104,
+  "lng": -53.45737,
+  "raio": 2485,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "chuvisca",
+  "nome": "Chuvisca",
+  "uf": "RS",
+  "lat": -30.75549,
+  "lng": -51.97869,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "cidreira",
+  "nome": "Cidreira",
+  "uf": "RS",
+  "lat": -30.18718,
+  "lng": -50.22746,
+  "raio": 17244,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "ciriaco",
+  "nome": "Ciríaco",
+  "uf": "RS",
+  "lat": -28.34311,
+  "lng": -51.87955,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "colinas",
+  "nome": "Colinas",
+  "uf": "RS",
+  "lat": -29.38887,
+  "lng": -51.86947,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "condor",
+  "nome": "Condor",
+  "uf": "RS",
+  "lat": -28.20679,
+  "lng": -53.48577,
+  "raio": 1381,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "constantina",
+  "nome": "Constantina",
+  "uf": "RS",
+  "lat": -27.73189,
+  "lng": -52.99769,
+  "raio": 1302,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "coronel-barros",
+  "nome": "Coronel Barros",
+  "uf": "RS",
+  "lat": -28.38404,
+  "lng": -54.07141,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "cotipora",
+  "nome": "Cotiporã",
+  "uf": "RS",
+  "lat": -28.99633,
+  "lng": -51.6933,
+  "raio": 11940,
+  "lugares": 40,
+  "revisada": false
+ },
+ {
+  "slug": "crissiumal",
+  "nome": "Crissiumal",
+  "uf": "RS",
+  "lat": -27.49808,
+  "lng": -54.10112,
+  "raio": 1727,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "cristal",
+  "nome": "Cristal",
+  "uf": "RS",
+  "lat": -31.01657,
+  "lng": -52.05363,
+  "raio": 1049,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "cruz-alta",
+  "nome": "Cruz Alta",
+  "uf": "RS",
+  "lat": -28.64367,
+  "lng": -53.60311,
+  "raio": 9390,
+  "lugares": 95,
+  "revisada": false
+ },
+ {
+  "slug": "cruzaltense",
+  "nome": "Cruzaltense",
+  "uf": "RS",
+  "lat": -27.66924,
+  "lng": -52.64947,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "cruzeiro-do-sul",
+  "nome": "Cruzeiro do Sul",
+  "uf": "RS",
+  "lat": -29.50371,
+  "lng": -52.00324,
+  "raio": 6037,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "derrubadas",
+  "nome": "Derrubadas",
+  "uf": "RS",
+  "lat": -27.26831,
+  "lng": -53.87268,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "dois-irmaos",
+  "nome": "Dois Irmãos",
+  "uf": "RS",
+  "lat": -29.58627,
+  "lng": -51.09497,
+  "raio": 5115,
+  "lugares": 21,
+  "revisada": false
+ },
+ {
+  "slug": "dom-feliciano",
+  "nome": "Dom Feliciano",
+  "uf": "RS",
+  "lat": -30.70146,
+  "lng": -52.1054,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "dom-pedrito",
+  "nome": "Dom Pedrito",
+  "uf": "RS",
+  "lat": -30.98024,
+  "lng": -54.67342,
+  "raio": 3037,
+  "lugares": 48,
+  "revisada": false
+ },
+ {
+  "slug": "dom-pedro-de-alcantara",
+  "nome": "Dom Pedro de Alcântara",
+  "uf": "RS",
+  "lat": -29.38245,
+  "lng": -49.84651,
+  "raio": 2192,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "dona-francisca",
+  "nome": "Dona Francisca",
+  "uf": "RS",
+  "lat": -29.62463,
+  "lng": -53.3583,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "doutor-mauricio-cardoso",
+  "nome": "Doutor Maurício Cardoso",
+  "uf": "RS",
+  "lat": -27.505,
+  "lng": -54.36301,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "eldorado-do-sul",
+  "nome": "Eldorado do Sul",
+  "uf": "RS",
+  "lat": -30.0005,
+  "lng": -51.30916,
+  "raio": 2382,
+  "lugares": 13,
+  "revisada": false
+ },
+ {
+  "slug": "encantado",
+  "nome": "Encantado",
+  "uf": "RS",
+  "lat": -29.24762,
+  "lng": -51.8819,
+  "raio": 4975,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "encruzilhada-do-sul",
+  "nome": "Encruzilhada do Sul",
+  "uf": "RS",
+  "lat": -30.54643,
+  "lng": -52.52311,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "entre-ijuis",
+  "nome": "Entre-Ijuís",
+  "uf": "RS",
+  "lat": -28.35897,
+  "lng": -54.26826,
+  "raio": 1161,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "erechim",
+  "nome": "Erechim",
+  "uf": "RS",
+  "lat": -27.63927,
+  "lng": -52.26635,
+  "raio": 4287,
+  "lugares": 28,
+  "revisada": false
+ },
+ {
+  "slug": "erval-seco",
+  "nome": "Erval Seco",
+  "uf": "RS",
+  "lat": -27.55049,
+  "lng": -53.50877,
+  "raio": 1026,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "esmeralda",
+  "nome": "Esmeralda",
+  "uf": "RS",
+  "lat": -28.05635,
+  "lng": -51.18961,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "esperanca-do-sul",
+  "nome": "Esperança do Sul",
+  "uf": "RS",
+  "lat": -27.36551,
+  "lng": -53.98502,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "espumoso",
+  "nome": "Espumoso",
+  "uf": "RS",
+  "lat": -28.77579,
+  "lng": -52.83313,
+  "raio": 19925,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "estancia-velha",
+  "nome": "Estância Velha",
+  "uf": "RS",
+  "lat": -29.65659,
+  "lng": -51.17081,
+  "raio": 3990,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "esteio",
+  "nome": "Esteio",
+  "uf": "RS",
+  "lat": -29.8521,
+  "lng": -51.16696,
+  "raio": 3471,
+  "lugares": 22,
+  "revisada": false
+ },
+ {
+  "slug": "estrela",
+  "nome": "Estrela",
+  "uf": "RS",
+  "lat": -29.49746,
+  "lng": -51.96154,
+  "raio": 4655,
+  "lugares": 53,
+  "revisada": false
+ },
+ {
+  "slug": "estrela-velha",
+  "nome": "Estrela Velha",
+  "uf": "RS",
+  "lat": -29.17806,
+  "lng": -53.15923,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "eugenio-de-castro",
+  "nome": "Eugênio de Castro",
+  "uf": "RS",
+  "lat": -28.52748,
+  "lng": -54.14807,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "farroupilha",
+  "nome": "Farroupilha",
+  "uf": "RS",
+  "lat": -29.22365,
+  "lng": -51.34275,
+  "raio": 7047,
+  "lugares": 62,
+  "revisada": false
+ },
+ {
+  "slug": "faxinal-do-soturno",
+  "nome": "Faxinal do Soturno",
+  "uf": "RS",
+  "lat": -29.5772,
+  "lng": -53.44563,
+  "raio": 1971,
+  "lugares": 27,
+  "revisada": false
+ },
+ {
+  "slug": "faxinalzinho",
+  "nome": "Faxinalzinho",
+  "uf": "RS",
+  "lat": -27.42692,
+  "lng": -52.66917,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "feliz",
+  "nome": "Feliz",
+  "uf": "RS",
+  "lat": -29.45687,
+  "lng": -51.30772,
+  "raio": 6592,
+  "lugares": 12,
+  "revisada": false
+ },
+ {
+  "slug": "flores-da-cunha",
+  "nome": "Flores da Cunha",
+  "uf": "RS",
+  "lat": -29.04073,
+  "lng": -51.18551,
+  "raio": 8599,
+  "lugares": 28,
+  "revisada": false
+ },
+ {
+  "slug": "formigueiro",
+  "nome": "Formigueiro",
+  "uf": "RS",
+  "lat": -29.99897,
+  "lng": -53.50276,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "forquetinha",
+  "nome": "Forquetinha",
+  "uf": "RS",
+  "lat": -29.38168,
+  "lng": -52.09919,
+  "raio": 2199,
+  "lugares": 9,
+  "revisada": false
+ },
+ {
+  "slug": "fortaleza-dos-valos",
+  "nome": "Fortaleza dos Valos",
+  "uf": "RS",
+  "lat": -28.79293,
+  "lng": -53.21834,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "frederico-westphalen",
+  "nome": "Frederico Westphalen",
+  "uf": "RS",
+  "lat": -27.36163,
+  "lng": -53.39669,
+  "raio": 8209,
+  "lugares": 29,
+  "revisada": false
+ },
+ {
+  "slug": "garibaldi",
+  "nome": "Garibaldi",
+  "uf": "RS",
+  "lat": -29.24843,
+  "lng": -51.5252,
+  "raio": 7497,
+  "lugares": 28,
+  "revisada": false
+ },
+ {
+  "slug": "general-camara",
+  "nome": "General Câmara",
+  "uf": "RS",
+  "lat": -29.91003,
+  "lng": -51.76387,
+  "raio": 1349,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "getulio-vargas",
+  "nome": "Getúlio Vargas",
+  "uf": "RS",
+  "lat": -27.89155,
+  "lng": -52.22953,
+  "raio": 1128,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "girua",
+  "nome": "Giruá",
+  "uf": "RS",
+  "lat": -28.02863,
+  "lng": -54.35066,
+  "raio": 1407,
+  "lugares": 9,
+  "revisada": false
+ },
+ {
+  "slug": "glorinha",
+  "nome": "Glorinha",
+  "uf": "RS",
+  "lat": -29.88123,
+  "lng": -50.78039,
+  "raio": 1310,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "gramado",
+  "nome": "Gramado",
+  "uf": "RS",
+  "lat": -29.37512,
+  "lng": -50.86817,
+  "raio": 8996,
+  "lugares": 124,
+  "revisada": false
+ },
+ {
+  "slug": "gravatai",
+  "nome": "Gravataí",
+  "uf": "RS",
+  "lat": -29.93662,
+  "lng": -51.00381,
+  "raio": 13588,
+  "lugares": 73,
+  "revisada": false
+ },
+ {
+  "slug": "guaiba",
+  "nome": "Guaíba",
+  "uf": "RS",
+  "lat": -30.11176,
+  "lng": -51.32859,
+  "raio": 4625,
+  "lugares": 37,
+  "revisada": false
+ },
+ {
+  "slug": "guapore",
+  "nome": "Guaporé",
+  "uf": "RS",
+  "lat": -28.84809,
+  "lng": -51.89124,
+  "raio": 1556,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "guarani-das-missoes",
+  "nome": "Guarani das Missões",
+  "uf": "RS",
+  "lat": -28.14858,
+  "lng": -54.55872,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "harmonia",
+  "nome": "Harmonia",
+  "uf": "RS",
+  "lat": -29.54964,
+  "lng": -51.42163,
+  "raio": 1234,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "herval",
+  "nome": "Herval",
+  "uf": "RS",
+  "lat": -32.02579,
+  "lng": -53.39461,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "horizontina",
+  "nome": "Horizontina",
+  "uf": "RS",
+  "lat": -27.59172,
+  "lng": -54.28588,
+  "raio": 9541,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "hulha-negra",
+  "nome": "Hulha Negra",
+  "uf": "RS",
+  "lat": -31.4381,
+  "lng": -53.86214,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "humaita",
+  "nome": "Humaitá",
+  "uf": "RS",
+  "lat": -27.56651,
+  "lng": -53.97241,
+  "raio": 1181,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "ibarama",
+  "nome": "Ibarama",
+  "uf": "RS",
+  "lat": -29.42272,
+  "lng": -53.12709,
+  "raio": 1179,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "ibiaca",
+  "nome": "Ibiaçá",
+  "uf": "RS",
+  "lat": -28.05725,
+  "lng": -51.85773,
+  "raio": 1214,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "ibiraiaras",
+  "nome": "Ibiraiaras",
+  "uf": "RS",
+  "lat": -28.37041,
+  "lng": -51.63559,
+  "raio": 1413,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "ibiruba",
+  "nome": "Ibirubá",
+  "uf": "RS",
+  "lat": -28.63044,
+  "lng": -53.09217,
+  "raio": 2719,
+  "lugares": 8,
+  "revisada": false
+ },
+ {
+  "slug": "igrejinha",
+  "nome": "Igrejinha",
+  "uf": "RS",
+  "lat": -29.58369,
+  "lng": -50.79883,
+  "raio": 4893,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "ijui",
+  "nome": "Ijuí",
+  "uf": "RS",
+  "lat": -28.39024,
+  "lng": -53.92057,
+  "raio": 3798,
+  "lugares": 45,
+  "revisada": false
+ },
+ {
+  "slug": "imbe",
+  "nome": "Imbé",
+  "uf": "RS",
+  "lat": -29.95986,
+  "lng": -50.12546,
+  "raio": 7999,
+  "lugares": 46,
+  "revisada": false
+ },
+ {
+  "slug": "imigrante",
+  "nome": "Imigrante",
+  "uf": "RS",
+  "lat": -29.34947,
+  "lng": -51.77238,
+  "raio": 4762,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "inhacora",
+  "nome": "Inhacorá",
+  "uf": "RS",
+  "lat": -27.88284,
+  "lng": -54.02291,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "ipe",
+  "nome": "Ipê",
+  "uf": "RS",
+  "lat": -28.81719,
+  "lng": -51.28652,
+  "raio": 1182,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "irai",
+  "nome": "Iraí",
+  "uf": "RS",
+  "lat": -27.19653,
+  "lng": -53.25062,
+  "raio": 1327,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "itaara",
+  "nome": "Itaara",
+  "uf": "RS",
+  "lat": -29.60724,
+  "lng": -53.76328,
+  "raio": 1809,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "itaqui",
+  "nome": "Itaqui",
+  "uf": "RS",
+  "lat": -29.12789,
+  "lng": -56.55691,
+  "raio": 1537,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "itati",
+  "nome": "Itati",
+  "uf": "RS",
+  "lat": -29.44757,
+  "lng": -50.14208,
+  "raio": 7629,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "ivoti",
+  "nome": "Ivoti",
+  "uf": "RS",
+  "lat": -29.60754,
+  "lng": -51.1633,
+  "raio": 3684,
+  "lugares": 38,
+  "revisada": false
+ },
+ {
+  "slug": "jaguarao",
+  "nome": "Jaguarão",
+  "uf": "RS",
+  "lat": -32.56496,
+  "lng": -53.37831,
+  "raio": 1810,
+  "lugares": 13,
+  "revisada": false
+ },
+ {
+  "slug": "jaguari",
+  "nome": "Jaguari",
+  "uf": "RS",
+  "lat": -29.4988,
+  "lng": -54.69076,
+  "raio": 2028,
+  "lugares": 16,
+  "revisada": false
+ },
+ {
+  "slug": "jari",
+  "nome": "Jari",
+  "uf": "RS",
+  "lat": -29.28916,
+  "lng": -54.2214,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "joia",
+  "nome": "Jóia",
+  "uf": "RS",
+  "lat": -28.64689,
+  "lng": -54.12204,
+  "raio": 1202,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "lagoa-vermelha",
+  "nome": "Lagoa Vermelha",
+  "uf": "RS",
+  "lat": -28.21257,
+  "lng": -51.52441,
+  "raio": 3666,
+  "lugares": 12,
+  "revisada": false
+ },
+ {
+  "slug": "lajeado",
+  "nome": "Lajeado",
+  "uf": "RS",
+  "lat": -29.45494,
+  "lng": -51.97195,
+  "raio": 8251,
+  "lugares": 105,
+  "revisada": false
+ },
+ {
+  "slug": "lavras-do-sul",
+  "nome": "Lavras do Sul",
+  "uf": "RS",
+  "lat": -30.8134,
+  "lng": -53.89924,
+  "raio": 1695,
+  "lugares": 9,
+  "revisada": false
+ },
+ {
+  "slug": "machadinho",
+  "nome": "Machadinho",
+  "uf": "RS",
+  "lat": -27.57641,
+  "lng": -51.66481,
+  "raio": 1917,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "manoel-viana",
+  "nome": "Manoel Viana",
+  "uf": "RS",
+  "lat": -29.59232,
+  "lng": -55.48226,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "maquine",
+  "nome": "Maquiné",
+  "uf": "RS",
+  "lat": -29.67675,
+  "lng": -50.20541,
+  "raio": 1212,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "marata",
+  "nome": "Maratá",
+  "uf": "RS",
+  "lat": -29.54916,
+  "lng": -51.55793,
+  "raio": 1189,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "marau",
+  "nome": "Marau",
+  "uf": "RS",
+  "lat": -28.44837,
+  "lng": -52.20375,
+  "raio": 4040,
+  "lugares": 25,
+  "revisada": false
+ },
+ {
+  "slug": "marcelino-ramos",
+  "nome": "Marcelino Ramos",
+  "uf": "RS",
+  "lat": -27.50202,
+  "lng": -51.90338,
+  "raio": 1228,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "marques-de-souza",
+  "nome": "Marques de Souza",
+  "uf": "RS",
+  "lat": -29.29872,
+  "lng": -52.11771,
+  "raio": 8400,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "mata",
+  "nome": "Mata",
+  "uf": "RS",
+  "lat": -29.56307,
+  "lng": -54.45438,
+  "raio": 1284,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "mato-leitao",
+  "nome": "Mato Leitão",
+  "uf": "RS",
+  "lat": -29.54662,
+  "lng": -52.1209,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "maximiliano-de-almeida",
+  "nome": "Maximiliano de Almeida",
+  "uf": "RS",
+  "lat": -27.63603,
+  "lng": -51.80259,
+  "raio": 1407,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "minas-do-leao",
+  "nome": "Minas do Leão",
+  "uf": "RS",
+  "lat": -30.12734,
+  "lng": -52.04891,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "miraguai",
+  "nome": "Miraguaí",
+  "uf": "RS",
+  "lat": -27.49758,
+  "lng": -53.68387,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "monte-belo-do-sul",
+  "nome": "Monte Belo do Sul",
+  "uf": "RS",
+  "lat": -29.16759,
+  "lng": -51.63565,
+  "raio": 2351,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "montenegro",
+  "nome": "Montenegro",
+  "uf": "RS",
+  "lat": -29.69083,
+  "lng": -51.46197,
+  "raio": 15232,
+  "lugares": 28,
+  "revisada": false
+ },
+ {
+  "slug": "morrinhos-do-sul",
+  "nome": "Morrinhos do Sul",
+  "uf": "RS",
+  "lat": -29.36569,
+  "lng": -49.93295,
+  "raio": 1017,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "morro-redondo",
+  "nome": "Morro Redondo",
+  "uf": "RS",
+  "lat": -31.58489,
+  "lng": -52.63038,
+  "raio": 4796,
+  "lugares": 7,
+  "revisada": false
+ },
+ {
+  "slug": "morro-reuter",
+  "nome": "Morro Reuter",
+  "uf": "RS",
+  "lat": -29.53688,
+  "lng": -51.06278,
+  "raio": 6038,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "mostardas",
+  "nome": "Mostardas",
+  "uf": "RS",
+  "lat": -31.11168,
+  "lng": -50.90653,
+  "raio": 11327,
+  "lugares": 10,
+  "revisada": false
+ },
+ {
+  "slug": "mucum",
+  "nome": "Muçum",
+  "uf": "RS",
+  "lat": -29.16459,
+  "lng": -51.87787,
+  "raio": 3454,
+  "lugares": 8,
+  "revisada": false
+ },
+ {
+  "slug": "nao-me-toque",
+  "nome": "Não-Me-Toque",
+  "uf": "RS",
+  "lat": -28.45944,
+  "lng": -52.81979,
+  "raio": 1455,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "nonoai",
+  "nome": "Nonoai",
+  "uf": "RS",
+  "lat": -27.36465,
+  "lng": -52.77806,
+  "raio": 1933,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "nova-araca",
+  "nome": "Nova Araçá",
+  "uf": "RS",
+  "lat": -28.65995,
+  "lng": -51.74486,
+  "raio": 1539,
+  "lugares": 10,
+  "revisada": false
+ },
+ {
+  "slug": "nova-bassano",
+  "nome": "Nova Bassano",
+  "uf": "RS",
+  "lat": -28.73669,
+  "lng": -51.70236,
+  "raio": 1879,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "nova-esperanca-do-sul",
+  "nome": "Nova Esperança do Sul",
+  "uf": "RS",
+  "lat": -29.41097,
+  "lng": -54.8295,
+  "raio": 1404,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "nova-hartz",
+  "nome": "Nova Hartz",
+  "uf": "RS",
+  "lat": -29.58413,
+  "lng": -50.89772,
+  "raio": 2363,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "nova-padua",
+  "nome": "Nova Pádua",
+  "uf": "RS",
+  "lat": -29.02732,
+  "lng": -51.31596,
+  "raio": 4185,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "nova-palma",
+  "nome": "Nova Palma",
+  "uf": "RS",
+  "lat": -29.47071,
+  "lng": -53.47127,
+  "raio": 1795,
+  "lugares": 15,
+  "revisada": false
+ },
+ {
+  "slug": "nova-petropolis",
+  "nome": "Nova Petrópolis",
+  "uf": "RS",
+  "lat": -29.37365,
+  "lng": -51.10684,
+  "raio": 7276,
+  "lugares": 45,
+  "revisada": false
+ },
+ {
+  "slug": "nova-prata",
+  "nome": "Nova Prata",
+  "uf": "RS",
+  "lat": -28.7864,
+  "lng": -51.60901,
+  "raio": 2642,
+  "lugares": 32,
+  "revisada": false
+ },
+ {
+  "slug": "nova-roma-do-sul",
+  "nome": "Nova Roma do Sul",
+  "uf": "RS",
+  "lat": -28.98926,
+  "lng": -51.40864,
+  "raio": 1016,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "nova-santa-rita",
+  "nome": "Nova Santa Rita",
+  "uf": "RS",
+  "lat": -29.85442,
+  "lng": -51.27476,
+  "raio": 11876,
+  "lugares": 19,
+  "revisada": false
+ },
+ {
+  "slug": "novo-cabrais",
+  "nome": "Novo Cabrais",
+  "uf": "RS",
+  "lat": -29.74947,
+  "lng": -53.03764,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "novo-hamburgo",
+  "nome": "Novo Hamburgo",
+  "uf": "RS",
+  "lat": -29.69085,
+  "lng": -51.12756,
+  "raio": 13401,
+  "lugares": 211,
+  "revisada": false
+ },
+ {
+  "slug": "osorio",
+  "nome": "Osório",
+  "uf": "RS",
+  "lat": -29.88959,
+  "lng": -50.25257,
+  "raio": 18668,
+  "lugares": 87,
+  "revisada": false
+ },
+ {
+  "slug": "paim-filho",
+  "nome": "Paim Filho",
+  "uf": "RS",
+  "lat": -27.70799,
+  "lng": -51.76287,
+  "raio": 1193,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "palmares-do-sul",
+  "nome": "Palmares do Sul",
+  "uf": "RS",
+  "lat": -30.30866,
+  "lng": -50.46198,
+  "raio": 19789,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "palmeira-das-missoes",
+  "nome": "Palmeira das Missões",
+  "uf": "RS",
+  "lat": -27.90397,
+  "lng": -53.31299,
+  "raio": 2641,
+  "lugares": 9,
+  "revisada": false
+ },
+ {
+  "slug": "palmitinho",
+  "nome": "Palmitinho",
+  "uf": "RS",
+  "lat": -27.35166,
+  "lng": -53.56064,
+  "raio": 1308,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "panambi",
+  "nome": "Panambi",
+  "uf": "RS",
+  "lat": -28.29526,
+  "lng": -53.5028,
+  "raio": 6103,
+  "lugares": 19,
+  "revisada": false
+ },
+ {
+  "slug": "pantano-grande",
+  "nome": "Pantano Grande",
+  "uf": "RS",
+  "lat": -30.19305,
+  "lng": -52.37905,
+  "raio": 3012,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "parai",
+  "nome": "Paraí",
+  "uf": "RS",
+  "lat": -28.60589,
+  "lng": -51.80196,
+  "raio": 4260,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "paraiso-do-sul",
+  "nome": "Paraíso do Sul",
+  "uf": "RS",
+  "lat": -29.7317,
+  "lng": -53.1806,
+  "raio": 1866,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "pareci-novo",
+  "nome": "Pareci Novo",
+  "uf": "RS",
+  "lat": -29.62353,
+  "lng": -51.43257,
+  "raio": 4123,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "parobe",
+  "nome": "Parobé",
+  "uf": "RS",
+  "lat": -29.62968,
+  "lng": -50.83151,
+  "raio": 3374,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "passa-sete",
+  "nome": "Passa Sete",
+  "uf": "RS",
+  "lat": -29.44745,
+  "lng": -52.96522,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
   "slug": "passo-fundo",
   "nome": "Passo Fundo",
   "uf": "RS",
@@ -8,5 +2038,1285 @@
   "raio": 7490,
   "lugares": 264,
   "revisada": true
+ },
+ {
+  "slug": "pedras-altas",
+  "nome": "Pedras Altas",
+  "uf": "RS",
+  "lat": -31.73262,
+  "lng": -53.58644,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "pelotas",
+  "nome": "Pelotas",
+  "uf": "RS",
+  "lat": -31.75845,
+  "lng": -52.34335,
+  "raio": 11921,
+  "lugares": 545,
+  "revisada": false
+ },
+ {
+  "slug": "picada-cafe",
+  "nome": "Picada Café",
+  "uf": "RS",
+  "lat": -29.46753,
+  "lng": -51.14604,
+  "raio": 4689,
+  "lugares": 8,
+  "revisada": false
+ },
+ {
+  "slug": "pinhal",
+  "nome": "Pinhal",
+  "uf": "RS",
+  "lat": -27.51005,
+  "lng": -53.2152,
+  "raio": 1056,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "pinhal-da-serra",
+  "nome": "Pinhal da Serra",
+  "uf": "RS",
+  "lat": -27.87537,
+  "lng": -51.17103,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "pinhal-grande",
+  "nome": "Pinhal Grande",
+  "uf": "RS",
+  "lat": -29.34053,
+  "lng": -53.3372,
+  "raio": 3300,
+  "lugares": 7,
+  "revisada": false
+ },
+ {
+  "slug": "pinheiro-machado",
+  "nome": "Pinheiro Machado",
+  "uf": "RS",
+  "lat": -31.57315,
+  "lng": -53.38849,
+  "raio": 1979,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "pinto-bandeira",
+  "nome": "Pinto Bandeira",
+  "uf": "RS",
+  "lat": -29.13983,
+  "lng": -51.42729,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "piratini",
+  "nome": "Piratini",
+  "uf": "RS",
+  "lat": -31.4451,
+  "lng": -53.10276,
+  "raio": 2000,
+  "lugares": 27,
+  "revisada": false
+ },
+ {
+  "slug": "planalto",
+  "nome": "Planalto",
+  "uf": "RS",
+  "lat": -27.3374,
+  "lng": -53.06494,
+  "raio": 1495,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "portao",
+  "nome": "Portão",
+  "uf": "RS",
+  "lat": -29.69395,
+  "lng": -51.23428,
+  "raio": 2034,
+  "lugares": 12,
+  "revisada": false
+ },
+ {
+  "slug": "porto-alegre",
+  "nome": "Porto Alegre",
+  "uf": "RS",
+  "lat": -30.04026,
+  "lng": -51.20068,
+  "raio": 19955,
+  "lugares": 1341,
+  "revisada": false
+ },
+ {
+  "slug": "porto-lucena",
+  "nome": "Porto Lucena",
+  "uf": "RS",
+  "lat": -27.85345,
+  "lng": -55.01818,
+  "raio": 1788,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "porto-xavier",
+  "nome": "Porto Xavier",
+  "uf": "RS",
+  "lat": -27.90625,
+  "lng": -55.13845,
+  "raio": 1406,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "pouso-novo",
+  "nome": "Pouso Novo",
+  "uf": "RS",
+  "lat": -29.16125,
+  "lng": -52.22241,
+  "raio": 2843,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "presidente-lucena",
+  "nome": "Presidente Lucena",
+  "uf": "RS",
+  "lat": -29.52156,
+  "lng": -51.1804,
+  "raio": 1702,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "protasio-alves",
+  "nome": "Protásio Alves",
+  "uf": "RS",
+  "lat": -28.75771,
+  "lng": -51.47772,
+  "raio": 1539,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "putinga",
+  "nome": "Putinga",
+  "uf": "RS",
+  "lat": -29.00264,
+  "lng": -52.15515,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "quarai",
+  "nome": "Quaraí",
+  "uf": "RS",
+  "lat": -30.38985,
+  "lng": -56.44743,
+  "raio": 4040,
+  "lugares": 9,
+  "revisada": false
+ },
+ {
+  "slug": "redentora",
+  "nome": "Redentora",
+  "uf": "RS",
+  "lat": -27.66186,
+  "lng": -53.6402,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "restinga-seca",
+  "nome": "Restinga Sêca",
+  "uf": "RS",
+  "lat": -29.76677,
+  "lng": -53.41175,
+  "raio": 12671,
+  "lugares": 17,
+  "revisada": false
+ },
+ {
+  "slug": "rio-grande",
+  "nome": "Rio Grande",
+  "uf": "RS",
+  "lat": -32.07393,
+  "lng": -52.13289,
+  "raio": 63865,
+  "lugares": 152,
+  "revisada": false
+ },
+ {
+  "slug": "rio-pardo",
+  "nome": "Rio Pardo",
+  "uf": "RS",
+  "lat": -29.9839,
+  "lng": -52.37435,
+  "raio": 1596,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "riozinho",
+  "nome": "Riozinho",
+  "uf": "RS",
+  "lat": -29.64088,
+  "lng": -50.45742,
+  "raio": 1227,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "rolante",
+  "nome": "Rolante",
+  "uf": "RS",
+  "lat": -29.64827,
+  "lng": -50.57033,
+  "raio": 12443,
+  "lugares": 30,
+  "revisada": false
+ },
+ {
+  "slug": "ronda-alta",
+  "nome": "Ronda Alta",
+  "uf": "RS",
+  "lat": -27.78576,
+  "lng": -52.80436,
+  "raio": 3719,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "roque-gonzales",
+  "nome": "Roque Gonzales",
+  "uf": "RS",
+  "lat": -28.13425,
+  "lng": -55.02525,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "rosario-do-sul",
+  "nome": "Rosário do Sul",
+  "uf": "RS",
+  "lat": -30.25956,
+  "lng": -54.92613,
+  "raio": 22412,
+  "lugares": 27,
+  "revisada": false
+ },
+ {
+  "slug": "saldanha-marinho",
+  "nome": "Saldanha Marinho",
+  "uf": "RS",
+  "lat": -28.40395,
+  "lng": -53.09141,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "salto-do-jacui",
+  "nome": "Salto do Jacuí",
+  "uf": "RS",
+  "lat": -29.08967,
+  "lng": -53.21353,
+  "raio": 1313,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "salvador-das-missoes",
+  "nome": "Salvador das Missões",
+  "uf": "RS",
+  "lat": -28.12241,
+  "lng": -54.83463,
+  "raio": 1487,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "salvador-do-sul",
+  "nome": "Salvador do Sul",
+  "uf": "RS",
+  "lat": -29.43924,
+  "lng": -51.51176,
+  "raio": 1637,
+  "lugares": 9,
+  "revisada": false
+ },
+ {
+  "slug": "sananduva",
+  "nome": "Sananduva",
+  "uf": "RS",
+  "lat": -27.95059,
+  "lng": -51.80912,
+  "raio": 2129,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "santana-do-livramento",
+  "nome": "Sant'Ana do Livramento",
+  "uf": "RS",
+  "lat": -30.88948,
+  "lng": -55.53133,
+  "raio": 5583,
+  "lugares": 25,
+  "revisada": false
+ },
+ {
+  "slug": "santa-clara-do-sul",
+  "nome": "Santa Clara do Sul",
+  "uf": "RS",
+  "lat": -29.46869,
+  "lng": -52.08888,
+  "raio": 2433,
+  "lugares": 25,
+  "revisada": false
+ },
+ {
+  "slug": "santa-cruz-do-sul",
+  "nome": "Santa Cruz do Sul",
+  "uf": "RS",
+  "lat": -29.71579,
+  "lng": -52.4249,
+  "raio": 11298,
+  "lugares": 99,
+  "revisada": false
+ },
+ {
+  "slug": "santa-margarida-do-sul",
+  "nome": "Santa Margarida do Sul",
+  "uf": "RS",
+  "lat": -30.34023,
+  "lng": -54.08241,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "santa-maria",
+  "nome": "Santa Maria",
+  "uf": "RS",
+  "lat": -29.69337,
+  "lng": -53.79644,
+  "raio": 14999,
+  "lugares": 711,
+  "revisada": false
+ },
+ {
+  "slug": "santa-maria-do-herval",
+  "nome": "Santa Maria do Herval",
+  "uf": "RS",
+  "lat": -29.49763,
+  "lng": -50.99205,
+  "raio": 1242,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "santa-rosa",
+  "nome": "Santa Rosa",
+  "uf": "RS",
+  "lat": -27.86676,
+  "lng": -54.47508,
+  "raio": 3850,
+  "lugares": 17,
+  "revisada": false
+ },
+ {
+  "slug": "santa-tereza",
+  "nome": "Santa Tereza",
+  "uf": "RS",
+  "lat": -29.17099,
+  "lng": -51.73586,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "santa-vitoria-do-palmar",
+  "nome": "Santa Vitória do Palmar",
+  "uf": "RS",
+  "lat": -33.47844,
+  "lng": -53.30012,
+  "raio": 89594,
+  "lugares": 12,
+  "revisada": false
+ },
+ {
+  "slug": "santiago",
+  "nome": "Santiago",
+  "uf": "RS",
+  "lat": -29.18945,
+  "lng": -54.86579,
+  "raio": 3836,
+  "lugares": 45,
+  "revisada": false
+ },
+ {
+  "slug": "santo-angelo",
+  "nome": "Santo Ângelo",
+  "uf": "RS",
+  "lat": -28.29854,
+  "lng": -54.26401,
+  "raio": 13707,
+  "lugares": 60,
+  "revisada": false
+ },
+ {
+  "slug": "santo-antonio-da-patrulha",
+  "nome": "Santo Antônio da Patrulha",
+  "uf": "RS",
+  "lat": -29.82674,
+  "lng": -50.54884,
+  "raio": 13185,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "santo-antonio-das-missoes",
+  "nome": "Santo Antônio das Missões",
+  "uf": "RS",
+  "lat": -28.51081,
+  "lng": -55.22934,
+  "raio": 1502,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "santo-augusto",
+  "nome": "Santo Augusto",
+  "uf": "RS",
+  "lat": -27.85455,
+  "lng": -53.77772,
+  "raio": 4316,
+  "lugares": 16,
+  "revisada": false
+ },
+ {
+  "slug": "santo-cristo",
+  "nome": "Santo Cristo",
+  "uf": "RS",
+  "lat": -27.82431,
+  "lng": -54.66384,
+  "raio": 1266,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "sao-borja",
+  "nome": "São Borja",
+  "uf": "RS",
+  "lat": -28.65764,
+  "lng": -56.0046,
+  "raio": 2039,
+  "lugares": 12,
+  "revisada": false
+ },
+ {
+  "slug": "sao-francisco-de-assis",
+  "nome": "São Francisco de Assis",
+  "uf": "RS",
+  "lat": -29.55275,
+  "lng": -55.12739,
+  "raio": 1368,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "sao-francisco-de-paula",
+  "nome": "São Francisco de Paula",
+  "uf": "RS",
+  "lat": -29.43921,
+  "lng": -50.57003,
+  "raio": 40023,
+  "lugares": 48,
+  "revisada": false
+ },
+ {
+  "slug": "sao-gabriel",
+  "nome": "São Gabriel",
+  "uf": "RS",
+  "lat": -30.33967,
+  "lng": -54.32244,
+  "raio": 4491,
+  "lugares": 85,
+  "revisada": false
+ },
+ {
+  "slug": "sao-jeronimo",
+  "nome": "São Jerônimo",
+  "uf": "RS",
+  "lat": -29.96006,
+  "lng": -51.7225,
+  "raio": 4885,
+  "lugares": 57,
+  "revisada": false
+ },
+ {
+  "slug": "sao-joao-da-urtiga",
+  "nome": "São João da Urtiga",
+  "uf": "RS",
+  "lat": -27.82198,
+  "lng": -51.82586,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "sao-joao-do-polesine",
+  "nome": "São João do Polêsine",
+  "uf": "RS",
+  "lat": -29.62185,
+  "lng": -53.45763,
+  "raio": 8626,
+  "lugares": 7,
+  "revisada": false
+ },
+ {
+  "slug": "sao-jose-do-norte",
+  "nome": "São José do Norte",
+  "uf": "RS",
+  "lat": -32.0116,
+  "lng": -52.04124,
+  "raio": 1923,
+  "lugares": 19,
+  "revisada": false
+ },
+ {
+  "slug": "sao-jose-do-ouro",
+  "nome": "São José do Ouro",
+  "uf": "RS",
+  "lat": -27.77276,
+  "lng": -51.59345,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "sao-jose-dos-ausentes",
+  "nome": "São José dos Ausentes",
+  "uf": "RS",
+  "lat": -28.66854,
+  "lng": -49.84454,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "sao-leopoldo",
+  "nome": "São Leopoldo",
+  "uf": "RS",
+  "lat": -29.76524,
+  "lng": -51.14284,
+  "raio": 6009,
+  "lugares": 190,
+  "revisada": false
+ },
+ {
+  "slug": "sao-lourenco-do-sul",
+  "nome": "São Lourenço do Sul",
+  "uf": "RS",
+  "lat": -31.3335,
+  "lng": -52.00219,
+  "raio": 28252,
+  "lugares": 17,
+  "revisada": false
+ },
+ {
+  "slug": "sao-luiz-gonzaga",
+  "nome": "São Luiz Gonzaga",
+  "uf": "RS",
+  "lat": -28.40756,
+  "lng": -54.9584,
+  "raio": 2413,
+  "lugares": 16,
+  "revisada": false
+ },
+ {
+  "slug": "sao-marcos",
+  "nome": "São Marcos",
+  "uf": "RS",
+  "lat": -28.96932,
+  "lng": -51.06901,
+  "raio": 2932,
+  "lugares": 30,
+  "revisada": false
+ },
+ {
+  "slug": "sao-martinho",
+  "nome": "São Martinho",
+  "uf": "RS",
+  "lat": -27.70866,
+  "lng": -53.96226,
+  "raio": 1069,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "sao-martinho-da-serra",
+  "nome": "São Martinho da Serra",
+  "uf": "RS",
+  "lat": -29.53486,
+  "lng": -53.85452,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "sao-miguel-das-missoes",
+  "nome": "São Miguel das Missões",
+  "uf": "RS",
+  "lat": -28.54841,
+  "lng": -54.55831,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "sao-nicolau",
+  "nome": "São Nicolau",
+  "uf": "RS",
+  "lat": -28.18499,
+  "lng": -55.26659,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "sao-paulo-das-missoes",
+  "nome": "São Paulo das Missões",
+  "uf": "RS",
+  "lat": -28.02321,
+  "lng": -54.93549,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "sao-pedro-da-serra",
+  "nome": "São Pedro da Serra",
+  "uf": "RS",
+  "lat": -29.42097,
+  "lng": -51.51019,
+  "raio": 1129,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "sao-pedro-do-sul",
+  "nome": "São Pedro do Sul",
+  "uf": "RS",
+  "lat": -29.63484,
+  "lng": -54.18498,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "sao-sebastiao-do-cai",
+  "nome": "São Sebastião do Caí",
+  "uf": "RS",
+  "lat": -29.58834,
+  "lng": -51.36619,
+  "raio": 2250,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "sao-sepe",
+  "nome": "São Sepé",
+  "uf": "RS",
+  "lat": -30.17862,
+  "lng": -53.57019,
+  "raio": 13244,
+  "lugares": 11,
+  "revisada": false
+ },
+ {
+  "slug": "sao-valentim-do-sul",
+  "nome": "São Valentim do Sul",
+  "uf": "RS",
+  "lat": -29.08193,
+  "lng": -51.71332,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "sao-vendelino",
+  "nome": "São Vendelino",
+  "uf": "RS",
+  "lat": -29.36536,
+  "lng": -51.37641,
+  "raio": 1112,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "sao-vicente-do-sul",
+  "nome": "São Vicente do Sul",
+  "uf": "RS",
+  "lat": -29.69079,
+  "lng": -54.67786,
+  "raio": 1515,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "sapiranga",
+  "nome": "Sapiranga",
+  "uf": "RS",
+  "lat": -29.63974,
+  "lng": -51.00651,
+  "raio": 4137,
+  "lugares": 20,
+  "revisada": false
+ },
+ {
+  "slug": "sapucaia-do-sul",
+  "nome": "Sapucaia do Sul",
+  "uf": "RS",
+  "lat": -29.82984,
+  "lng": -51.14407,
+  "raio": 4302,
+  "lugares": 21,
+  "revisada": false
+ },
+ {
+  "slug": "sarandi",
+  "nome": "Sarandi",
+  "uf": "RS",
+  "lat": -27.94497,
+  "lng": -52.91971,
+  "raio": 3454,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "seberi",
+  "nome": "Seberi",
+  "uf": "RS",
+  "lat": -27.48809,
+  "lng": -53.3963,
+  "raio": 1828,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "segredo",
+  "nome": "Segredo",
+  "uf": "RS",
+  "lat": -29.34399,
+  "lng": -52.97847,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "selbach",
+  "nome": "Selbach",
+  "uf": "RS",
+  "lat": -28.64481,
+  "lng": -52.96136,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "serafina-correa",
+  "nome": "Serafina Corrêa",
+  "uf": "RS",
+  "lat": -28.71665,
+  "lng": -51.93012,
+  "raio": 2376,
+  "lugares": 14,
+  "revisada": false
+ },
+ {
+  "slug": "serio",
+  "nome": "Sério",
+  "uf": "RS",
+  "lat": -29.38501,
+  "lng": -52.2705,
+  "raio": 2253,
+  "lugares": 17,
+  "revisada": false
+ },
+ {
+  "slug": "silveira-martins",
+  "nome": "Silveira Martins",
+  "uf": "RS",
+  "lat": -29.64273,
+  "lng": -53.58561,
+  "raio": 1234,
+  "lugares": 6,
+  "revisada": false
+ },
+ {
+  "slug": "sobradinho",
+  "nome": "Sobradinho",
+  "uf": "RS",
+  "lat": -29.41513,
+  "lng": -53.02715,
+  "raio": 1591,
+  "lugares": 8,
+  "revisada": false
+ },
+ {
+  "slug": "soledade",
+  "nome": "Soledade",
+  "uf": "RS",
+  "lat": -28.82253,
+  "lng": -52.51149,
+  "raio": 2929,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "tabai",
+  "nome": "Tabaí",
+  "uf": "RS",
+  "lat": -29.6989,
+  "lng": -51.74635,
+  "raio": 4145,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "tapejara",
+  "nome": "Tapejara",
+  "uf": "RS",
+  "lat": -28.06914,
+  "lng": -52.01343,
+  "raio": 2361,
+  "lugares": 18,
+  "revisada": false
+ },
+ {
+  "slug": "tapera",
+  "nome": "Tapera",
+  "uf": "RS",
+  "lat": -28.62353,
+  "lng": -52.87108,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "tapes",
+  "nome": "Tapes",
+  "uf": "RS",
+  "lat": -30.67434,
+  "lng": -51.39779,
+  "raio": 2297,
+  "lugares": 17,
+  "revisada": false
+ },
+ {
+  "slug": "taquara",
+  "nome": "Taquara",
+  "uf": "RS",
+  "lat": -29.65303,
+  "lng": -50.77865,
+  "raio": 5349,
+  "lugares": 26,
+  "revisada": false
+ },
+ {
+  "slug": "taquari",
+  "nome": "Taquari",
+  "uf": "RS",
+  "lat": -29.78563,
+  "lng": -51.86253,
+  "raio": 2515,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "tavares",
+  "nome": "Tavares",
+  "uf": "RS",
+  "lat": -31.28876,
+  "lng": -51.09051,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "tenente-portela",
+  "nome": "Tenente Portela",
+  "uf": "RS",
+  "lat": -27.37137,
+  "lng": -53.75614,
+  "raio": 2387,
+  "lugares": 19,
+  "revisada": false
+ },
+ {
+  "slug": "terra-de-areia",
+  "nome": "Terra de Areia",
+  "uf": "RS",
+  "lat": -29.61325,
+  "lng": -50.08976,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "teutonia",
+  "nome": "Teutônia",
+  "uf": "RS",
+  "lat": -29.46554,
+  "lng": -51.80923,
+  "raio": 6231,
+  "lugares": 12,
+  "revisada": false
+ },
+ {
+  "slug": "tiradentes-do-sul",
+  "nome": "Tiradentes do Sul",
+  "uf": "RS",
+  "lat": -27.39944,
+  "lng": -54.08452,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "toropi",
+  "nome": "Toropi",
+  "uf": "RS",
+  "lat": -29.47253,
+  "lng": -54.2282,
+  "raio": 1049,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "torres",
+  "nome": "Torres",
+  "uf": "RS",
+  "lat": -29.3369,
+  "lng": -49.73247,
+  "raio": 14166,
+  "lugares": 97,
+  "revisada": false
+ },
+ {
+  "slug": "tramandai",
+  "nome": "Tramandaí",
+  "uf": "RS",
+  "lat": -29.9946,
+  "lng": -50.14441,
+  "raio": 4570,
+  "lugares": 110,
+  "revisada": false
+ },
+ {
+  "slug": "travesseiro",
+  "nome": "Travesseiro",
+  "uf": "RS",
+  "lat": -29.32527,
+  "lng": -52.06174,
+  "raio": 1695,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "tres-cachoeiras",
+  "nome": "Três Cachoeiras",
+  "uf": "RS",
+  "lat": -29.45233,
+  "lng": -49.92288,
+  "raio": 2584,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "tres-coroas",
+  "nome": "Três Coroas",
+  "uf": "RS",
+  "lat": -29.51363,
+  "lng": -50.77625,
+  "raio": 2422,
+  "lugares": 5,
+  "revisada": false
+ },
+ {
+  "slug": "tres-de-maio",
+  "nome": "Três de Maio",
+  "uf": "RS",
+  "lat": -27.77631,
+  "lng": -54.23662,
+  "raio": 2319,
+  "lugares": 9,
+  "revisada": false
+ },
+ {
+  "slug": "tres-passos",
+  "nome": "Três Passos",
+  "uf": "RS",
+  "lat": -27.45582,
+  "lng": -53.93109,
+  "raio": 2759,
+  "lugares": 73,
+  "revisada": false
+ },
+ {
+  "slug": "trindade-do-sul",
+  "nome": "Trindade do Sul",
+  "uf": "RS",
+  "lat": -27.51883,
+  "lng": -52.89919,
+  "raio": 1636,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "triunfo",
+  "nome": "Triunfo",
+  "uf": "RS",
+  "lat": -29.70289,
+  "lng": -51.6837,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "tucunduva",
+  "nome": "Tucunduva",
+  "uf": "RS",
+  "lat": -27.65788,
+  "lng": -54.44038,
+  "raio": 1563,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "tupancireta",
+  "nome": "Tupanciretã",
+  "uf": "RS",
+  "lat": -29.08284,
+  "lng": -53.83383,
+  "raio": 2252,
+  "lugares": 14,
+  "revisada": false
+ },
+ {
+  "slug": "tupandi",
+  "nome": "Tupandi",
+  "uf": "RS",
+  "lat": -29.48177,
+  "lng": -51.41908,
+  "raio": 1079,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "tuparendi",
+  "nome": "Tuparendi",
+  "uf": "RS",
+  "lat": -27.75898,
+  "lng": -54.48068,
+  "raio": 1248,
+  "lugares": 3,
+  "revisada": false
+ },
+ {
+  "slug": "turucu",
+  "nome": "Turuçu",
+  "uf": "RS",
+  "lat": -31.42111,
+  "lng": -52.17769,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "uniao-da-serra",
+  "nome": "União da Serra",
+  "uf": "RS",
+  "lat": -28.75064,
+  "lng": -52.01555,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "uruguaiana",
+  "nome": "Uruguaiana",
+  "uf": "RS",
+  "lat": -29.76027,
+  "lng": -57.08091,
+  "raio": 4110,
+  "lugares": 21,
+  "revisada": false
+ },
+ {
+  "slug": "vacaria",
+  "nome": "Vacaria",
+  "uf": "RS",
+  "lat": -28.49427,
+  "lng": -50.92676,
+  "raio": 27721,
+  "lugares": 23,
+  "revisada": false
+ },
+ {
+  "slug": "vale-do-sol",
+  "nome": "Vale do Sol",
+  "uf": "RS",
+  "lat": -29.65424,
+  "lng": -52.67503,
+  "raio": 5324,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "vale-real",
+  "nome": "Vale Real",
+  "uf": "RS",
+  "lat": -29.3968,
+  "lng": -51.25441,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "vanini",
+  "nome": "Vanini",
+  "uf": "RS",
+  "lat": -28.47698,
+  "lng": -51.84601,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "venancio-aires",
+  "nome": "Venâncio Aires",
+  "uf": "RS",
+  "lat": -29.62064,
+  "lng": -52.1763,
+  "raio": 22553,
+  "lugares": 18,
+  "revisada": false
+ },
+ {
+  "slug": "vera-cruz",
+  "nome": "Vera Cruz",
+  "uf": "RS",
+  "lat": -29.71397,
+  "lng": -52.50359,
+  "raio": 3780,
+  "lugares": 18,
+  "revisada": false
+ },
+ {
+  "slug": "veranopolis",
+  "nome": "Veranópolis",
+  "uf": "RS",
+  "lat": -28.93593,
+  "lng": -51.54911,
+  "raio": 2311,
+  "lugares": 12,
+  "revisada": false
+ },
+ {
+  "slug": "viamao",
+  "nome": "Viamão",
+  "uf": "RS",
+  "lat": -30.09265,
+  "lng": -51.05218,
+  "raio": 25444,
+  "lugares": 79,
+  "revisada": false
+ },
+ {
+  "slug": "vicente-dutra",
+  "nome": "Vicente Dutra",
+  "uf": "RS",
+  "lat": -27.1668,
+  "lng": -53.40335,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "victor-graeff",
+  "nome": "Victor Graeff",
+  "uf": "RS",
+  "lat": -28.55949,
+  "lng": -52.75042,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "vila-flores",
+  "nome": "Vila Flores",
+  "uf": "RS",
+  "lat": -28.86094,
+  "lng": -51.56451,
+  "raio": 2214,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "vila-maria",
+  "nome": "Vila Maria",
+  "uf": "RS",
+  "lat": -28.53242,
+  "lng": -52.16483,
+  "raio": 1912,
+  "lugares": 2,
+  "revisada": false
+ },
+ {
+  "slug": "vila-nova-do-sul",
+  "nome": "Vila Nova do Sul",
+  "uf": "RS",
+  "lat": -30.343,
+  "lng": -53.88459,
+  "raio": 1093,
+  "lugares": 4,
+  "revisada": false
+ },
+ {
+  "slug": "vista-gaucha",
+  "nome": "Vista Gaúcha",
+  "uf": "RS",
+  "lat": -27.29023,
+  "lng": -53.70248,
+  "raio": 1000,
+  "lugares": 1,
+  "revisada": false
+ },
+ {
+  "slug": "xangri-la",
+  "nome": "Xangri-lá",
+  "uf": "RS",
+  "lat": -29.813,
+  "lng": -50.04708,
+  "raio": 5867,
+  "lugares": 17,
+  "revisada": false
  }
 ]
