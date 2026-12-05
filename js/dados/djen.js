@@ -95,13 +95,25 @@ export function nomeDeEmpresaSeguro(razao, natureza) {
 }
 export const razaoComNomeDePessoa = (razao, natureza) => !nomeDeEmpresaSeguro(razao, natureza);
 
-// A comarca como nome inteiro no órgão julgador: "SANTANA" não casa com "SANTANA DO LIVRAMENTO", nem
-// "SANTA MARIA" com "SANTA MARIA DO HERVAL". Vale "COMARCA DE PASSO FUNDO", "VARA DO TRABALHO DE PASSO FUNDO".
+// A comarca (ou a sede da vara) como nome inteiro no órgão julgador: "SANTANA" não casa com "SANTANA DO
+// LIVRAMENTO", nem "SANTA MARIA" com "SANTA MARIA DO HERVAL". Vale "COMARCA DE PASSO FUNDO", "VARA DO
+// TRABALHO DE PASSO FUNDO", "CEJUSC JT PASSO FUNDO". Pontuação não importa ("SANT'ANA" = "SANT ANA").
 const escaparRe = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-export function criarNaComarca(comarca) {
-  if (!comarca) return () => true;
-  const re = new RegExp(`(^|[^A-Z])${escaparRe(semAcento(comarca).toUpperCase())}(?![A-Z])(?!\\s+(DO|DA|DE|DOS|DAS)\\s+[A-Z])`);
-  return (orgao) => re.test(semAcento(orgao || "").toUpperCase());
+const paraComparar = (t) => semAcento(t || "").toUpperCase().replace(/[^A-Z0-9]+/g, " ").trim();
+export function criarNaComarca(nomes) {
+  const lista = [].concat(nomes || []).filter(Boolean);
+  if (!lista.length) return () => true;
+  const res = lista.map((n) => new RegExp(` ${escaparRe(paraComparar(n))}(?= )(?! (DO|DA|DE|DOS|DAS) [A-Z])`));
+  return (orgao) => { const o = ` ${paraComparar(orgao)} `; return res.some((re) => re.test(o)); };
+}
+// Cada tribunal tem a própria sede para o município (scripts/jurisdicoes-rs.json): Camargo é da Comarca de
+// Marau, da Vara do Trabalho de Passo Fundo (ou do Posto de Marau) e da subseção federal de Passo Fundo.
+// Sem a tabela, vale a comarca para todos.
+const sigla = (t) => String(t || "").toUpperCase().replace(/[^A-Z0-9]/g, "");   // "TRT-4" → "TRT4"
+function criarNaJurisdicao(orgaos, comarca) {
+  const geral = criarNaComarca(comarca);
+  const porTribunal = new Map(Object.entries(orgaos || {}).map(([t, nomes]) => [sigla(t), criarNaComarca(nomes)]));
+  return (tribunal, orgao) => (porTribunal.get(sigla(tribunal)) || geral)(orgao);
 }
 
 const CLASSE_FISCAL = /EXECU[CÇ][AÃ]O FISCAL/i, JUIZADO = /JUIZADO ESPECIAL/i;
@@ -121,7 +133,7 @@ function linkOficial(u) {
 // rapida: um pedido só, sem escolher tribunal (o DJEN devolve de todos), filtrado aqui pelos tribunais
 // da cidade. Para a maioria das lojas (menos de 100 publicações) já é o resultado completo, com 1 pedido
 // em vez de 3. É o que a varredura do navegador usa para colorir o mapa.
-export async function consultarEmpresa({ razao, cnpj, comarca, tribunais, natureza }, pedir, aoProgresso, { emParalelo = false, paginas = PAGINAS, rapida = false } = {}) {
+export async function consultarEmpresa({ razao, cnpj, comarca, orgaos, tribunais, natureza }, pedir, aoProgresso, { emParalelo = false, paginas = PAGINAS, rapida = false } = {}) {
   let cortado = false;
   // Quando um tribunal tem mais publicações do que dá para ler, guarda a data da mais antiga lida:
   // a lista só está completa daí em diante. Empresa grande (banco, rede) esgota 500 publicações do
@@ -130,7 +142,7 @@ export async function consultarEmpresa({ razao, cnpj, comarca, tribunais, nature
   const alvo = normalNome(razao);
   const ehAlvo = criarEhAlvo(razao, alvo, natureza);
   const ehParte = (it) => (it.destinatarios || []).some((d) => ehAlvo(d.nome));
-  const naComarca = criarNaComarca(comarca);
+  const naJurisdicao = criarNaJurisdicao(orgaos, comarca);
   const porProcesso = new Map();
   let publicacoes = 0, descartadas = 0, foraDaComarca = 0, feitos = 0;
   async function lerTribunal(tribunal) {   // tribunal null = todos de uma vez (modo rápido)
@@ -147,7 +159,7 @@ export async function consultarEmpresa({ razao, cnpj, comarca, tribunais, nature
         // terceira (ex.: empregadora mandada descontar pensão de alguém) ou é um sobrenome comum.
         if (!tribunais.includes(it.siglaTribunal)) continue;   // modo rápido: tribunal de outro estado
         if (!ehParte(it)) { descartadas++; continue; }
-        if (!naComarca(it.nomeOrgao)) { foraDaComarca++; continue; }
+        if (!naJurisdicao(it.siglaTribunal, it.nomeOrgao)) { foraDaComarca++; continue; }
         const numero = it.numeroprocessocommascara || it.numero_processo;
         const p = porProcesso.get(numero) || { numero, tribunal: it.siglaTribunal, classe: it.nomeClasse, orgao: it.nomeOrgao, datas: [], partes: new Map() };
         p.datas.push(it.data_disponibilizacao);
