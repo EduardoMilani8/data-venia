@@ -25,7 +25,18 @@ conteudo.addEventListener("click", async (ev) => {
   const copiar = ev.target.closest(".copiar");
   if (copiar) {
     try { await navigator.clipboard.writeText(copiar.dataset.numero); copiar.textContent = "Copiado"; }
-    catch { copiar.textContent = "Não deu para copiar"; }
+    catch {
+      // Sem acesso à área de transferência (navegador antigo, permissão negada): seleciona o número,
+      // para a pessoa copiar pelo menu do aparelho.
+      const numero = copiar.closest(".proc-corpo")?.querySelector(".proc-num");
+      if (numero) {
+        const faixa = document.createRange();
+        faixa.selectNodeContents(numero);
+        getSelection().removeAllRanges();
+        getSelection().addRange(faixa);
+        copiar.textContent = "Número selecionado";
+      } else copiar.textContent = "Não deu para copiar";
+    }
     setTimeout(() => (copiar.textContent = "Copiar número"), 1800);
     return;
   }
