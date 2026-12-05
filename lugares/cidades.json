@@ -1,0 +1,12 @@
+[
+ {
+  "slug": "passo-fundo",
+  "nome": "Passo Fundo",
+  "uf": "RS",
+  "lat": -28.26061,
+  "lng": -52.40001,
+  "raio": 7491,
+  "lugares": 267,
+  "revisada": true
+ }
+]
