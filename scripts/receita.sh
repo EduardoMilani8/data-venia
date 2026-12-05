@@ -22,18 +22,21 @@ TOKEN="gn672Ad4CF8N6TK"   # compartilhamento público da Receita (não é segred
 BASE="https://arquivos.receitafederal.gov.br/public.php/webdav/Dados/Cadastros/CNPJ/$LANC"
 mkdir -p "$OUT"
 
-# Até 5 tentativas; cada uma retoma do ponto onde parou (-C -). Só lê depois que "unzip -t" confere o zip
-# inteiro. Se não der, sai com erro (e o script inteiro para: nada de resultado incompleto em silêncio).
+# Retoma de onde parou (-C -): o servidor da Receita derruba conexões longas a cada poucas centenas de MB.
+# Só lê depois que "unzip -t" confere o zip inteiro. Zip incompleto nunca é apagado (retomar é o que
+# funciona); só o completo e corrompido recomeça do zero. Sem sucesso, sai com erro e o script para.
 baixar() {
-  local zip="$OUT/.$1"
-  for t in 1 2 3 4 5; do
-    curl -sS --fail -C - --retry 5 --retry-delay 10 --retry-all-errors -u "$TOKEN:" -o "$zip" "$BASE/$1" \
+  local zip="$OUT/.$1" total
+  total=$(curl -sSI --fail -u "$TOKEN:" "$BASE/$1" | tr -d '\r' | awk 'tolower($1)=="content-length:" {print $2}' | tail -1)
+  for t in $(seq 1 12); do
+    curl -sS --fail -C - --retry 8 --retry-delay 10 --retry-all-errors -u "$TOKEN:" -o "$zip" "$BASE/$1" \
       && unzip -tqq "$zip" >/dev/null 2>&1 && break
-    echo "  [$(date +%T)] $1: download incompleto ou corrompido (tentativa $t de 5)" >&2
-    unzip -tqq "$zip" >/dev/null 2>&1 || [ "$t" -lt 3 ] || rm -f "$zip"   # da 3ª em diante, recomeça do zero
-    sleep 15
+    local tem; tem=$(stat -c %s "$zip" 2>/dev/null || echo 0)
+    echo "  [$(date +%T)] $1: $((tem / 1048576)) de $((${total:-0} / 1048576)) MB, retomando (tentativa $t de 12)" >&2
+    if [ -n "$total" ] && [ "$tem" -ge "$total" ] && ! unzip -tqq "$zip" >/dev/null 2>&1; then rm -f "$zip"; fi
+    sleep 20
   done
-  unzip -tqq "$zip" >/dev/null 2>&1 || { echo "  [$(date +%T)] $1: FALHOU depois de 5 tentativas" >&2; rm -f "$zip"; return 1; }
+  unzip -tqq "$zip" >/dev/null 2>&1 || { echo "  [$(date +%T)] $1: FALHOU depois de 12 tentativas" >&2; return 1; }
   unzip -p "$zip" | iconv -f ISO-8859-1 -t UTF-8
   rm -f "$zip"
 }
@@ -50,8 +53,9 @@ filtrar_estab() {
 export -f filtrar_estab
 
 echo "[$(date +%T)] Estabelecimentos (10 arquivos, 3 por vez)…"
-seq 0 9 | xargs -P 3 -I{} bash -c 'filtrar_estab Estabelecimentos{}.zip > "'"$OUT"'/estab.{}.part" && echo "  [$(date +%T)] Estabelecimentos{} ok: $(wc -l < "'"$OUT"'/estab.{}.part") linhas"'
-cat "$OUT"/estab.*.part > "$OUT/estabelecimentos.csv" && rm "$OUT"/estab.*.part
+# Cada parte concluída ganha um marcador .ok: rodando de novo depois de uma falha, ela não é baixada outra vez.
+seq 0 9 | xargs -P 3 -I{} bash -c '[ -f "'"$OUT"'/estab.{}.ok" ] || { filtrar_estab Estabelecimentos{}.zip > "'"$OUT"'/estab.{}.part" && touch "'"$OUT"'/estab.{}.ok" && echo "  [$(date +%T)] Estabelecimentos{} ok: $(wc -l < "'"$OUT"'/estab.{}.part") linhas"; }'
+cat "$OUT"/estab.*.part > "$OUT/estabelecimentos.csv" && rm "$OUT"/estab.*.part "$OUT"/estab.*.ok
 cut -d';' -f1 "$OUT/estabelecimentos.csv" | sort -u > "$OUT/basicos.txt"
 echo "[$(date +%T)] $(wc -l < "$OUT/estabelecimentos.csv") estabelecimentos ativos, $(wc -l < "$OUT/basicos.txt") empresas"
 
@@ -62,8 +66,8 @@ filtrar_empresas() {
 }
 export -f filtrar_empresas
 echo "[$(date +%T)] Empresas (10 arquivos)…"
-seq 0 9 | xargs -P 3 -I{} bash -c 'filtrar_empresas Empresas{}.zip "'"$OUT"'/basicos.txt" > "'"$OUT"'/emp.{}.part"'
-cat "$OUT"/emp.*.part > "$OUT/empresas.csv" && rm "$OUT"/emp.*.part
+seq 0 9 | xargs -P 3 -I{} bash -c '[ -f "'"$OUT"'/emp.{}.ok" ] || { filtrar_empresas Empresas{}.zip "'"$OUT"'/basicos.txt" > "'"$OUT"'/emp.{}.part" && touch "'"$OUT"'/emp.{}.ok"; }'
+cat "$OUT"/emp.*.part > "$OUT/empresas.csv" && rm "$OUT"/emp.*.part "$OUT"/emp.*.ok
 echo "[$(date +%T)] $(wc -l < "$OUT/empresas.csv") empresas"
 # Toda empresa dos estabelecimentos precisa ter razão social; faltar é sinal de download incompleto.
 FALTAM=$(( $(wc -l < "$OUT/basicos.txt") - $(cut -d';' -f1 "$OUT/empresas.csv" | sort -u | wc -l) ))
