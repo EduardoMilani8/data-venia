@@ -39,15 +39,15 @@
     <p>A fachada quase nunca tem o nome que está no registro: o Stok Center, por exemplo, é da Comercial Zaffari. Para cada loja do mapa, o Data Venia procura na Receita a unidade cujo nome, endereço e atividade mais combinam com ela.</p>
     <p>Essa ligação pode errar, e errar aqui seria mostrar processos de outra empresa. Por isso:</p>
     <ul>
-      <li>Nas cidades revisadas uma a uma, como Passo Fundo, cada ligação duvidosa foi conferida à mão.</li>
-      <li>Nas outras, só entram as ligações em que nome, endereço e atividade batem com folga. Ficam de fora algumas lojas, mas não entra loja com a empresa errada.</li>
+      <li>Em Passo Fundo, as ligações duvidosas passaram por uma revisão uma a uma, e algumas ainda estão em aberto.</li>
+      <li>Nas cidades sem revisão, só entram as ligações em que nome, endereço e atividade batem com folga. Ficam de fora algumas lojas.</li>
       <li>Quando a loja está no nome de outra empresa, a ficha avisa. Quando a empresa tem várias unidades na cidade e não dá para saber qual é aquela, a ficha mostra só o CNPJ da empresa.</li>
     </ul>
-    <p>Os processos são da empresa, não da loja: todas as unidades de uma rede mostram a mesma lista.</p>
+    <p>Isso reduz, mas não elimina, o risco de erro. Os processos são da empresa, não da loja: todas as unidades de uma rede mostram a mesma lista.</p>
 
     <h2>Como ler o mapa</h2>
     <ul class="legenda">
-      <li><span class="ponto" style="--cor: var(--consumidor)"></span>Consumidor</li>
+      <li><span class="ponto" style="--cor: var(--consumidor)"></span>Consumidor (juizado especial)</li>
       <li><span class="ponto" style="--cor: var(--trabalhista)"></span>Trabalhista</li>
       <li><span class="ponto" style="--cor: var(--tributario)"></span>Tributário</li>
       <li><span class="ponto" style="--cor: var(--civel)"></span>Cível</li>
@@ -57,23 +57,26 @@
     <p>A cor de cada loja é o tipo de processo mais comum contra a empresa, e o tamanho cresce com a quantidade.</p>
 
     <h2>O que um processo quer dizer</h2>
-    <p>Ter processo não significa culpa. Muitos terminam em acordo ou são arquivados, e empresas grandes, que atendem muita gente, naturalmente têm mais. Os processos que a própria empresa moveu, como cobranças, aparecem separados e não pesam contra ela.</p>
-    <p>A lista pode estar incompleta: só aparecem processos que tiveram alguma publicação no Diário de Justiça Eletrônico, na comarca da cidade. Processos sem publicação, de outras comarcas ou mais antigos podem não estar aqui.</p>
+    <p>Ter processo não significa culpa. Muitos terminam em acordo ou são arquivados, e empresas grandes, que atendem muita gente, naturalmente têm mais. Quando dá para saber que foi a própria empresa que entrou com o processo, como numa cobrança, ele aparece separado e não pesa contra ela.</p>
+    <p>A lista pode estar incompleta: só aparecem processos que tiveram alguma publicação no Diário de Justiça Eletrônico, na comarca da cidade. Processos sem publicação, de outras comarcas ou mais antigos podem não estar aqui. Para empresas muito grandes, o Diário tem publicações demais para ler todas; a ficha avisa até que data deu para ler.</p>
+    <p>“Com publicação nos últimos 18 meses” quer dizer só isso: o processo teve alguma publicação recente. Não quer dizer que ainda esteja em andamento.</p>
 
     <h2>Privacidade</h2>
     <ul>
-      <li>Nomes de pessoas nunca aparecem. Quando a outra parte de um processo é uma pessoa, a ficha mostra só “Pessoa física (nome omitido)”.</li>
-      <li>Microempreendedores individuais e empresários individuais ficam fora do mapa, porque o nome da empresa é o nome de alguém.</li>
-      <li>Empresa que leva o nome de uma pessoa aparece sem esse nome.</li>
+      <li>Quando a outra parte de um processo é uma pessoa, a ficha mostra só “Pessoa física (nome omitido)”.</li>
+      <li>Microempreendedores individuais, empresários individuais e escritórios de advocacia de um advogado só ficam fora do mapa, porque o nome da empresa é o nome de alguém. Consultórios e escritórios que levam o nome de quem atende também ficam fora.</li>
+      <li>Quando o nome registrado de uma empresa pode ser o de uma pessoa, ele não aparece. Na dúvida, escondemos.</li>
+      <li>Os links para conferir um processo levam ao documento oficial do tribunal, que pode trazer nomes.</li>
     </ul>
     <p>O Data Venia não tem servidor próprio nem contador de visitas. A sua localização é usada no seu aparelho, para escolher as lojas em volta. Alguns serviços são chamados pelo seu navegador e, como em qualquer site, veem o seu endereço de internet:</p>
     <ul>
       <li>a CARTO, que desenha o mapa de fundo da região que aparece na tela;</li>
       <li>o DJEN, que recebe o nome das empresas consultadas;</li>
       <li>o OpenStreetMap, só se você digitar um endereço no computador;</li>
-      <li>Google Fonts e unpkg, de onde vêm as letras e a biblioteca do mapa.</li>
+      <li>Google Fonts e unpkg, de onde vêm as letras e a biblioteca do mapa;</li>
+      <li>o GitHub, onde o site está hospedado.</li>
     </ul>
-    <p>No seu navegador ficam guardados os processos consultados, por um dia, e o endereço que você digitar no computador, até você escolher usar a localização do aparelho.</p>
+    <p>No seu navegador ficam guardados os processos consultados (depois de um dia, são consultados de novo), a sua preferência de tema e o endereço que você digitar no computador, até você escolher usar a localização do aparelho.</p>
 
     <section id="correcao" hidden>
       <h2>Encontrou algo errado?</h2>

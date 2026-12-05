@@ -704,7 +704,7 @@ const PRECISAO_FRACA = 300;
 
 function rotuloLocal() {
   const c = estado.centro, p = estado.posicao;
-  const extra = p?.precisao ? `, precisão de ${formatarDistancia(p.precisao)}` : ", raio de 1 km";
+  const extra = p?.precisao ? `, precisão de ${formatarDistancia(p.precisao)}` : ", raio de 2 km";
   document.getElementById("local-label").textContent = `${c.nome}${extra}`;
   // Posição chutada pelo IP: o convite para digitar o endereço fica mais visível.
   document.getElementById("btn-endereco").classList.toggle("destaque", p?.precisao > PRECISAO_FRACA);

@@ -15,7 +15,7 @@ Como funciona: as lojas de cada cidade e a empresa por trás de cada uma (loja �
 
 - Mapa 3D com prédios, pins coloridos pelo tipo de processo (consumidor, trabalhista, tributário, cível) e tamanho pela quantidade
 - Tema claro de dia e escuro à noite, pelo nascer e pôr do sol de onde você está, com opção de fixar um tema
-- Painel da empresa com processos expansíveis, resumo, valor e últimas movimentações
+- Painel da empresa com os processos em que ela é ré, a última publicação de cada um e links para conferir no tribunal
 - Filtros por tipo, busca por nome ou CNPJ, mapa de calor do bairro
 - Funciona no celular (o painel vira uma folha que sobe de baixo) e respeita "reduzir movimento"
 

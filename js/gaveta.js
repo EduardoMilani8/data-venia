@@ -35,7 +35,7 @@ function avisoMarca(emp) {
     // "registrada no nome de" serve para marca própria (Stok Center) e para franquia (O Boticário de um franqueado).
     ? `Esta loja está registrada no nome de <strong>${esc(nomeBonito(emp.marcaDe))}</strong>. É esse nome que aparece nos processos, e eles valem para a empresa inteira, não só para esta unidade.`
     : "Os processos valem para a empresa inteira, não só para esta unidade.";
-  const irmas = outras > 0 ? ` Outras ${outras} ${outras === 1 ? "loja" : "lojas"} neste mapa são da mesma empresa.` : "";
+  const irmas = outras === 1 ? " Outra loja neste mapa é da mesma empresa." : outras > 1 ? ` Outras ${outras} lojas neste mapa são da mesma empresa.` : "";
   return `<p class="emp-marca">${quem}${irmas}</p>`;
 }
 
@@ -111,7 +111,7 @@ export function abrirGaveta(emp, processos, leitura, cat, fecharCb, comoAutora =
     <div class="emp-placar">
       <div class="placar-num" data-alvo="${n}">0</div>
       <div class="placar-texto">
-        processo${n > 1 ? "s" : ""} contra a empresa, ${ativos} em andamento
+        processo${n > 1 ? "s" : ""} em que a empresa é ré, ${ativos} com publicação nos últimos 18 meses
         <div class="barra-tipos" role="img" aria-label="${porTipo.map(([k, q]) => `${q} ${TIPOS_PROCESSO[k].nome}`).join(", ")}">
           ${porTipo.map(([k, q]) => `<span style="flex:${q};--cor:var(--${k})"></span>`).join("")}
         </div>
@@ -121,11 +121,11 @@ export function abrirGaveta(emp, processos, leitura, cat, fecharCb, comoAutora =
     <ul class="lista-proc">
       ${processos.map((p, i) => cartao(p, i)).join("")}
     </ul>
-    ${emp.totalProcessos > emp.processos?.length ? `<p class="aviso-partes">Mostrando os ${emp.processos.length} mais recentes de ${emp.totalProcessos.toLocaleString("pt-BR")} processos da empresa no país todo.</p>` : ""}
+    ${emp.totalProcessos > emp.processos?.length ? `<p class="aviso-partes">Mostrando os ${emp.processos.length} mais recentes de ${emp.totalProcessos.toLocaleString("pt-BR")} processos encontrados.</p>` : ""}
     ` : `
     <div class="vazio">
       <p><strong>${desde ? `Nenhum processo contra a empresa nas publicações desde ${esc(desde)}.` : "Nenhum processo contra a empresa."}</strong></p>
-      <p>Nos tipos de processo selecionados, este CNPJ não aparece como réu em nenhuma ação.</p>
+      <p>No Diário de Justiça desta comarca, a empresa não aparece como ré nos tipos de processo selecionados. Isso não garante que ela não tenha processos.</p>
     </div>`}
     ${secaoAutora(comoAutora)}
     ${n || comoAutora.length ? `<p class="aviso-partes">Nomes de pessoas físicas ficam ocultos. Ter processo não significa culpa: muitos são arquivados ou terminam em acordo.</p>` : ""}
