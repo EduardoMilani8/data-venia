@@ -1,4 +1,4 @@
-import { carregarEmpresas, MODO, buscarAoVivo, prepararDatas, jaGuardadas, iniciarVarredura } from "./dados/provedor.js";
+import { carregarEmpresas, MODO, buscarAoVivo, prepararDatas, jaGuardadas, iniciarVarredura, ForaDaCobertura } from "./dados/provedor.js";
 import { TIPOS_PROCESSO } from "./dados/demo.js";
 import { lerHistorico } from "./classificacao.js";
 import { abrirGaveta, fecharGaveta, gavetaAberta, gavetaBuscando, gavetaFalhou } from "./gaveta.js";
@@ -711,7 +711,9 @@ function atualizarPosicao(nova) {
 // Gera as empresas de novo ao redor da posição certa, sem recarregar a página.
 async function recentrar(nova) {
   if (gavetaAberta()) desselecionar();
-  const empresas = await carregarEmpresas(nova);
+  let empresas;
+  // A posição afinada pode cair fora da cidade (ou a rede falhar): fica o que já está na tela.
+  try { empresas = await carregarEmpresas(nova); } catch { return; }
   estado.centro = { ...estado.centro, lat: nova.lat, lng: nova.lng };
   estado.empresas = anotarEmpresas(empresas);
   estado.porId = new Map(empresas.map((e) => [e.id, e]));
@@ -846,6 +848,26 @@ function montarEndereco() {
 
 function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
 
+// ---------- Fora das cidades cobertas ----------
+// Em vez de abrir um mapa vazio, a abertura vira um convite: as cidades que já existem e a demonstração.
+function mostrarForaDaCobertura(centro, cidades) {
+  const caixa = document.getElementById("intro-fora");
+  const status = document.getElementById("intro-status");
+  status.textContent = centro.falha
+    ? `Não deu para saber onde você está. ${centro.falha}`
+    : "O Data Venia ainda não chegou aqui.";
+  const perto = (c) => (centro.falha ? "" : ` <small>a ${formatarDistancia(distanciaMetros(centro, c))}</small>`);
+  const ordem = centro.falha ? cidades : [...cidades].sort((a, b) => distanciaMetros(centro, a) - distanciaMetros(centro, b));
+  caixa.querySelector(".fora-cidades").innerHTML = ordem.map((c) => {
+    const url = new URL(location.pathname, location.origin);
+    url.searchParams.set("lat", c.lat); url.searchParams.set("lng", c.lng); url.searchParams.set("nome", `Centro de ${c.nome}`);
+    return `<li><a href="${esc(url.pathname + url.search)}">${esc(c.nome)}, ${esc(c.uf)}${perto(c)}</a></li>`;
+  }).join("");
+  caixa.hidden = false;
+  document.getElementById("intro").setAttribute("aria-hidden", "false");
+  caixa.querySelector("a")?.focus({ preventScroll: true });
+}
+
 // ---------- Início ----------
 async function iniciar() {
   const status = document.getElementById("intro-status");
@@ -861,6 +883,7 @@ async function iniciar() {
   try {
     [empresas] = await Promise.all([carregarEmpresas(centro), mapaPronto]);
   } catch (err) {
+    if (err instanceof ForaDaCobertura) return mostrarForaDaCobertura(centro, err.cidades);
     status.textContent = `Não deu para carregar as empresas. ${err.message}`;
     return;
   }

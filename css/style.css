@@ -101,6 +101,18 @@ button { font: inherit; color: inherit; }
   font-size: clamp(40px, 8vw, 84px); letter-spacing: -0.03em; line-height: 0.95;
 }
 .intro-sub { color: var(--texto-2); max-width: 46ch; }
+/* Fora das cidades cobertas: a abertura lista as cidades que existem */
+.fora { display: grid; gap: 14px; justify-items: center; margin-top: 18px; }
+.fora p { margin: 0; color: var(--texto-2); }
+.fora-cidades { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; width: min(320px, 100%); }
+.fora-cidades a {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  padding: 12px 16px; border-radius: 12px; border: 1px solid var(--linha);
+  color: var(--texto); text-decoration: none; font-weight: 600;
+}
+.fora-cidades a:hover, .fora-cidades a:focus-visible { border-color: var(--texto-2); outline: none; }
+.fora-cidades small { color: var(--texto-3); font-weight: 400; }
+.fora-demo { color: var(--texto-2); font-size: 14px; }
 
 /* ---------- Topo ---------- */
 .topbar {
