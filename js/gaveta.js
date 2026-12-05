@@ -95,12 +95,18 @@ export function abrirGaveta(emp, processos, leitura, cat, fecharCb, comoAutora =
   const n = processos.length;
   const ativos = processos.filter((p) => p.ativo).length;
 
+  // Lista cortada (empresa com publicações demais no estado): diz até onde deu para ler.
+  const desde = emp.cobreDesde ? data.format(new Date(`${emp.cobreDesde}T12:00:00`)) : null;
+  const avisoCorte = desde
+    ? `<p class="aviso-corte">Lista incompleta: esta empresa tem publicações demais no Diário de Justiça do estado, e só deu para ler as publicadas desde ${esc(desde)}. Processos sem publicação nesse período não aparecem aqui.</p>`
+    : "";
+
   const porTipo = Object.keys(TIPOS_PROCESSO)
     .map((k) => [k, processos.filter((p) => p.categoria === k).length])
     .filter(([, q]) => q);
 
   conteudo.innerHTML = `${cabeca(emp, cat)}
-
+    ${avisoCorte}
     ${n ? `
     <div class="emp-placar">
       <div class="placar-num" data-alvo="${n}">0</div>
@@ -118,7 +124,7 @@ export function abrirGaveta(emp, processos, leitura, cat, fecharCb, comoAutora =
     ${emp.totalProcessos > emp.processos?.length ? `<p class="aviso-partes">Mostrando os ${emp.processos.length} mais recentes de ${emp.totalProcessos.toLocaleString("pt-BR")} processos da empresa no país todo.</p>` : ""}
     ` : `
     <div class="vazio">
-      <p><strong>Nenhum processo contra a empresa.</strong></p>
+      <p><strong>${desde ? `Nenhum processo contra a empresa nas publicações desde ${esc(desde)}.` : "Nenhum processo contra a empresa."}</strong></p>
       <p>Nos tipos de processo selecionados, este CNPJ não aparece como réu em nenhuma ação.</p>
     </div>`}
     ${secaoAutora(comoAutora)}

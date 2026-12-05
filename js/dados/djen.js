@@ -72,16 +72,23 @@ function linkOficial(u) {
 // em vez de 3. É o que a varredura do navegador usa para colorir o mapa.
 export async function consultarEmpresa({ razao, cnpj, comarca, tribunais }, pedir, aoProgresso, { emParalelo = false, paginas = PAGINAS, rapida = false } = {}) {
   let cortado = false;
+  // Quando um tribunal tem mais publicações do que dá para ler, guarda a data da mais antiga lida:
+  // a lista só está completa daí em diante. Empresa grande (banco, rede) esgota 500 publicações do
+  // estado em poucos dias, e sem esse aviso pareceria ter quase nenhum processo.
+  const cortes = [];
   const alvo = normalNome(razao);
   const porProcesso = new Map();
   let publicacoes = 0, descartadas = 0, foraDaComarca = 0, feitos = 0;
   async function lerTribunal(tribunal) {   // tribunal null = todos de uma vez (modo rápido)
+    let maisAntiga = null;
     for (let pagina = 1; pagina <= paginas; pagina++) {
       const r = await pedir({ nomeParte: alvo, ...(tribunal && { siglaTribunal: tribunal }), itensPorPagina: 100, pagina });
       aoProgresso?.({ tribunal, pagina, pedidos: ++feitos });
       const itens = r.items || [];
       for (const it of itens) {
         publicacoes++;
+        const dia = String(it.data_disponibilizacao || "").slice(0, 10);
+        if (/^\d{4}-\d{2}-\d{2}$/.test(dia) && (!maisAntiga || dia < maisAntiga)) maisAntiga = dia;
         // Só conta quando a empresa é PARTE (destinatária). Mencionada só no texto, ela costuma ser
         // terceira (ex.: empregadora mandada descontar pensão de alguém) ou é um sobrenome comum.
         if (!tribunais.includes(it.siglaTribunal)) continue;   // modo rápido: tribunal de outro estado
@@ -103,7 +110,7 @@ export async function consultarEmpresa({ razao, cnpj, comarca, tribunais }, pedi
         porProcesso.set(numero, p);
       }
       if (itens.length < 100) break;
-      if (pagina === paginas) cortado = true;
+      if (pagina === paginas) { cortado = true; if (maisAntiga) cortes.push(maisAntiga); }
     }
   }
   if (rapida) await lerTribunal(null);
@@ -129,5 +136,7 @@ export async function consultarEmpresa({ razao, cnpj, comarca, tribunais }, pedi
       }],
     };
   });
-  return { processos, publicacoes, descartadas, foraDaComarca, pedidos: feitos, cortado };
+  // Vários tribunais cortados: vale a data mais recente entre eles (antes dela, algum ficou de fora).
+  const cobreDesde = cortes.sort().at(-1) || null;
+  return { processos, publicacoes, descartadas, foraDaComarca, pedidos: feitos, cortado, cobreDesde };
 }

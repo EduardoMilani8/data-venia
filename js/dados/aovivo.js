@@ -64,7 +64,8 @@ function criarPedir(busca) {
 // ---------- Guardado neste navegador ----------
 // v2: os resultados passaram a trazer o link do documento no tribunal.
 // "parcial" = veio da varredura rápida (1 página por tribunal) e a empresa tinha mais.
-const chave = (basico) => `data-venia:djen:v2:${basico}`;
+// v3: passou a guardar "cobreDesde". As v2 de empresas grandes eram listas cortadas tidas como completas.
+const chave = (basico) => `data-venia:djen:v3:${basico}`;
 function lerGuardado(basico) {
   try {
     const g = JSON.parse(localStorage.getItem(chave(basico)));
@@ -117,7 +118,9 @@ function iniciar(emp, tipo, paginas) {
     { emParalelo: true, paginas, rapida: tipo === "fundo" })
     .then((r) => {
       const processos = r.processos.map((p, i) => converterProcesso(p, basico, i)).sort(maisRecentes);
-      const dados = { processos, totalProcessos: processos.length, parcial: r.cortado && paginas < PAGINAS };
+      // parcial: da varredura rápida, o clique lê de novo. cobreDesde: lido no máximo e ainda cortado.
+      const dados = { processos, totalProcessos: processos.length, parcial: r.cortado && paginas < PAGINAS,
+        cobreDesde: r.cortado && paginas >= PAGINAS ? r.cobreDesde : null };
       guardar(basico, dados);
       return dados;
     })

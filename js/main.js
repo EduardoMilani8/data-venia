@@ -364,12 +364,12 @@ function abrirSelecionada() {
 let redesenhoPendente = false;
 // Resultado parcial (varredura rápida) colore o mapa; o completo (clique) substitui o parcial, nunca o contrário.
 // O resultado vale para todas as unidades da mesma empresa no mapa (os processos são da empresa).
-function aplicarResultado(emp, { processos, totalProcessos, parcial = false }) {
+function aplicarResultado(emp, { processos, totalProcessos, parcial = false, cobreDesde = null }) {
   const alvo = empresaDe(emp);
   let mudou = false;
   for (const e of estado.empresas) {
     if (empresaDe(e) !== alvo || !(e.consultado === false || (e.parcial && !parcial))) continue;
-    Object.assign(e, { processos: prepararDatas(processos), totalProcessos, consultado: true, parcial });
+    Object.assign(e, { processos: prepararDatas(processos), totalProcessos, consultado: true, parcial, cobreDesde });
     mudou = true;
   }
   if (!mudou) return;
