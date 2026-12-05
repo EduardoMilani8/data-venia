@@ -37,6 +37,21 @@ export function normalNome(s) {
 }
 // Palavras inteiras do nome, sem acento, em maiúsculas.
 const fichasNome = (s) => semAcento(s || "").toUpperCase().replace(/[^A-Z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
+const temCia = (s) => /(^|[^A-Z])(CIA|COMPANHIA)([^A-Z]|$)/.test(semAcento(s || "").toUpperCase());
+// Forma de empresa escrita no nome (para não confundir "FULANO LTDA" com a pessoa FULANO).
+const FORMA_PJ = /(^|[^A-Z])(LTDA|LIMITADA|EIRELI|EPP|ME|CIA|COMPANHIA|SOCIEDADE|S\s*[./]\s*A)([^A-Z.]|\.|$)/;
+
+// O destinatário da publicação é a empresa procurada? Mesmo nome sem os sufixos e, além disso:
+//  - "& CIA" faz parte da identidade ("BORDIGNON & CIA LTDA" não é "BORDIGNON LTDA");
+//  - se o nome da empresa pode ser o de uma pessoa, o destinatário precisa vir escrito como empresa,
+//    senão os processos da pessoa física de mesmo nome entram na ficha da empresa.
+function criarEhAlvo(razao, alvo, natureza) {
+  const cia = temCia(razao);
+  const exigirForma = !nomeDeEmpresaSeguro(razao, natureza);
+  return (nome) => normalNome(nome) === alvo && temCia(nome) === cia &&
+    (!exigirForma || FORMA_PJ.test(semAcento(nome || "").toUpperCase()));
+}
+
 // Parece empresa ou órgão público? Só então o nome pode aparecer no app (e ainda passa por
 // nomeDeEmpresaSeguro). Palavras inteiras; S.A. só com pontuação ("DE SA" é o sobrenome Sá).
 const PALAVRAS_PJ = new Set(`LTDA LIMITADA EIRELI EPP ME BANCO CAIXA COMPANHIA CIA COOPERATIVA ASSOCIACAO SINDICATO
@@ -104,7 +119,7 @@ export async function consultarEmpresa({ razao, cnpj, comarca, tribunais, nature
   // estado em poucos dias, e sem esse aviso pareceria ter quase nenhum processo.
   const cortes = [];
   const alvo = normalNome(razao);
-  const ehAlvo = (nome) => normalNome(nome) === alvo;
+  const ehAlvo = criarEhAlvo(razao, alvo, natureza);
   const ehParte = (it) => (it.destinatarios || []).some((d) => ehAlvo(d.nome));
   const porProcesso = new Map();
   let publicacoes = 0, descartadas = 0, foraDaComarca = 0, feitos = 0;
