@@ -1,5 +1,22 @@
-// Consulta ao Overpass (OpenStreetMap), usada por osm.mjs e ruas.mjs.
+// Consulta ao Overpass (OpenStreetMap), usada por osm.mjs, ruas.mjs e rs.mjs.
 import net from "node:net";
+
+// Nome de arquivo da cidade: sem acento, minúsculas, só letras, números e hífen ("Sant'Ana do Livramento"
+// → "santana-do-livramento"; "Xangri-lá" → "xangri-la").
+export const slugDe = (cidade) => cidade.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+  .replace(/\s+/g, "-").replace(/[^a-z0-9-]/g, "").replace(/-+/g, "-");
+
+// Argumentos comuns de osm.mjs e ruas.mjs: "<cidade>" [UF] [--rel <id da relação no OSM>].
+// Com --rel, a área é o contorno exato do município (sem depender do nome, que pode repetir ou divergir).
+export function areaDaCidade(argv) {
+  const i = argv.indexOf("--rel");
+  const rel = i >= 0 ? Number(argv[i + 1]) : null;
+  const [cidade = "Passo Fundo", uf] = argv.filter((a, k) => !a.startsWith("--") && argv[k - 1] !== "--rel");
+  const area = rel ? `area(${3600000000 + rel})->.cidade;`
+    : uf ? `area["ISO3166-2"="BR-${uf}"]->.uf;\nrel(area.uf)["name"="${cidade}"]["boundary"="administrative"]["admin_level"="8"];\nmap_to_area->.cidade;`
+    : `area["name"="${cidade}"]["boundary"="administrative"]["admin_level"="8"]->.cidade;`;
+  return { cidade, area, slug: slugDe(cidade) };
+}
 
 // O Node dá só 250 ms para cada endereço do servidor responder; em conexões lentas isso não basta.
 net.setDefaultAutoSelectFamilyAttemptTimeout(3000);

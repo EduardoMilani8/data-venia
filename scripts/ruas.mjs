@@ -1,18 +1,14 @@
 // Passo 1b dos dados reais: as ruas com nome de uma cidade, com o traçado, direto do OpenStreetMap.
 // Serve para descobrir em que rua fica uma loja que não tem endereço no mapa.
-// Uso: node scripts/ruas.mjs "Passo Fundo" [RS]
+// Uso: node scripts/ruas.mjs "Passo Fundo" [RS] [--rel <id da relação do município no OSM>]
 // Saída: dados-reais/ruas-<cidade>.json  →  [{ nome, pontos: [[lat, lng], ...] }]
 
 import { writeFile, mkdir } from "node:fs/promises";
-import { perguntar } from "./overpass.mjs";
+import { perguntar, areaDaCidade } from "./overpass.mjs";
 
-const cidade = process.argv[2] || "Passo Fundo";
 // UF opcional: há nomes de cidade repetidos entre estados (ex.: "Bom Jesus"). Com ela, só vale a do estado.
-const uf = process.argv[3];
-const AREA = uf
-  ? `area["ISO3166-2"="BR-${uf}"]->.uf;\nrel(area.uf)["name"="${cidade}"]["boundary"="administrative"]["admin_level"="8"];\nmap_to_area->.cidade;`
-  : `area["name"="${cidade}"]["boundary"="administrative"]["admin_level"="8"]->.cidade;`;
-const slug = cidade.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, "-");
+// --rel <id>: o contorno do município no OSM (o lote do RS usa isso, sem depender do nome).
+const { cidade, area: AREA, slug } = areaDaCidade(process.argv.slice(2));
 
 const consulta = `
 [out:json][timeout:180];

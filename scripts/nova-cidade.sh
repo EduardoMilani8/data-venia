@@ -16,7 +16,7 @@ cd "$(dirname "$0")/.."
 CIDADE="${1:?nome da cidade, ex. \"Carazinho\"}"
 UF="${2:?UF, ex. RS}"
 LANC="${3:-$(date +%Y-%m)}"
-SLUG=$(echo "$CIDADE" | iconv -f utf8 -t ascii//TRANSLIT | tr '[:upper:]' '[:lower:]' | tr ' ' '-')
+SLUG=$(echo "$CIDADE" | iconv -f utf8 -t ascii//TRANSLIT | tr '[:upper:]' '[:lower:]' | tr ' ' '-' | sed 's/[^a-z0-9-]//g; s/--*/-/g')
 NOME_RF=$(echo "$CIDADE" | iconv -f utf8 -t ascii//TRANSLIT | tr '[:lower:]' '[:upper:]')
 D=dados-reais
 mkdir -p "$D"
