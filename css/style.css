@@ -407,6 +407,7 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
   width: 18px; height: 18px; border-radius: 50%; position: relative;
   background: #fff; border: 4px solid var(--trabalhista);
   box-shadow: 0 0 0 4px color-mix(in srgb, var(--trabalhista) 25%, transparent);
+  pointer-events: none;   /* não rouba o toque das lojas embaixo dele */
 }
 .voce::after {
   content: ""; position: absolute; left: 50%; top: 50%; width: 220px; height: 220px;
@@ -416,6 +417,20 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
   mask: radial-gradient(circle, #000 0 60%, transparent 70%);
 }
 @keyframes radar { to { transform: rotate(360deg); } }
+
+/* ---------- Escolha entre lojas no mesmo ponto ---------- */
+.maplibregl-popup.escolha .maplibregl-popup-content {
+  background: var(--painel-forte); color: var(--texto); border: 1px solid var(--linha);
+  border-radius: 14px; padding: 8px; box-shadow: var(--sombra); font-family: var(--corpo);
+  display: grid; gap: 4px;
+}
+.maplibregl-popup.escolha .maplibregl-popup-tip { display: none; }
+.escolha p { margin: 2px 6px 4px; font-size: 12px; color: var(--texto-2); }
+.escolha button {
+  text-align: left; min-height: 44px; padding: 8px 10px; border-radius: 10px; cursor: pointer;
+  border: 1px solid var(--linha); background: var(--superficie); font-weight: 600; font-size: 14px;
+}
+.escolha button:hover { background: var(--superficie-hover); }
 
 /* ---------- Dica ao passar o mouse ---------- */
 .maplibregl-popup.dica .maplibregl-popup-content {

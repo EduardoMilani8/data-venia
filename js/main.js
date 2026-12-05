@@ -346,8 +346,6 @@ function ligarInteracoes() {
     map.getCanvas().style.cursor = "";
     marcar("hover", estado.hover, false); estado.hover = null; dica.remove();
   });
-  map.on("click", "pontos", (ev) => selecionar(ev.features[0].properties.eid));
-
   map.on("mouseenter", "grupos", () => (map.getCanvas().style.cursor = "pointer"));
   map.on("mouseleave", "grupos", () => (map.getCanvas().style.cursor = ""));
   map.on("click", "grupos", async (ev) => {
@@ -356,11 +354,34 @@ function ligarInteracoes() {
     map.easeTo({ center: f.geometry.coordinates, zoom: zoom + 0.3, duration: 700 });
   });
 
+  // Toque com folga: o pino de loja sem processo tem ~13 px, pequeno para o dedo. Vale o pino mais perto
+  // dentro de 14 px do toque. Várias lojas praticamente no mesmo ponto (mesmo prédio) → lista para escolher.
+  const FOLGA = 14, JUNTAS = 8;
   map.on("click", (ev) => {
     if (!map.getLayer("pontos")) return;
-    if (!map.queryRenderedFeatures(ev.point, { layers: ["pontos", "grupos"] }).length && gavetaAberta()) desselecionar();
+    escolha.remove();
+    if (map.queryRenderedFeatures(ev.point, { layers: ["grupos"] }).length) return;   // o grupo cuida
+    const { x, y } = ev.point;
+    const achados = map.queryRenderedFeatures([[x - FOLGA, y - FOLGA], [x + FOLGA, y + FOLGA]], { layers: ["pontos"] });
+    if (!achados.length) { if (gavetaAberta()) desselecionar(); return; }
+    const vistos = new Set();
+    const porDistancia = achados
+      .filter((f) => !vistos.has(f.properties.eid) && vistos.add(f.properties.eid))
+      .map((f) => ({ f, p: map.project(f.geometry.coordinates) }))
+      .map((a) => ({ ...a, d: Math.hypot(a.p.x - x, a.p.y - y) }))
+      .sort((a, b) => a.d - b.d);
+    const maisPerto = porDistancia[0];
+    const juntas = porDistancia.filter((a) => Math.hypot(a.p.x - maisPerto.p.x, a.p.y - maisPerto.p.y) <= JUNTAS);
+    if (juntas.length === 1) return selecionar(maisPerto.f.properties.eid);
+    escolha.setLngLat(maisPerto.f.geometry.coordinates)
+      .setHTML(`<p>${juntas.length} lojas neste ponto</p>` + juntas.map((a) =>
+        `<button type="button" data-eid="${esc(a.f.properties.eid)}">${esc(a.f.properties.nome)}</button>`).join(""))
+      .addTo(map);
+    escolha.getElement().querySelectorAll("button").forEach((b) =>
+      b.addEventListener("click", () => { escolha.remove(); selecionar(b.dataset.eid); }));
   });
 }
+const escolha = new maplibregl.Popup({ className: "escolha", closeButton: false, closeOnClick: false, offset: 12, maxWidth: "260px" });
 
 function indiceDe(eid) { return estado.empresas.findIndex((e) => e.id === eid); }
 
