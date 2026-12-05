@@ -95,6 +95,15 @@ export function nomeDeEmpresaSeguro(razao, natureza) {
 }
 export const razaoComNomeDePessoa = (razao, natureza) => !nomeDeEmpresaSeguro(razao, natureza);
 
+// A comarca como nome inteiro no órgão julgador: "SANTANA" não casa com "SANTANA DO LIVRAMENTO", nem
+// "SANTA MARIA" com "SANTA MARIA DO HERVAL". Vale "COMARCA DE PASSO FUNDO", "VARA DO TRABALHO DE PASSO FUNDO".
+const escaparRe = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+export function criarNaComarca(comarca) {
+  if (!comarca) return () => true;
+  const re = new RegExp(`(^|[^A-Z])${escaparRe(semAcento(comarca).toUpperCase())}(?![A-Z])(?!\\s+(DO|DA|DE|DOS|DAS)\\s+[A-Z])`);
+  return (orgao) => re.test(semAcento(orgao || "").toUpperCase());
+}
+
 const CLASSE_FISCAL = /EXECU[CÇ][AÃ]O FISCAL/i, JUIZADO = /JUIZADO ESPECIAL/i;
 const POLO = { P: "PASSIVO", A: "ATIVO" };
 const mesesAtras = (data) => (Date.now() - new Date(data)) / (30.44 * 864e5);
@@ -121,6 +130,7 @@ export async function consultarEmpresa({ razao, cnpj, comarca, tribunais, nature
   const alvo = normalNome(razao);
   const ehAlvo = criarEhAlvo(razao, alvo, natureza);
   const ehParte = (it) => (it.destinatarios || []).some((d) => ehAlvo(d.nome));
+  const naComarca = criarNaComarca(comarca);
   const porProcesso = new Map();
   let publicacoes = 0, descartadas = 0, foraDaComarca = 0, feitos = 0;
   async function lerTribunal(tribunal) {   // tribunal null = todos de uma vez (modo rápido)
@@ -137,7 +147,7 @@ export async function consultarEmpresa({ razao, cnpj, comarca, tribunais, nature
         // terceira (ex.: empregadora mandada descontar pensão de alguém) ou é um sobrenome comum.
         if (!tribunais.includes(it.siglaTribunal)) continue;   // modo rápido: tribunal de outro estado
         if (!ehParte(it)) { descartadas++; continue; }
-        if (comarca && !semAcento(it.nomeOrgao || "").toUpperCase().includes(comarca)) { foraDaComarca++; continue; }
+        if (!naComarca(it.nomeOrgao)) { foraDaComarca++; continue; }
         const numero = it.numeroprocessocommascara || it.numero_processo;
         const p = porProcesso.get(numero) || { numero, tribunal: it.siglaTribunal, classe: it.nomeClasse, orgao: it.nomeOrgao, datas: [], partes: new Map() };
         p.datas.push(it.data_disponibilizacao);
