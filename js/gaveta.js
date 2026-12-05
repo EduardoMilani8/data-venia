@@ -8,6 +8,38 @@ let aoFechar = null;
 
 fechar.addEventListener("click", () => aoFechar?.());
 
+// Ficha de empresa grande: 50 cartões por vez. Montar centenas de uma vez travava o celular.
+const POR_VEZ = 50;
+let listaAtual = [];
+
+// Um ouvinte só para todos os cartões, inclusive os que chegam no "Mostrar mais".
+conteudo.addEventListener("click", async (ev) => {
+  const botao = ev.target.closest(".proc-botao");
+  if (botao) {
+    const item = botao.closest(".proc");
+    const abre = !item.classList.contains("aberto");
+    item.classList.toggle("aberto", abre);
+    botao.setAttribute("aria-expanded", abre);
+    return;
+  }
+  const copiar = ev.target.closest(".copiar");
+  if (copiar) {
+    try { await navigator.clipboard.writeText(copiar.dataset.numero); copiar.textContent = "Copiado"; }
+    catch { copiar.textContent = "Não deu para copiar"; }
+    setTimeout(() => (copiar.textContent = "Copiar número"), 1800);
+    return;
+  }
+  const mais = ev.target.closest(".mais-processos");
+  if (mais) {
+    const de = Number(mais.dataset.de);
+    mais.closest(".lista-proc-bloco").querySelector(".lista-proc")
+      .insertAdjacentHTML("beforeend", listaAtual.slice(de, de + POR_VEZ).map((p, i) => cartao(p, i)).join(""));
+    const resto = listaAtual.length - de - POR_VEZ;
+    if (resto > 0) { mais.dataset.de = de + POR_VEZ; mais.textContent = botaoMais(resto); } else mais.remove();
+  }
+});
+const botaoMais = (resto) => `Mostrar mais ${Math.min(resto, POR_VEZ)} de ${resto}`;
+
 const data = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric" });
 const dinheiro = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -118,9 +150,12 @@ export function abrirGaveta(emp, processos, leitura, cat, fecharCb, comoAutora =
       </div>
     </div>
     <p class="nivel">${esc(leitura.frase)}</p>
-    <ul class="lista-proc">
-      ${processos.map((p, i) => cartao(p, i)).join("")}
-    </ul>
+    <div class="lista-proc-bloco">
+      <ul class="lista-proc">
+        ${processos.slice(0, POR_VEZ).map((p, i) => cartao(p, i)).join("")}
+      </ul>
+      ${n > POR_VEZ ? `<button type="button" class="mais-processos" data-de="${POR_VEZ}">${botaoMais(n - POR_VEZ)}</button>` : ""}
+    </div>
     ${emp.totalProcessos > emp.processos?.length ? `<p class="aviso-partes">Mostrando os ${emp.processos.length} mais recentes de ${emp.totalProcessos.toLocaleString("pt-BR")} processos encontrados.</p>` : ""}
     ` : `
     <div class="vazio">
@@ -132,20 +167,7 @@ export function abrirGaveta(emp, processos, leitura, cat, fecharCb, comoAutora =
     ${rodape(emp)}
   `;
 
-  conteudo.querySelectorAll(".proc-botao").forEach((b) =>
-    b.addEventListener("click", () => {
-      const item = b.closest(".proc");
-      const abre = !item.classList.contains("aberto");
-      item.classList.toggle("aberto", abre);
-      b.setAttribute("aria-expanded", abre);
-    }));
-
-  conteudo.querySelectorAll(".copiar").forEach((b) =>
-    b.addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText(b.dataset.numero); b.textContent = "Copiado"; }
-      catch { b.textContent = "Não deu para copiar"; }
-      setTimeout(() => (b.textContent = "Copiar número"), 1800);
-    }));
+  listaAtual = processos;
 
   const num = conteudo.querySelector(".placar-num");
   if (num) contar(num, n);
