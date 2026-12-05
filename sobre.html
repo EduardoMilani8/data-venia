@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR" class="pagina">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Sobre o Data Venia</title>
+  <meta name="description" content="De onde vêm os dados do Data Venia, como a loja é ligada à empresa e o que um processo quer dizer." />
+  <meta name="theme-color" content="#0f1a2a" />
+  <script>
+    // Mesmo palpite de tema da página do mapa (lá ele é refinado pelo pôr do sol).
+    (function () {
+      var p = "auto";
+      try { p = localStorage.getItem("data-venia-tema") || "auto"; } catch (e) {}
+      var h = new Date().getHours();
+      document.documentElement.dataset.tema = p !== "auto" ? p : (h >= 6 && h < 18 ? "claro" : "escuro");
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/sobre.css" rel="stylesheet" />
+</head>
+<body>
+  <main class="sobre">
+    <a class="sobre-voltar" href="./"><span class="brand-mark" aria-hidden="true"></span>Voltar ao mapa</a>
+
+    <h1>Sobre o Data Venia</h1>
+    <p class="sobre-abre">Um mapa das lojas perto de você e dos processos judiciais em que a empresa por trás de cada uma aparece. <em>Data venia</em> é como advogados pedem licença para discordar; aqui, também é um trocadilho com dados.</p>
+
+    <h2>De onde vêm os dados</h2>
+    <dl class="fontes">
+      <div><dt>As lojas</dt><dd>Do <a href="https://www.openstreetmap.org">OpenStreetMap</a>, o mapa colaborativo: nome, tipo e posição de cada loja.</dd></div>
+      <div><dt>A empresa por trás da loja</dt><dd>Dos dados abertos do CNPJ, publicados pela Receita Federal: razão social, endereço, atividade e situação de cada unidade.</dd></div>
+      <div><dt>Os processos</dt><dd>Do Diário de Justiça Eletrônico Nacional (DJEN), do Conselho Nacional de Justiça. A consulta é feita na hora em que você abre o mapa, pelo seu próprio navegador, direto no DJEN. Entram a Justiça estadual, a do Trabalho e a Federal do estado, só na comarca da cidade.</dd></div>
+    </dl>
+
+    <h2>Como sabemos qual empresa é a loja</h2>
+    <p>A fachada quase nunca tem o nome que está no registro: o Stok Center, por exemplo, é da Comercial Zaffari. Para cada loja do mapa, o Data Venia procura na Receita a unidade cujo nome, endereço e atividade mais combinam com ela.</p>
+    <p>Essa ligação pode errar, e errar aqui seria mostrar processos de outra empresa. Por isso:</p>
+    <ul>
+      <li>Nas cidades revisadas uma a uma, como Passo Fundo, cada ligação duvidosa foi conferida à mão.</li>
+      <li>Nas outras, só entram as ligações em que nome, endereço e atividade batem com folga. Ficam de fora algumas lojas, mas não entra loja com a empresa errada.</li>
+      <li>Quando a loja está no nome de outra empresa, a ficha avisa. Quando a empresa tem várias unidades na cidade e não dá para saber qual é aquela, a ficha mostra só o CNPJ da empresa.</li>
+    </ul>
+    <p>Os processos são da empresa, não da loja: todas as unidades de uma rede mostram a mesma lista.</p>
+
+    <h2>Como ler o mapa</h2>
+    <ul class="legenda">
+      <li><span class="ponto" style="--cor: var(--consumidor)"></span>Consumidor</li>
+      <li><span class="ponto" style="--cor: var(--trabalhista)"></span>Trabalhista</li>
+      <li><span class="ponto" style="--cor: var(--tributario)"></span>Tributário</li>
+      <li><span class="ponto" style="--cor: var(--civel)"></span>Cível</li>
+      <li><span class="ponto" style="--cor: var(--sem)"></span>Nenhum processo encontrado</li>
+      <li><span class="ponto anel"></span>Ainda sendo consultada</li>
+    </ul>
+    <p>A cor de cada loja é o tipo de processo mais comum contra a empresa, e o tamanho cresce com a quantidade.</p>
+
+    <h2>O que um processo quer dizer</h2>
+    <p>Ter processo não significa culpa. Muitos terminam em acordo ou são arquivados, e empresas grandes, que atendem muita gente, naturalmente têm mais. Os processos que a própria empresa moveu, como cobranças, aparecem separados e não pesam contra ela.</p>
+    <p>A lista pode estar incompleta: só aparecem processos que tiveram alguma publicação no Diário de Justiça Eletrônico, na comarca da cidade. Processos sem publicação, de outras comarcas ou mais antigos podem não estar aqui.</p>
+
+    <h2>Privacidade</h2>
+    <ul>
+      <li>Nomes de pessoas nunca aparecem. Quando a outra parte de um processo é uma pessoa, a ficha mostra só “Pessoa física (nome omitido)”.</li>
+      <li>Microempreendedores individuais e empresários individuais ficam fora do mapa, porque o nome da empresa é o nome de alguém.</li>
+      <li>Empresa que leva o nome de uma pessoa aparece sem esse nome.</li>
+    </ul>
+    <p>O Data Venia não tem servidor próprio nem contador de visitas. A sua localização é usada no seu aparelho, para escolher as lojas em volta. Alguns serviços são chamados pelo seu navegador e, como em qualquer site, veem o seu endereço de internet:</p>
+    <ul>
+      <li>a CARTO, que desenha o mapa de fundo da região que aparece na tela;</li>
+      <li>o DJEN, que recebe o nome das empresas consultadas;</li>
+      <li>o OpenStreetMap, só se você digitar um endereço no computador;</li>
+      <li>Google Fonts e unpkg, de onde vêm as letras e a biblioteca do mapa.</li>
+    </ul>
+    <p>No seu navegador ficam guardados os processos consultados, por um dia, e o endereço que você digitar no computador, até você escolher usar a localização do aparelho.</p>
+
+    <section id="correcao" hidden>
+      <h2>Encontrou algo errado?</h2>
+      <p>Se uma loja está ligada à empresa errada, um processo não é daquela empresa ou a loja fechou, escreva para <a class="email-correcao" href=""></a>. Conferimos e corrigimos. Cada ficha também tem um link que já abre o e-mail com os dados da loja.</p>
+    </section>
+
+    <footer class="sobre-pe">
+      <p>O código é aberto, com licença MIT: <a href="https://github.com/EduardoMilani8/data-venia">github.com/EduardoMilani8/data-venia</a>.</p>
+      <p>Mapa base © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> e <a href="https://carto.com/attributions">CARTO</a>. Mapa desenhado com <a href="https://maplibre.org/">MapLibre</a>.</p>
+    </footer>
+  </main>
+
+  <script type="module">
+    import { EMAIL_CORRECOES } from "./js/contato.js";
+    if (EMAIL_CORRECOES) {
+      const a = document.querySelector(".email-correcao");
+      a.href = `mailto:${EMAIL_CORRECOES}`;
+      a.textContent = EMAIL_CORRECOES;
+      document.getElementById("correcao").hidden = false;
+    }
+  </script>
+</body>
+</html>

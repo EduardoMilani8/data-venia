@@ -201,6 +201,7 @@ button { font: inherit; color: inherit; }
   transition: opacity 200ms, transform 160ms var(--ease);
 }
 .chip-acao { padding-left: 13px; color: var(--texto-2); }
+a.chip-acao { text-decoration: none; }
 .chip-acao:hover { color: var(--texto); }
 .chip:active, .chip-acao:active { transform: scale(0.96); }
 .chip .tarja { width: 9px; height: 9px; border-radius: 3px; background: var(--cor); }
