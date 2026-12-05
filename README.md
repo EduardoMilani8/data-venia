@@ -3,11 +3,13 @@
 Um mapa 3D das empresas perto de você e dos processos judiciais em que elas aparecem.
 Abra no centro da cidade, toque na loja à sua frente e veja o histórico dela na Justiça: tipo de ação, situação, resumo e linha do tempo.
 
-**Abrir a demo:** https://eduardomilani8.github.io/data-venia/
+**Abrir:** https://eduardomilani8.github.io/data-venia/ (dados reais nas cidades cobertas) · [demonstração com dados fictícios](https://eduardomilani8.github.io/data-venia/?modo=demo)
 
 > *Data venia* é a expressão que advogados usam para discordar "com a devida licença". Aqui, também é um trocadilho com dados.
 
-**Estado atual:** protótipo com **dados de demonstração**. As empresas, CNPJs e processos são fictícios e gerados ao redor de onde você estiver. Nenhum dado se refere a empresas reais.
+**Estado atual:** em teste, com dados reais de **Passo Fundo (RS)**. Em outras cidades o site avisa que ainda não chegou lá e oferece a demonstração, em que empresas, CNPJs e processos são fictícios.
+
+Como funciona: as lojas de cada cidade e a empresa por trás de cada uma (loja ↔ CNPJ) ficam em `lugares/<cidade>.json`, publicados com o site. Os processos são buscados na hora, pelo navegador de quem usa, no Diário de Justiça Eletrônico Nacional (DJEN) do CNJ. Não há servidor: o site é estático.
 
 ## Recursos
 
@@ -60,7 +62,7 @@ Os scripts em `scripts/` montam os dados de uma cidade. Tudo fica em `dados-reai
 
 Depois, `npm start` e abra `http://localhost:5173/?modo=api`.
 
-**Modo ao vivo (`?modo=vivo`):** só os lugares vêm prontos. Os processos de cada loja são buscados no DJEN pelo próprio navegador quando alguém toca nela (`js/dados/aovivo.js`), com as mesmas regras de privacidade do lote (`js/dados/djen.js`). É o caminho para funcionar no país todo sem baixar processos de ninguém. O resultado fica guardado no navegador por um dia.
+**Modo ao vivo (o padrão):** só os lugares vêm prontos, de `lugares/<cidade>.json` e do índice `lugares/cidades.json`, que o `cidade.mjs` gera. Cidade revisada à mão publica as ligações de confiança alta, média e revisadas; cidade sem revisão, só as de confiança alta. Os processos de cada loja são buscados no DJEN pelo próprio navegador quando alguém toca nela (`js/dados/aovivo.js`), com as mesmas regras de privacidade do lote (`js/dados/djen.js`). É o caminho para funcionar no país todo sem baixar processos de ninguém. O resultado fica guardado no navegador por um dia.
 
 **Sobre o DJEN:** a busca é pelo nome (razão social), conferido em cada publicação. Só aparecem processos com publicação no diário, ou seja, o histórico recente. Não há valor da causa nem assunto detalhado. Se isso não bastar, o plano B é a API do [Escavador](https://api.escavador.com/v2/docs/), que aceita cadastro com CPF e busca por CNPJ. Ela devolve o mesmo formato do BuscaProcessos, então só a função `consultar()` de `scripts/processos.mjs` muda.
 
