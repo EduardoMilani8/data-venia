@@ -65,7 +65,10 @@ function criarPedir(busca) {
       let r;
       try { r = await fetch(url, { headers: { Accept: "application/json" }, signal: sinalComPrazo(PRAZO_PEDIDO_MS) }); }
       catch {
-        if (tentativa >= TENTATIVAS_FALHA) throw new Error("O Diário de Justiça não respondeu. Pode estar fora do ar ou sem conexão aqui.");
+        // Sem resposta nenhuma é problema geral (rede, bloqueio): a varredura de fundo tenta 2 vezes só.
+        if (tentativa >= (busca.tipo === "fundo" ? 2 : TENTATIVAS_FALHA)) {
+          throw Object.assign(new Error("O Diário de Justiça não respondeu. Pode estar fora do ar ou sem conexão aqui."), { semResposta: true });
+        }
         await pausa(3 * tentativa, "O Diário de Justiça não respondeu.");
         continue;
       }
@@ -192,10 +195,11 @@ export function iniciarVarredura(empresas, centro, aoResultado, aoTerminar) {
         try {
           aoResultado(e, await buscarAoVivo(e, { tipo: "fundo" }));
           falhasSeguidas = 0;
-        } catch {
-          // Uma falha pode ser só daquela empresa (nome genérico demais dá 500). Duas seguidas = o DJEN
-          // está fora ou inacessível daqui: desiste por agora e avisa (main.js tenta de novo depois).
-          if (++falhasSeguidas >= 2) { falhou = true; return; }
+        } catch (err) {
+          // Erro do servidor pode ser só daquela empresa (nome genérico demais dá 500): desiste com duas
+          // seguidas. Sem resposta nenhuma é geral: desiste já. A abertura é liberada e o resumo avisa
+          // (main.js tenta de novo depois).
+          if (err?.semResposta || ++falhasSeguidas >= 2) { falhou = true; return; }
           await espera(5_000);
         }
       }
