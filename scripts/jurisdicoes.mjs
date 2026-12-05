@@ -79,12 +79,30 @@ const URL_GUIA = "https://www.trf4.jus.br/trf4/controlador.php?acao=guia_varas";
 const guia = await pagina(`${URL_GUIA}&seq=120|868`, "latin1");
 const sedes = [...guia.matchAll(/selCodUF=RS&selCidadeSede=(\d+)"\s+alt="([^"]+)"/g)].map(([, cod, nome]) => ({ cod, nome }));
 const trf = new Map();
+// Competências regionalizadas: uma vara de uma sede atende certas matérias de outras subseções ("execuções
+// fiscais … no âmbito das subseções de Passo Fundo, Carazinho, Erechim e Lajeado"; criminal; saúde). Em cada
+// frase com "regionalizada" na página da sede S, as outras subseções citadas passam a aceitar também S.
+const atendidaPor = new Map();   // subseção → outras sedes que atendem parte dos processos dela
+const frasesDe = (linhas) => linhas.join(" ").split(/(?<=[.;\]])\s+/);
+const textosPaginas = new Map();
 for (const { cod, nome } of sedes) {
   await espera(PAUSA_MS);
   const linhas = textoDe(await pagina(`${URL_GUIA}_sede&selCodUF=RS&selCidadeSede=${cod}`, "latin1"));
   for (const m of listaApos(linhas, "Municípios:")) trf.set(canonica(m), nome);
+  textosPaginas.set(nome, linhas);
 }
-console.log(`TRF4: ${sedes.length} subseções, ${trf.size} municípios`);
+const chaveSede = new Map(sedes.map(({ nome }) => [chaveMunicipio(nome), nome]));
+for (const [sede, linhas] of textosPaginas) {
+  for (const frase of frasesDe(linhas)) {
+    if (!/regionalizad/i.test(frase)) continue;
+    const f = ` ${chaveMunicipio(frase)} `;
+    for (const [k, outra] of chaveSede) {
+      if (outra === sede || !f.includes(` ${k} `)) continue;
+      (atendidaPor.get(outra) || atendidaPor.set(outra, new Set()).get(outra)).add(sede);
+    }
+  }
+}
+console.log(`TRF4: ${sedes.length} subseções, ${trf.size} municípios; regionalizadas: ${[...atendidaPor].map(([s, v]) => `${s} ← ${[...v].join("/")}`).join("; ")}`);
 
 // ---------- Junta ----------
 // Cada sede vai também na grafia alternativa ("Sant'Ana do Livramento" e "Santana do Livramento"), porque
@@ -98,7 +116,8 @@ const municipios = {};
 const faltam = [];
 for (const [chave, comarca] of tj) {
   if (!trt.has(chave) || !trf.has(chave)) { faltam.push(chave); continue; }
-  municipios[chave] = { TJRS: comGrafias([comarca]), TRT4: comGrafias(trt.get(chave)), TRF4: comGrafias([trf.get(chave)]) };
+  const subsecao = trf.get(chave);
+  municipios[chave] = { TJRS: comGrafias([comarca]), TRT4: comGrafias(trt.get(chave)), TRF4: comGrafias([subsecao, ...(atendidaPor.get(subsecao) || [])]) };
 }
 for (const k of [...trt.keys(), ...trf.keys()]) if (!tj.has(k) && !faltam.includes(k)) faltam.push(k);
 if (faltam.length) console.warn(`Atenção: ${faltam.length} município(s) não aparecem nas três fontes: ${faltam.join(", ")}`);
