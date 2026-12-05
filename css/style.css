@@ -488,6 +488,15 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
   .placar-num { font-size: 48px; }
 }
 
+/* ---------- Telas de toque: alvos de pelo menos 44 px ---------- */
+@media (pointer: coarse) {
+  .gaveta-fechar { width: 44px; height: 44px; font-size: 22px; }
+  .chip, .chip-acao { min-height: 44px; }
+  .proc-conferir a, .proc-conferir button { min-height: 44px; display: inline-flex; align-items: center; }
+  .fora-demo, .varredura-tentar { display: inline-block; padding: 12px 6px; }
+  .ficha-rodape a { display: inline-block; padding: 8px 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: 1ms !important; }
 }
