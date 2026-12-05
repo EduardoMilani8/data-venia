@@ -9,7 +9,7 @@
 #   2. ruas.mjs     traçado das ruas          → dados-reais/ruas-<cidade>.json
 #   3. receita.sh   CNPJs ativos da cidade    → dados-reais/receita-<cidade>/   (lê ~7 GB em fluxo, demora)
 #   4. casar.mjs    loja ↔ CNPJ               → dados-reais/casamento-<cidade>.json + revisao-<cidade>.csv
-#   5. cidade.mjs   formato do app            → dados-reais/cidade-<cidade>.json
+#   5. cidade.mjs   formato do app            → dados-reais/cidade-<cidade>.json + lugares/<cidade>.json (público)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -42,7 +42,7 @@ echo "$CIDADE/$UF: código $CODIGO na Receita, lançamento $LANC"
 [ -s "$D/ruas-$SLUG.json" ] || { passo "2/5 Ruas no OpenStreetMap"; node scripts/ruas.mjs "$CIDADE" "$UF"; }
 [ -s "$D/receita-$SLUG/simples.csv" ] || { passo "3/5 Receita (demora: lê a base do país inteiro)"; scripts/receita.sh "$LANC" "$CODIGO" "$D/receita-$SLUG"; }
 passo "4/5 Ligando lojas aos CNPJs"; node scripts/casar.mjs "$D/osm-$SLUG.json" "$D/receita-$SLUG"
-passo "5/5 Formato do app";          node scripts/cidade.mjs "$D/casamento-$SLUG.json" --uf "$UF"
+passo "5/5 Formato do app";          node scripts/cidade.mjs "$D/casamento-$SLUG.json" --uf "$UF" --nome "$CIDADE"
 
 echo
 echo "Pronto. Rode npm start e abra o mapa em $CIDADE com ?modo=vivo."
