@@ -1,0 +1,5545 @@
+{
+ "geradoEm": "2026-12-05",
+ "fontes": [
+  "https://www.tjrs.jus.br/institu/comarcas/",
+  "https://www.trt4.jus.br/portais/trt4/jurisdicoes",
+  "https://www.trf4.jus.br/trf4/controlador.php?acao=guia_varas&seq=120|868"
+ ],
+ "apelidos": {
+  "CHIAPETTA": "CHIAPETA",
+  "SANT ANA DO LIVRAMENTO": "SANTANA DO LIVRAMENTO",
+  "SANTA TERESA": "SANTA TEREZA",
+  "VICTOR GRAEF": "VICTOR GRAEFF"
+ },
+ "municipios": {
+  "AGUDO": {
+   "TJRS": [
+    "Agudo"
+   ],
+   "TRT4": [
+    "Cachoeira do Sul"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "PARAISO DO SUL": {
+   "TJRS": [
+    "Agudo"
+   ],
+   "TRT4": [
+    "Cachoeira do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "ALEGRETE": {
+   "TJRS": [
+    "Alegrete"
+   ],
+   "TRT4": [
+    "Alegrete"
+   ],
+   "TRF4": [
+    "Uruguaiana"
+   ]
+  },
+  "ALVORADA": {
+   "TJRS": [
+    "Alvorada"
+   ],
+   "TRT4": [
+    "Alvorada"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "ANTONIO PRADO": {
+   "TJRS": [
+    "Antônio Prado"
+   ],
+   "TRT4": [
+    "Caxias do Sul"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "IPE": {
+   "TJRS": [
+    "Antônio Prado"
+   ],
+   "TRT4": [
+    "Vacaria"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "NOVA ROMA DO SUL": {
+   "TJRS": [
+    "Antônio Prado"
+   ],
+   "TRT4": [
+    "Farroupilha"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "ARROIO DO MEIO": {
+   "TJRS": [
+    "Arroio do Meio"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "COQUEIRO BAIXO": {
+   "TJRS": [
+    "Arroio do Meio"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "CAPITAO": {
+   "TJRS": [
+    "Arroio do Meio"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "NOVA BRESCIA": {
+   "TJRS": [
+    "Arroio do Meio"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "POUSO NOVO": {
+   "TJRS": [
+    "Arroio do Meio"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "TRAVESSEIRO": {
+   "TJRS": [
+    "Arroio do Meio"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "ARROIO DO TIGRE": {
+   "TJRS": [
+    "Arroio do Tigre"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "TUNAS": {
+   "TJRS": [
+    "Arroio do Tigre"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "ESTRELA VELHA": {
+   "TJRS": [
+    "Arroio do Tigre"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "ARROIO GRANDE": {
+   "TJRS": [
+    "Arroio Grande"
+   ],
+   "TRT4": [
+    "Arroio Grande"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "ARVOREZINHA": {
+   "TJRS": [
+    "Arvorezinha"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "ILOPOLIS": {
+   "TJRS": [
+    "Arvorezinha"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "ITAPUCA": {
+   "TJRS": [
+    "Arvorezinha"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "PUTINGA": {
+   "TJRS": [
+    "Arvorezinha"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "AUGUSTO PESTANA": {
+   "TJRS": [
+    "Augusto Pestana"
+   ],
+   "TRT4": [
+    "Ijuí"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "JOIA": {
+   "TJRS": [
+    "Augusto Pestana"
+   ],
+   "TRT4": [
+    "Ijuí"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "BAGE": {
+   "TJRS": [
+    "Bagé"
+   ],
+   "TRT4": [
+    "Bagé"
+   ],
+   "TRF4": [
+    "Bagé"
+   ]
+  },
+  "ACEGUA": {
+   "TJRS": [
+    "Bagé"
+   ],
+   "TRT4": [
+    "Bagé"
+   ],
+   "TRF4": [
+    "Bagé"
+   ]
+  },
+  "CANDIOTA": {
+   "TJRS": [
+    "Bagé"
+   ],
+   "TRT4": [
+    "Bagé"
+   ],
+   "TRF4": [
+    "Bagé"
+   ]
+  },
+  "HULHA NEGRA": {
+   "TJRS": [
+    "Bagé"
+   ],
+   "TRT4": [
+    "Bagé"
+   ],
+   "TRF4": [
+    "Bagé"
+   ]
+  },
+  "BARRA DO RIBEIRO": {
+   "TJRS": [
+    "Barra do Ribeiro"
+   ],
+   "TRT4": [
+    "Guaíba"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "MARIANA PIMENTEL": {
+   "TJRS": [
+    "Barra do Ribeiro"
+   ],
+   "TRT4": [
+    "Guaíba"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "SERTAO SANTANA": {
+   "TJRS": [
+    "Barra do Ribeiro"
+   ],
+   "TRT4": [
+    "Guaíba"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "PINTO BANDEIRA": {
+   "TJRS": [
+    "Bento Gonçalves"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "BENTO GONCALVES": {
+   "TJRS": [
+    "Bento Gonçalves"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "MONTE BELO DO SUL": {
+   "TJRS": [
+    "Bento Gonçalves"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "SANTA TEREZA": {
+   "TJRS": [
+    "Bento Gonçalves"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "BOM JESUS": {
+   "TJRS": [
+    "Bom Jesus"
+   ],
+   "TRT4": [
+    "Vacaria"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "JAQUIRANA": {
+   "TJRS": [
+    "Bom Jesus"
+   ],
+   "TRT4": [
+    "Vacaria"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "SAO JOSE DOS AUSENTES": {
+   "TJRS": [
+    "Bom Jesus"
+   ],
+   "TRT4": [
+    "Vacaria"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "BUTIA": {
+   "TJRS": [
+    "Butiá"
+   ],
+   "TRT4": [
+    "São Jerônimo"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "MINAS DO LEAO": {
+   "TJRS": [
+    "Butiá"
+   ],
+   "TRT4": [
+    "São Jerônimo"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "CACAPAVA DO SUL": {
+   "TJRS": [
+    "Caçapava do Sul"
+   ],
+   "TRT4": [
+    "Cachoeira do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "SANTANA DA BOA VISTA": {
+   "TJRS": [
+    "Caçapava do Sul"
+   ],
+   "TRT4": [
+    "Cachoeira do Sul"
+   ],
+   "TRF4": [
+    "Bagé"
+   ]
+  },
+  "CACEQUI": {
+   "TJRS": [
+    "Cacequi"
+   ],
+   "TRT4": [
+    "Rosário do Sul"
+   ],
+   "TRF4": [
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
+   ]
+  },
+  "CACHOEIRA DO SUL": {
+   "TJRS": [
+    "Cachoeira do Sul"
+   ],
+   "TRT4": [
+    "Cachoeira do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "CERRO BRANCO": {
+   "TJRS": [
+    "Cachoeira do Sul"
+   ],
+   "TRT4": [
+    "Cachoeira do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "NOVO CABRAIS": {
+   "TJRS": [
+    "Cachoeira do Sul"
+   ],
+   "TRT4": [
+    "Cachoeira do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "CACHOEIRINHA": {
+   "TJRS": [
+    "Cachoeirinha"
+   ],
+   "TRT4": [
+    "Cachoeirinha"
+   ],
+   "TRF4": [
+    "Gravataí"
+   ]
+  },
+  "CAMAQUA": {
+   "TJRS": [
+    "Camaquã"
+   ],
+   "TRT4": [
+    "Camaquã"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "ARAMBARE": {
+   "TJRS": [
+    "Camaquã"
+   ],
+   "TRT4": [
+    "Camaquã"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "CHUVISCA": {
+   "TJRS": [
+    "Camaquã"
+   ],
+   "TRT4": [
+    "Camaquã"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "CRISTAL": {
+   "TJRS": [
+    "Camaquã"
+   ],
+   "TRT4": [
+    "Camaquã"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "DOM FELICIANO": {
+   "TJRS": [
+    "Camaquã"
+   ],
+   "TRT4": [
+    "Camaquã"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "CAMPINA DAS MISSOES": {
+   "TJRS": [
+    "Campina das Missões"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "CANDIDO GODOI": {
+   "TJRS": [
+    "Campina das Missões"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "SAO PAULO DAS MISSOES": {
+   "TJRS": [
+    "Campina das Missões"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "CAMPO BOM": {
+   "TJRS": [
+    "Campo Bom"
+   ],
+   "TRT4": [
+    "Sapiranga"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "CAMPO NOVO": {
+   "TJRS": [
+    "Campo Novo"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "BRAGA": {
+   "TJRS": [
+    "Campo Novo"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "SEDE NOVA": {
+   "TJRS": [
+    "Campo Novo"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "CANDELARIA": {
+   "TJRS": [
+    "Candelária"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "CANELA": {
+   "TJRS": [
+    "Canela"
+   ],
+   "TRT4": [
+    "Gramado"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "CANGUCU": {
+   "TJRS": [
+    "Canguçu"
+   ],
+   "TRT4": [
+    "Pelotas"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "CANOAS": {
+   "TJRS": [
+    "Canoas"
+   ],
+   "TRT4": [
+    "Canoas"
+   ],
+   "TRF4": [
+    "Canoas"
+   ]
+  },
+  "NOVA SANTA RITA": {
+   "TJRS": [
+    "Canoas"
+   ],
+   "TRT4": [
+    "Canoas"
+   ],
+   "TRF4": [
+    "Canoas"
+   ]
+  },
+  "CAPAO DA CANOA": {
+   "TJRS": [
+    "Capão da Canoa"
+   ],
+   "TRT4": [
+    "Torres",
+    "Capão da Canoa"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "XANGRI LA": {
+   "TJRS": [
+    "Capão da Canoa"
+   ],
+   "TRT4": [
+    "Torres",
+    "Capão da Canoa"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "CARAZINHO": {
+   "TJRS": [
+    "Carazinho"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "ALMIRANTE TAMANDARE DO SUL": {
+   "TJRS": [
+    "Carazinho"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "CHAPADA": {
+   "TJRS": [
+    "Carazinho"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "COQUEIROS DO SUL": {
+   "TJRS": [
+    "Carazinho"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "SANTO ANTONIO DO PLANALTO": {
+   "TJRS": [
+    "Carazinho"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "BARAO": {
+   "TJRS": [
+    "Carlos Barbosa"
+   ],
+   "TRT4": [
+    "Montenegro"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "CARLOS BARBOSA": {
+   "TJRS": [
+    "Carlos Barbosa"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "CASCA": {
+   "TJRS": [
+    "Casca"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "DAVID CANABARRO": {
+   "TJRS": [
+    "Casca"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "NOVA ARACA": {
+   "TJRS": [
+    "Casca"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "PARAI": {
+   "TJRS": [
+    "Casca"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "SANTO ANTONIO DO PALMA": {
+   "TJRS": [
+    "Casca"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "SAO DOMINGOS DO SUL": {
+   "TJRS": [
+    "Casca"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "VANINI": {
+   "TJRS": [
+    "Casca"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "CIRIACO": {
+   "TJRS": [
+    "Casca"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "CATUIPE": {
+   "TJRS": [
+    "Catuípe"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "CAXIAS DO SUL": {
+   "TJRS": [
+    "Caxias do Sul"
+   ],
+   "TRT4": [
+    "Caxias do Sul"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "CERRO LARGO": {
+   "TJRS": [
+    "Cerro Largo"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "ROQUE GONZALES": {
+   "TJRS": [
+    "Cerro Largo"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "SALVADOR DAS MISSOES": {
+   "TJRS": [
+    "Cerro Largo"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "SAO PEDRO DO BUTIA": {
+   "TJRS": [
+    "Cerro Largo"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "UBIRETAMA": {
+   "TJRS": [
+    "Cerro Largo"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "CHARQUEADAS": {
+   "TJRS": [
+    "Charqueadas"
+   ],
+   "TRT4": [
+    "São Jerônimo"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "CONSTANTINA": {
+   "TJRS": [
+    "Constantina"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "ENGENHO VELHO": {
+   "TJRS": [
+    "Constantina"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "LIBERATO SALZANO": {
+   "TJRS": [
+    "Constantina"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "NOVO XINGU": {
+   "TJRS": [
+    "Constantina"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "CORONEL BICACO": {
+   "TJRS": [
+    "Coronel Bicaco"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "REDENTORA": {
+   "TJRS": [
+    "Coronel Bicaco"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "CRISSIUMAL": {
+   "TJRS": [
+    "Crissiumal"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "HUMAITA": {
+   "TJRS": [
+    "Crissiumal"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "CRUZ ALTA": {
+   "TJRS": [
+    "Cruz Alta"
+   ],
+   "TRT4": [
+    "Cruz Alta"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "BOA VISTA DO CADEADO": {
+   "TJRS": [
+    "Cruz Alta"
+   ],
+   "TRT4": [
+    "Cruz Alta"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "BOA VISTA DO INCRA": {
+   "TJRS": [
+    "Cruz Alta"
+   ],
+   "TRT4": [
+    "Cruz Alta"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "FORTALEZA DOS VALOS": {
+   "TJRS": [
+    "Cruz Alta"
+   ],
+   "TRT4": [
+    "Cruz Alta"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "PEJUCARA": {
+   "TJRS": [
+    "Cruz Alta"
+   ],
+   "TRT4": [
+    "Palmeira das Missões",
+    "Panambi"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "DOIS IRMAOS": {
+   "TJRS": [
+    "Dois Irmãos"
+   ],
+   "TRT4": [
+    "Estância Velha"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "MORRO REUTER": {
+   "TJRS": [
+    "Dois Irmãos"
+   ],
+   "TRT4": [
+    "Estância Velha"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "SANTA MARIA DO HERVAL": {
+   "TJRS": [
+    "Dois Irmãos"
+   ],
+   "TRT4": [
+    "Estância Velha"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "DOM PEDRITO": {
+   "TJRS": [
+    "Dom Pedrito"
+   ],
+   "TRT4": [
+    "Bagé",
+    "Dom Pedrito"
+   ],
+   "TRF4": [
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
+   ]
+  },
+  "ELDORADO DO SUL": {
+   "TJRS": [
+    "Eldorado do Sul"
+   ],
+   "TRT4": [
+    "Guaíba"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "ENCANTADO": {
+   "TJRS": [
+    "Encantado"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "DOUTOR RICARDO": {
+   "TJRS": [
+    "Encantado"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "MUCUM": {
+   "TJRS": [
+    "Encantado"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "RELVADO": {
+   "TJRS": [
+    "Encantado"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "ROCA SALES": {
+   "TJRS": [
+    "Encantado"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "VESPASIANO CORREA": {
+   "TJRS": [
+    "Encantado"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "ANTA GORDA": {
+   "TJRS": [
+    "Encantado"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "ENCRUZILHADA DO SUL": {
+   "TJRS": [
+    "Encruzilhada do Sul"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "AMARAL FERRADOR": {
+   "TJRS": [
+    "Encruzilhada do Sul"
+   ],
+   "TRT4": [
+    "Camaquã"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "ERECHIM": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "ARATIBA": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "BARAO DE COTEGIPE": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "BARRA DO RIO AZUL": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "CAMPINAS DO SUL": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "CRUZALTENSE": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "ITATIBA DO SUL": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "JACUTINGA": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "MARIANO MORO": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "PAULO BENTO": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "PONTE PRETA": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "QUATRO IRMAOS": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "SEVERIANO DE ALMEIDA": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "TRES ARROIOS": {
+   "TJRS": [
+    "Erechim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "ESPUMOSO": {
+   "TJRS": [
+    "Espumoso"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "ALTO ALEGRE": {
+   "TJRS": [
+    "Espumoso"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "CAMPOS BORGES": {
+   "TJRS": [
+    "Espumoso"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "ESTANCIA VELHA": {
+   "TJRS": [
+    "Estância Velha"
+   ],
+   "TRT4": [
+    "Estância Velha"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "ESTEIO": {
+   "TJRS": [
+    "Esteio"
+   ],
+   "TRT4": [
+    "Esteio"
+   ],
+   "TRF4": [
+    "Canoas"
+   ]
+  },
+  "ESTRELA": {
+   "TJRS": [
+    "Estrela"
+   ],
+   "TRT4": [
+    "Estrela"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "BOM RETIRO DO SUL": {
+   "TJRS": [
+    "Estrela"
+   ],
+   "TRT4": [
+    "Estrela"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "COLINAS": {
+   "TJRS": [
+    "Estrela"
+   ],
+   "TRT4": [
+    "Estrela"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "FAZENDA VILANOVA": {
+   "TJRS": [
+    "Estrela"
+   ],
+   "TRT4": [
+    "Estrela"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "FARROUPILHA": {
+   "TJRS": [
+    "Farroupilha"
+   ],
+   "TRT4": [
+    "Farroupilha"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "FAXINAL DO SOTURNO": {
+   "TJRS": [
+    "Faxinal do Soturno"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "DONA FRANCISCA": {
+   "TJRS": [
+    "Faxinal do Soturno"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "IVORA": {
+   "TJRS": [
+    "Faxinal do Soturno"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "NOVA PALMA": {
+   "TJRS": [
+    "Faxinal do Soturno"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "SAO JOAO DO POLESINE": {
+   "TJRS": [
+    "Faxinal do Soturno"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "FELIZ": {
+   "TJRS": [
+    "Feliz"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "ALTO FELIZ": {
+   "TJRS": [
+    "Feliz"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "LINHA NOVA": {
+   "TJRS": [
+    "Feliz"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "SAO VENDELINO": {
+   "TJRS": [
+    "Feliz"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "VALE REAL": {
+   "TJRS": [
+    "Feliz"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "FLORES DA CUNHA": {
+   "TJRS": [
+    "Flores da Cunha"
+   ],
+   "TRT4": [
+    "Caxias do Sul"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "NOVA PADUA": {
+   "TJRS": [
+    "Flores da Cunha"
+   ],
+   "TRT4": [
+    "Caxias do Sul"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "FREDERICO WESTPHALEN": {
+   "TJRS": [
+    "Frederico Westphalen"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "CAICARA": {
+   "TJRS": [
+    "Frederico Westphalen"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "PALMITINHO": {
+   "TJRS": [
+    "Frederico Westphalen"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "PINHEIRINHO DO VALE": {
+   "TJRS": [
+    "Frederico Westphalen"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "TAQUARUCU DO SUL": {
+   "TJRS": [
+    "Frederico Westphalen"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "VICENTE DUTRA": {
+   "TJRS": [
+    "Frederico Westphalen"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "VISTA ALEGRE": {
+   "TJRS": [
+    "Frederico Westphalen"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "GARIBALDI": {
+   "TJRS": [
+    "Garibaldi"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "BOA VISTA DO SUL": {
+   "TJRS": [
+    "Garibaldi"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "CORONEL PILAR": {
+   "TJRS": [
+    "Garibaldi"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "GAURAMA": {
+   "TJRS": [
+    "Gaurama"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "AUREA": {
+   "TJRS": [
+    "Gaurama"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "CARLOS GOMES": {
+   "TJRS": [
+    "Gaurama"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "CENTENARIO": {
+   "TJRS": [
+    "Gaurama"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "VIADUTOS": {
+   "TJRS": [
+    "Gaurama"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "GENERAL CAMARA": {
+   "TJRS": [
+    "General Câmara"
+   ],
+   "TRT4": [
+    "São Jerônimo"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "VALE VERDE": {
+   "TJRS": [
+    "General Câmara"
+   ],
+   "TRT4": [
+    "São Jerônimo"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "GETULIO VARGAS": {
+   "TJRS": [
+    "Getúlio Vargas"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "EREBANGO": {
+   "TJRS": [
+    "Getúlio Vargas"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "ESTACAO": {
+   "TJRS": [
+    "Getúlio Vargas"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "FLORIANO PEIXOTO": {
+   "TJRS": [
+    "Getúlio Vargas"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "IPIRANGA DO SUL": {
+   "TJRS": [
+    "Getúlio Vargas"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "SERTAO": {
+   "TJRS": [
+    "Getúlio Vargas"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "GIRUA": {
+   "TJRS": [
+    "Giruá"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "SENADOR SALGADO FILHO": {
+   "TJRS": [
+    "Giruá"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "GRAMADO": {
+   "TJRS": [
+    "Gramado"
+   ],
+   "TRT4": [
+    "Gramado"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "GRAVATAI": {
+   "TJRS": [
+    "Gravataí"
+   ],
+   "TRT4": [
+    "Gravataí"
+   ],
+   "TRF4": [
+    "Gravataí"
+   ]
+  },
+  "GLORINHA": {
+   "TJRS": [
+    "Gravataí"
+   ],
+   "TRT4": [
+    "Gravataí"
+   ],
+   "TRF4": [
+    "Gravataí"
+   ]
+  },
+  "GUAIBA": {
+   "TJRS": [
+    "Guaíba"
+   ],
+   "TRT4": [
+    "Guaíba"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "GUAPORE": {
+   "TJRS": [
+    "Guaporé"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "DOIS LAJEADOS": {
+   "TJRS": [
+    "Guaporé"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "MONTAURI": {
+   "TJRS": [
+    "Guaporé"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "SAO VALENTIM DO SUL": {
+   "TJRS": [
+    "Guaporé"
+   ],
+   "TRT4": [
+    "Bento Gonçalves"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "SERAFINA CORREA": {
+   "TJRS": [
+    "Guaporé"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "UNIAO DA SERRA": {
+   "TJRS": [
+    "Guaporé"
+   ],
+   "TRT4": [
+    "Encantado"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "GUARANI DAS MISSOES": {
+   "TJRS": [
+    "Guarani das Missões"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "SETE DE SETEMBRO": {
+   "TJRS": [
+    "Guarani das Missões"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "HERVAL": {
+   "TJRS": [
+    "Herval"
+   ],
+   "TRT4": [
+    "Arroio Grande"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "HORIZONTINA": {
+   "TJRS": [
+    "Horizontina"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "DOUTOR MAURICIO CARDOSO": {
+   "TJRS": [
+    "Horizontina"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "IBIRUBA": {
+   "TJRS": [
+    "Ibirubá"
+   ],
+   "TRT4": [
+    "Cruz Alta"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "QUINZE DE NOVEMBRO": {
+   "TJRS": [
+    "Ibirubá"
+   ],
+   "TRT4": [
+    "Cruz Alta"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "IGREJINHA": {
+   "TJRS": [
+    "Igrejinha"
+   ],
+   "TRT4": [
+    "Taquara"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "IJUI": {
+   "TJRS": [
+    "Ijuí"
+   ],
+   "TRT4": [
+    "Ijuí"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "AJURICABA": {
+   "TJRS": [
+    "Ijuí"
+   ],
+   "TRT4": [
+    "Ijuí"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "CORONEL BARROS": {
+   "TJRS": [
+    "Ijuí"
+   ],
+   "TRT4": [
+    "Ijuí"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "NOVA RAMADA": {
+   "TJRS": [
+    "Ijuí"
+   ],
+   "TRT4": [
+    "Ijuí"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "BOZANO": {
+   "TJRS": [
+    "Ijuí"
+   ],
+   "TRT4": [
+    "Ijuí"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "IRAI": {
+   "TJRS": [
+    "Iraí"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "ITAQUI": {
+   "TJRS": [
+    "Itaqui"
+   ],
+   "TRT4": [
+    "São Borja",
+    "Itaqui"
+   ],
+   "TRF4": [
+    "Uruguaiana"
+   ]
+  },
+  "MACAMBARA": {
+   "TJRS": [
+    "Itaqui"
+   ],
+   "TRT4": [
+    "São Borja",
+    "Itaqui"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "IVOTI": {
+   "TJRS": [
+    "Ivoti"
+   ],
+   "TRT4": [
+    "Estância Velha"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "LINDOLFO COLLOR": {
+   "TJRS": [
+    "Ivoti"
+   ],
+   "TRT4": [
+    "Estância Velha"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "PRESIDENTE LUCENA": {
+   "TJRS": [
+    "Ivoti"
+   ],
+   "TRT4": [
+    "Estância Velha"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "JAGUARAO": {
+   "TJRS": [
+    "Jaguarão"
+   ],
+   "TRT4": [
+    "Arroio Grande"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "JAGUARI": {
+   "TJRS": [
+    "Jaguari"
+   ],
+   "TRT4": [
+    "Santiago"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "NOVA ESPERANCA DO SUL": {
+   "TJRS": [
+    "Jaguari"
+   ],
+   "TRT4": [
+    "Santiago"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "JULIO DE CASTILHOS": {
+   "TJRS": [
+    "Júlio de Castilhos"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "PINHAL GRANDE": {
+   "TJRS": [
+    "Júlio de Castilhos"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "LAGOA VERMELHA": {
+   "TJRS": [
+    "Lagoa Vermelha"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "CAPAO BONITO DO SUL": {
+   "TJRS": [
+    "Lagoa Vermelha"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "CASEIROS": {
+   "TJRS": [
+    "Lagoa Vermelha"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "IBIRAIARAS": {
+   "TJRS": [
+    "Lagoa Vermelha"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "MULITERNO": {
+   "TJRS": [
+    "Lagoa Vermelha"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "LAJEADO": {
+   "TJRS": [
+    "Lajeado"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "CANUDOS DO VALE": {
+   "TJRS": [
+    "Lajeado"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "CRUZEIRO DO SUL": {
+   "TJRS": [
+    "Lajeado"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "FORQUETINHA": {
+   "TJRS": [
+    "Lajeado"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "MARQUES DE SOUZA": {
+   "TJRS": [
+    "Lajeado"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "PROGRESSO": {
+   "TJRS": [
+    "Lajeado"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "SANTA CLARA DO SUL": {
+   "TJRS": [
+    "Lajeado"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "SERIO": {
+   "TJRS": [
+    "Lajeado"
+   ],
+   "TRT4": [
+    "Lajeado"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "LAVRAS DO SUL": {
+   "TJRS": [
+    "Lavras do Sul"
+   ],
+   "TRT4": [
+    "Bagé"
+   ],
+   "TRF4": [
+    "Bagé"
+   ]
+  },
+  "MARAU": {
+   "TJRS": [
+    "Marau"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "CAMARGO": {
+   "TJRS": [
+    "Marau"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "GENTIL": {
+   "TJRS": [
+    "Marau"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "NICOLAU VERGUEIRO": {
+   "TJRS": [
+    "Marau"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "NOVA ALVORADA": {
+   "TJRS": [
+    "Marau"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "VILA MARIA": {
+   "TJRS": [
+    "Marau"
+   ],
+   "TRT4": [
+    "Passo Fundo",
+    "Marau"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "MARCELINO RAMOS": {
+   "TJRS": [
+    "Marcelino Ramos"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "MAXIMILIANO DE ALMEIDA": {
+   "TJRS": [
+    "Marcelino Ramos"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "MONTENEGRO": {
+   "TJRS": [
+    "Montenegro"
+   ],
+   "TRT4": [
+    "Montenegro"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "BROCHIER": {
+   "TJRS": [
+    "Montenegro"
+   ],
+   "TRT4": [
+    "Montenegro"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "MARATA": {
+   "TJRS": [
+    "Montenegro"
+   ],
+   "TRT4": [
+    "Montenegro"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "PARECI NOVO": {
+   "TJRS": [
+    "Montenegro"
+   ],
+   "TRT4": [
+    "Montenegro"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "SALVADOR DO SUL": {
+   "TJRS": [
+    "Montenegro"
+   ],
+   "TRT4": [
+    "Montenegro"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "SAO JOSE DO SUL": {
+   "TJRS": [
+    "Montenegro"
+   ],
+   "TRT4": [
+    "Montenegro"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "SAO PEDRO DA SERRA": {
+   "TJRS": [
+    "Montenegro"
+   ],
+   "TRT4": [
+    "Montenegro"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "MOSTARDAS": {
+   "TJRS": [
+    "Mostardas"
+   ],
+   "TRT4": [
+    "Osório"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "TAVARES": {
+   "TJRS": [
+    "Mostardas"
+   ],
+   "TRT4": [
+    "Osório"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "NAO ME TOQUE": {
+   "TJRS": [
+    "Não-Me-Toque"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "TIO HUGO": {
+   "TJRS": [
+    "Não-Me-Toque"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "VICTOR GRAEFF": {
+   "TJRS": [
+    "Não-Me-Toque"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "NONOAI": {
+   "TJRS": [
+    "Nonoai"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "GRAMADO DOS LOUREIROS": {
+   "TJRS": [
+    "Nonoai"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "RIO DOS INDIOS": {
+   "TJRS": [
+    "Nonoai"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "TRINDADE DO SUL": {
+   "TJRS": [
+    "Nonoai"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "NOVA PETROPOLIS": {
+   "TJRS": [
+    "Nova Petrópolis"
+   ],
+   "TRT4": [
+    "Gramado"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "PICADA CAFE": {
+   "TJRS": [
+    "Nova Petrópolis"
+   ],
+   "TRT4": [
+    "Estância Velha"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "NOVA PRATA": {
+   "TJRS": [
+    "Nova Prata"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "ANDRE DA ROCHA": {
+   "TJRS": [
+    "Nova Prata"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "GUABIJU": {
+   "TJRS": [
+    "Nova Prata"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "NOVA BASSANO": {
+   "TJRS": [
+    "Nova Prata"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "PROTASIO ALVES": {
+   "TJRS": [
+    "Nova Prata"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "SAO JORGE": {
+   "TJRS": [
+    "Nova Prata"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "VISTA ALEGRE DO PRATA": {
+   "TJRS": [
+    "Nova Prata"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "NOVO HAMBURGO": {
+   "TJRS": [
+    "Novo Hamburgo"
+   ],
+   "TRT4": [
+    "Novo Hamburgo"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "OSORIO": {
+   "TJRS": [
+    "Osório"
+   ],
+   "TRT4": [
+    "Osório"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "MAQUINE": {
+   "TJRS": [
+    "Osório"
+   ],
+   "TRT4": [
+    "Torres",
+    "Capão da Canoa"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "PALMARES DO SUL": {
+   "TJRS": [
+    "Palmares do Sul"
+   ],
+   "TRT4": [
+    "Osório"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "CAPIVARI DO SUL": {
+   "TJRS": [
+    "Palmares do Sul"
+   ],
+   "TRT4": [
+    "Osório"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "PALMEIRA DAS MISSOES": {
+   "TJRS": [
+    "Palmeira das Missões"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "BOA VISTA DAS MISSOES": {
+   "TJRS": [
+    "Palmeira das Missões"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "LAJEADO DO BUGRE": {
+   "TJRS": [
+    "Palmeira das Missões"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "NOVO BARREIRO": {
+   "TJRS": [
+    "Palmeira das Missões"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "SAGRADA FAMILIA": {
+   "TJRS": [
+    "Palmeira das Missões"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "SAO JOSE DAS MISSOES": {
+   "TJRS": [
+    "Palmeira das Missões"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "SAO PEDRO DAS MISSOES": {
+   "TJRS": [
+    "Palmeira das Missões"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "PANAMBI": {
+   "TJRS": [
+    "Panambi"
+   ],
+   "TRT4": [
+    "Palmeira das Missões",
+    "Panambi"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "CONDOR": {
+   "TJRS": [
+    "Panambi"
+   ],
+   "TRT4": [
+    "Palmeira das Missões",
+    "Panambi"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "PAROBE": {
+   "TJRS": [
+    "Parobé"
+   ],
+   "TRT4": [
+    "Taquara"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "PASSO FUNDO": {
+   "TJRS": [
+    "Passo Fundo"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "COXILHA": {
+   "TJRS": [
+    "Passo Fundo"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "ERNESTINA": {
+   "TJRS": [
+    "Passo Fundo"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "MATO CASTELHANO": {
+   "TJRS": [
+    "Passo Fundo"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "PONTAO": {
+   "TJRS": [
+    "Passo Fundo"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "PEDRO OSORIO": {
+   "TJRS": [
+    "Pedro Osório"
+   ],
+   "TRT4": [
+    "Arroio Grande"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "CERRITO": {
+   "TJRS": [
+    "Pedro Osório"
+   ],
+   "TRT4": [
+    "Arroio Grande"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "PELOTAS": {
+   "TJRS": [
+    "Pelotas"
+   ],
+   "TRT4": [
+    "Pelotas"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "ARROIO DO PADRE": {
+   "TJRS": [
+    "Pelotas"
+   ],
+   "TRT4": [
+    "Pelotas"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "CAPAO DO LEAO": {
+   "TJRS": [
+    "Pelotas"
+   ],
+   "TRT4": [
+    "Pelotas"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "MORRO REDONDO": {
+   "TJRS": [
+    "Pelotas"
+   ],
+   "TRT4": [
+    "Pelotas"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "TURUCU": {
+   "TJRS": [
+    "Pelotas"
+   ],
+   "TRT4": [
+    "Pelotas"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "PINHEIRO MACHADO": {
+   "TJRS": [
+    "Pinheiro Machado"
+   ],
+   "TRT4": [
+    "Bagé"
+   ],
+   "TRF4": [
+    "Bagé"
+   ]
+  },
+  "PEDRAS ALTAS": {
+   "TJRS": [
+    "Pinheiro Machado"
+   ],
+   "TRT4": [
+    "Bagé"
+   ],
+   "TRF4": [
+    "Bagé"
+   ]
+  },
+  "PIRATINI": {
+   "TJRS": [
+    "Piratini"
+   ],
+   "TRT4": [
+    "Pelotas"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "PLANALTO": {
+   "TJRS": [
+    "Planalto"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "ALPESTRE": {
+   "TJRS": [
+    "Planalto"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "PORTAO": {
+   "TJRS": [
+    "Portão"
+   ],
+   "TRT4": [
+    "São Leopoldo"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "CAPELA DE SANTANA": {
+   "TJRS": [
+    "Portão"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "PORTO ALEGRE": {
+   "TJRS": [
+    "Porto Alegre"
+   ],
+   "TRT4": [
+    "Porto Alegre"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "PORTO XAVIER": {
+   "TJRS": [
+    "Porto Xavier"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "PORTO LUCENA": {
+   "TJRS": [
+    "Porto Xavier"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "QUARAI": {
+   "TJRS": [
+    "Quaraí"
+   ],
+   "TRT4": [
+    "Sant'Ana do Livramento",
+    "SANTANA DO LIVRAMENTO"
+   ],
+   "TRF4": [
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
+   ]
+  },
+  "RESTINGA SECA": {
+   "TJRS": [
+    "Restinga Seca"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "RIO GRANDE": {
+   "TJRS": [
+    "Rio Grande"
+   ],
+   "TRT4": [
+    "Rio Grande"
+   ],
+   "TRF4": [
+    "Rio Grande"
+   ]
+  },
+  "RIO PARDO": {
+   "TJRS": [
+    "Rio Pardo"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "PANTANO GRANDE": {
+   "TJRS": [
+    "Rio Pardo"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "RODEIO BONITO": {
+   "TJRS": [
+    "Rodeio Bonito"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "AMETISTA DO SUL": {
+   "TJRS": [
+    "Rodeio Bonito"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "CERRO GRANDE": {
+   "TJRS": [
+    "Rodeio Bonito"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "CRISTAL DO SUL": {
+   "TJRS": [
+    "Rodeio Bonito"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "JABOTICABA": {
+   "TJRS": [
+    "Rodeio Bonito"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "NOVO TIRADENTES": {
+   "TJRS": [
+    "Rodeio Bonito"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "PINHAL": {
+   "TJRS": [
+    "Rodeio Bonito"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "RONDA ALTA": {
+   "TJRS": [
+    "Ronda Alta"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "RONDINHA": {
+   "TJRS": [
+    "Ronda Alta"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "TRES PALMEIRAS": {
+   "TJRS": [
+    "Ronda Alta"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "ROSARIO DO SUL": {
+   "TJRS": [
+    "Rosário do Sul"
+   ],
+   "TRT4": [
+    "Rosário do Sul"
+   ],
+   "TRF4": [
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
+   ]
+  },
+  "JACUIZINHO": {
+   "TJRS": [
+    "Salto do Jacuí"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "SALTO DO JACUI": {
+   "TJRS": [
+    "Salto do Jacuí"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "SANANDUVA": {
+   "TJRS": [
+    "Sananduva"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "IBIACA": {
+   "TJRS": [
+    "Sananduva"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "PAIM FILHO": {
+   "TJRS": [
+    "Sananduva"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "SAO JOAO DA URTIGA": {
+   "TJRS": [
+    "Sananduva"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "SANTA BARBARA DO SUL": {
+   "TJRS": [
+    "Santa Bárbara do Sul"
+   ],
+   "TRT4": [
+    "Palmeira das Missões",
+    "Panambi"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "SALDANHA MARINHO": {
+   "TJRS": [
+    "Santa Bárbara do Sul"
+   ],
+   "TRT4": [
+    "Palmeira das Missões",
+    "Panambi"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "SANTA CRUZ DO SUL": {
+   "TJRS": [
+    "Santa Cruz do Sul"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "GRAMADO XAVIER": {
+   "TJRS": [
+    "Santa Cruz do Sul"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "HERVEIRAS": {
+   "TJRS": [
+    "Santa Cruz do Sul"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "PASSO DO SOBRADO": {
+   "TJRS": [
+    "Santa Cruz do Sul"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "SINIMBU": {
+   "TJRS": [
+    "Santa Cruz do Sul"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "SANTA MARIA": {
+   "TJRS": [
+    "Santa Maria"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "ITAARA": {
+   "TJRS": [
+    "Santa Maria"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "SAO MARTINHO DA SERRA": {
+   "TJRS": [
+    "Santa Maria"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "SILVEIRA MARTINS": {
+   "TJRS": [
+    "Santa Maria"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "SANTA ROSA": {
+   "TJRS": [
+    "Santa Rosa"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "PORTO MAUA": {
+   "TJRS": [
+    "Santa Rosa"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "TUPARENDI": {
+   "TJRS": [
+    "Santa Rosa"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "SANTA VITORIA DO PALMAR": {
+   "TJRS": [
+    "Santa Vitória do Palmar"
+   ],
+   "TRT4": [
+    "Santa Vitória do Palmar"
+   ],
+   "TRF4": [
+    "Rio Grande"
+   ]
+  },
+  "CHUI": {
+   "TJRS": [
+    "Santa Vitória do Palmar"
+   ],
+   "TRT4": [
+    "Santa Vitória do Palmar"
+   ],
+   "TRF4": [
+    "Rio Grande"
+   ]
+  },
+  "SANTANA DO LIVRAMENTO": {
+   "TJRS": [
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
+   ],
+   "TRT4": [
+    "Sant'Ana do Livramento",
+    "SANTANA DO LIVRAMENTO"
+   ],
+   "TRF4": [
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
+   ]
+  },
+  "SANTIAGO": {
+   "TJRS": [
+    "Santiago"
+   ],
+   "TRT4": [
+    "Santiago"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "CAPAO DO CIPO": {
+   "TJRS": [
+    "Santiago"
+   ],
+   "TRT4": [
+    "Santiago"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "ITACURUBI": {
+   "TJRS": [
+    "Santiago"
+   ],
+   "TRT4": [
+    "Santiago"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "UNISTALDA": {
+   "TJRS": [
+    "Santiago"
+   ],
+   "TRT4": [
+    "Santiago"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "SANTO ANGELO": {
+   "TJRS": [
+    "Santo Ângelo"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "ENTRE IJUIS": {
+   "TJRS": [
+    "Santo Ângelo"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "EUGENIO DE CASTRO": {
+   "TJRS": [
+    "Santo Ângelo"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "SAO MIGUEL DAS MISSOES": {
+   "TJRS": [
+    "Santo Ângelo"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "VITORIA DAS MISSOES": {
+   "TJRS": [
+    "Santo Ângelo"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "SANTO ANTONIO DA PATRULHA": {
+   "TJRS": [
+    "Santo Antônio da Patrulha"
+   ],
+   "TRT4": [
+    "Osório"
+   ],
+   "TRF4": [
+    "Gravataí"
+   ]
+  },
+  "CARAA": {
+   "TJRS": [
+    "Santo Antônio da Patrulha"
+   ],
+   "TRT4": [
+    "Osório"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "SANTO ANTONIO DAS MISSOES": {
+   "TJRS": [
+    "Santo Antônio das Missões"
+   ],
+   "TRT4": [
+    "São Borja"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "GARRUCHOS": {
+   "TJRS": [
+    "Santo Antônio das Missões"
+   ],
+   "TRT4": [
+    "São Borja"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "SANTO AUGUSTO": {
+   "TJRS": [
+    "Santo Augusto"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "CHIAPETA": {
+   "TJRS": [
+    "Santo Augusto"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "INHACORA": {
+   "TJRS": [
+    "Santo Augusto"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "SAO MARTINHO": {
+   "TJRS": [
+    "Santo Augusto"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "SAO VALERIO DO SUL": {
+   "TJRS": [
+    "Santo Augusto"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Ijuí"
+   ]
+  },
+  "SANTO CRISTO": {
+   "TJRS": [
+    "Santo Cristo"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "ALECRIM": {
+   "TJRS": [
+    "Santo Cristo"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "PORTO VERA CRUZ": {
+   "TJRS": [
+    "Santo Cristo"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "SAO BORJA": {
+   "TJRS": [
+    "São Borja"
+   ],
+   "TRT4": [
+    "São Borja"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "SAO FRANCISCO DE ASSIS": {
+   "TJRS": [
+    "São Francisco de Assis"
+   ],
+   "TRT4": [
+    "Santiago"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "MANOEL VIANA": {
+   "TJRS": [
+    "São Francisco de Assis"
+   ],
+   "TRT4": [
+    "Alegrete"
+   ],
+   "TRF4": [
+    "Uruguaiana"
+   ]
+  },
+  "SAO FRANCISCO DE PAULA": {
+   "TJRS": [
+    "São Francisco de Paula"
+   ],
+   "TRT4": [
+    "Gramado"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "CAMBARA DO SUL": {
+   "TJRS": [
+    "São Francisco de Paula"
+   ],
+   "TRT4": [
+    "Gramado"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "SAO GABRIEL": {
+   "TJRS": [
+    "São Gabriel"
+   ],
+   "TRT4": [
+    "São Gabriel"
+   ],
+   "TRF4": [
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
+   ]
+  },
+  "SANTA MARGARIDA DO SUL": {
+   "TJRS": [
+    "São Gabriel"
+   ],
+   "TRT4": [
+    "São Gabriel"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "SAO JERONIMO": {
+   "TJRS": [
+    "São Jerônimo"
+   ],
+   "TRT4": [
+    "São Jerônimo"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "ARROIO DOS RATOS": {
+   "TJRS": [
+    "São Jerônimo"
+   ],
+   "TRT4": [
+    "São Jerônimo"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "BARAO DO TRIUNFO": {
+   "TJRS": [
+    "São Jerônimo"
+   ],
+   "TRT4": [
+    "São Jerônimo"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "SAO JOSE DO NORTE": {
+   "TJRS": [
+    "São José do Norte"
+   ],
+   "TRT4": [
+    "Rio Grande"
+   ],
+   "TRF4": [
+    "Rio Grande"
+   ]
+  },
+  "SAO JOSE DO OURO": {
+   "TJRS": [
+    "São José do Ouro"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "BARRACAO": {
+   "TJRS": [
+    "São José do Ouro"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "CACIQUE DOBLE": {
+   "TJRS": [
+    "São José do Ouro"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "MACHADINHO": {
+   "TJRS": [
+    "São José do Ouro"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "SANTO EXPEDITO DO SUL": {
+   "TJRS": [
+    "São José do Ouro"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "TUPANCI DO SUL": {
+   "TJRS": [
+    "São José do Ouro"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "SAO LEOPOLDO": {
+   "TJRS": [
+    "São Leopoldo"
+   ],
+   "TRT4": [
+    "São Leopoldo"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "SAO LOURENCO DO SUL": {
+   "TJRS": [
+    "São Lourenço do Sul"
+   ],
+   "TRT4": [
+    "Camaquã",
+    "São Lourenço do Sul"
+   ],
+   "TRF4": [
+    "Pelotas"
+   ]
+  },
+  "SAO LUIZ GONZAGA": {
+   "TJRS": [
+    "São Luiz Gonzaga"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "BOSSOROCA": {
+   "TJRS": [
+    "São Luiz Gonzaga"
+   ],
+   "TRT4": [
+    "Santiago"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "CAIBATE": {
+   "TJRS": [
+    "São Luiz Gonzaga"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "DEZESSEIS DE NOVEMBRO": {
+   "TJRS": [
+    "São Luiz Gonzaga"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "MATO QUEIMADO": {
+   "TJRS": [
+    "São Luiz Gonzaga"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "PIRAPO": {
+   "TJRS": [
+    "São Luiz Gonzaga"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "ROLADOR": {
+   "TJRS": [
+    "São Luiz Gonzaga"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "SAO NICOLAU": {
+   "TJRS": [
+    "São Luiz Gonzaga"
+   ],
+   "TRT4": [
+    "Santo Ângelo"
+   ],
+   "TRF4": [
+    "Santo Ângelo"
+   ]
+  },
+  "SAO MARCOS": {
+   "TJRS": [
+    "São Marcos"
+   ],
+   "TRT4": [
+    "Caxias do Sul"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "DILERMANDO DE AGUIAR": {
+   "TJRS": [
+    "São Pedro do Sul"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "SAO PEDRO DO SUL": {
+   "TJRS": [
+    "São Pedro do Sul"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "QUEVEDOS": {
+   "TJRS": [
+    "São Pedro do Sul"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "TOROPI": {
+   "TJRS": [
+    "São Pedro do Sul"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "SAO SEBASTIAO DO CAI": {
+   "TJRS": [
+    "São Sebastião do Caí"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "BOM PRINCIPIO": {
+   "TJRS": [
+    "São Sebastião do Caí"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "HARMONIA": {
+   "TJRS": [
+    "São Sebastião do Caí"
+   ],
+   "TRT4": [
+    "Montenegro"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "SAO JOSE DO HORTENCIO": {
+   "TJRS": [
+    "São Sebastião do Caí"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "TUPANDI": {
+   "TJRS": [
+    "São Sebastião do Caí"
+   ],
+   "TRT4": [
+    "São Leopoldo",
+    "São Sebastião do Caí"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "SAO SEPE": {
+   "TJRS": [
+    "São Sepé"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "FORMIGUEIRO": {
+   "TJRS": [
+    "São Sepé"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "VILA NOVA DO SUL": {
+   "TJRS": [
+    "São Sepé"
+   ],
+   "TRT4": [
+    "São Gabriel"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "SAO VALENTIM": {
+   "TJRS": [
+    "São Valentim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "BENJAMIN CONSTANT DO SUL": {
+   "TJRS": [
+    "São Valentim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "ENTRE RIOS DO SUL": {
+   "TJRS": [
+    "São Valentim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "ERVAL GRANDE": {
+   "TJRS": [
+    "São Valentim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "FAXINALZINHO": {
+   "TJRS": [
+    "São Valentim"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "SAO VICENTE DO SUL": {
+   "TJRS": [
+    "São Vicente do Sul"
+   ],
+   "TRT4": [
+    "Santiago"
+   ],
+   "TRF4": [
+    "Santiago"
+   ]
+  },
+  "MATA": {
+   "TJRS": [
+    "São Vicente do Sul"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "SAPIRANGA": {
+   "TJRS": [
+    "Sapiranga"
+   ],
+   "TRT4": [
+    "Sapiranga"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "ARARICA": {
+   "TJRS": [
+    "Sapiranga"
+   ],
+   "TRT4": [
+    "Sapiranga"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "NOVA HARTZ": {
+   "TJRS": [
+    "Sapiranga"
+   ],
+   "TRT4": [
+    "Sapiranga"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "SAPUCAIA DO SUL": {
+   "TJRS": [
+    "Sapucaia do Sul"
+   ],
+   "TRT4": [
+    "Sapucaia do Sul"
+   ],
+   "TRF4": [
+    "Canoas"
+   ]
+  },
+  "SARANDI": {
+   "TJRS": [
+    "Sarandi"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "BARRA FUNDA": {
+   "TJRS": [
+    "Sarandi"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "NOVA BOA VISTA": {
+   "TJRS": [
+    "Sarandi"
+   ],
+   "TRT4": [
+    "Palmeira das Missões"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "SEBERI": {
+   "TJRS": [
+    "Seberi"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "DOIS IRMAOS DAS MISSOES": {
+   "TJRS": [
+    "Seberi"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "ERVAL SECO": {
+   "TJRS": [
+    "Seberi"
+   ],
+   "TRT4": [
+    "Frederico Westphalen"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "SOBRADINHO": {
+   "TJRS": [
+    "Sobradinho"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "IBARAMA": {
+   "TJRS": [
+    "Sobradinho"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "LAGOA BONITA DO SUL": {
+   "TJRS": [
+    "Sobradinho"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "LAGOAO": {
+   "TJRS": [
+    "Sobradinho"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "PASSA SETE": {
+   "TJRS": [
+    "Sobradinho"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "SEGREDO": {
+   "TJRS": [
+    "Sobradinho"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Cachoeira do Sul"
+   ]
+  },
+  "SOLEDADE": {
+   "TJRS": [
+    "Soledade"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "BARROS CASSAL": {
+   "TJRS": [
+    "Soledade"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "FONTOURA XAVIER": {
+   "TJRS": [
+    "Soledade"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "IBIRAPUITA": {
+   "TJRS": [
+    "Soledade"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "MORMACO": {
+   "TJRS": [
+    "Soledade"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "SAO JOSE DO HERVAL": {
+   "TJRS": [
+    "Soledade"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "TAPEJARA": {
+   "TJRS": [
+    "Tapejara"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "AGUA SANTA": {
+   "TJRS": [
+    "Tapejara"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "CHARRUA": {
+   "TJRS": [
+    "Tapejara"
+   ],
+   "TRT4": [
+    "Erechim"
+   ],
+   "TRF4": [
+    "Erechim"
+   ]
+  },
+  "SANTA CECILIA DO SUL": {
+   "TJRS": [
+    "Tapejara"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "VILA LANGARO": {
+   "TJRS": [
+    "Tapejara"
+   ],
+   "TRT4": [
+    "Passo Fundo"
+   ],
+   "TRF4": [
+    "Passo Fundo"
+   ]
+  },
+  "TAPERA": {
+   "TJRS": [
+    "Tapera"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "COLORADO": {
+   "TJRS": [
+    "Tapera"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "LAGOA DOS TRES CANTOS": {
+   "TJRS": [
+    "Tapera"
+   ],
+   "TRT4": [
+    "Carazinho"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "SELBACH": {
+   "TJRS": [
+    "Tapera"
+   ],
+   "TRT4": [
+    "Soledade"
+   ],
+   "TRF4": [
+    "Carazinho"
+   ]
+  },
+  "TAPES": {
+   "TJRS": [
+    "Tapes"
+   ],
+   "TRT4": [
+    "Camaquã"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "CERRO GRANDE DO SUL": {
+   "TJRS": [
+    "Tapes"
+   ],
+   "TRT4": [
+    "Camaquã"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "SENTINELA DO SUL": {
+   "TJRS": [
+    "Tapes"
+   ],
+   "TRT4": [
+    "Camaquã"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "TAQUARA": {
+   "TJRS": [
+    "Taquara"
+   ],
+   "TRT4": [
+    "Taquara"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "RIOZINHO": {
+   "TJRS": [
+    "Taquara"
+   ],
+   "TRT4": [
+    "Taquara"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "ROLANTE": {
+   "TJRS": [
+    "Taquara"
+   ],
+   "TRT4": [
+    "Taquara"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "TAQUARI": {
+   "TJRS": [
+    "Taquari"
+   ],
+   "TRT4": [
+    "Triunfo",
+    "Taquari"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "TABAI": {
+   "TJRS": [
+    "Taquari"
+   ],
+   "TRT4": [
+    "Triunfo",
+    "Taquari"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "TENENTE PORTELA": {
+   "TJRS": [
+    "Tenente Portela"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "BARRA DO GUARITA": {
+   "TJRS": [
+    "Tenente Portela"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "DERRUBADAS": {
+   "TJRS": [
+    "Tenente Portela"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "MIRAGUAI": {
+   "TJRS": [
+    "Tenente Portela"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "VISTA GAUCHA": {
+   "TJRS": [
+    "Tenente Portela"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "TERRA DE AREIA": {
+   "TJRS": [
+    "Terra de Areia"
+   ],
+   "TRT4": [
+    "Torres"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "ITATI": {
+   "TJRS": [
+    "Terra de Areia"
+   ],
+   "TRT4": [
+    "Torres"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "TEUTONIA": {
+   "TJRS": [
+    "Teutônia"
+   ],
+   "TRT4": [
+    "Estrela"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "IMIGRANTE": {
+   "TJRS": [
+    "Teutônia"
+   ],
+   "TRT4": [
+    "Estrela"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "PAVERAMA": {
+   "TJRS": [
+    "Teutônia"
+   ],
+   "TRT4": [
+    "Estrela"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  },
+  "POCO DAS ANTAS": {
+   "TJRS": [
+    "Teutônia"
+   ],
+   "TRT4": [
+    "Estrela"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "WESTFALIA": {
+   "TJRS": [
+    "Teutônia"
+   ],
+   "TRT4": [
+    "Estrela"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "TORRES": {
+   "TJRS": [
+    "Torres"
+   ],
+   "TRT4": [
+    "Torres"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "ARROIO DO SAL": {
+   "TJRS": [
+    "Torres"
+   ],
+   "TRT4": [
+    "Torres"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "DOM PEDRO DE ALCANTARA": {
+   "TJRS": [
+    "Torres"
+   ],
+   "TRT4": [
+    "Torres"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "MAMPITUBA": {
+   "TJRS": [
+    "Torres"
+   ],
+   "TRT4": [
+    "Torres"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "MORRINHOS DO SUL": {
+   "TJRS": [
+    "Torres"
+   ],
+   "TRT4": [
+    "Torres"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "TRES CACHOEIRAS": {
+   "TJRS": [
+    "Torres"
+   ],
+   "TRT4": [
+    "Torres"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "TRES FORQUILHAS": {
+   "TJRS": [
+    "Torres"
+   ],
+   "TRT4": [
+    "Torres"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "TRAMANDAI": {
+   "TJRS": [
+    "Tramandaí"
+   ],
+   "TRT4": [
+    "Osório",
+    "Tramandaí"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "CIDREIRA": {
+   "TJRS": [
+    "Tramandaí"
+   ],
+   "TRT4": [
+    "Osório",
+    "Tramandaí"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "IMBE": {
+   "TJRS": [
+    "Tramandaí"
+   ],
+   "TRT4": [
+    "Osório",
+    "Tramandaí"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "BALNEARIO PINHAL": {
+   "TJRS": [
+    "Tramandaí"
+   ],
+   "TRT4": [
+    "Osório",
+    "Tramandaí"
+   ],
+   "TRF4": [
+    "Capão da Canoa"
+   ]
+  },
+  "TRES COROAS": {
+   "TJRS": [
+    "Três Coroas"
+   ],
+   "TRT4": [
+    "Taquara"
+   ],
+   "TRF4": [
+    "Novo Hamburgo"
+   ]
+  },
+  "TRES DE MAIO": {
+   "TJRS": [
+    "Três de Maio"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "ALEGRIA": {
+   "TJRS": [
+    "Três de Maio"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "BOA VISTA DO BURICA": {
+   "TJRS": [
+    "Três de Maio"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "INDEPENDENCIA": {
+   "TJRS": [
+    "Três de Maio"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "NOVA CANDELARIA": {
+   "TJRS": [
+    "Três de Maio"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "SAO JOSE DO INHACORA": {
+   "TJRS": [
+    "Três de Maio"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "BOM PROGRESSO": {
+   "TJRS": [
+    "Três Passos"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "TRES PASSOS": {
+   "TJRS": [
+    "Três Passos"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "ESPERANCA DO SUL": {
+   "TJRS": [
+    "Três Passos"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Palmeira das Missões"
+   ]
+  },
+  "TIRADENTES DO SUL": {
+   "TJRS": [
+    "Três Passos"
+   ],
+   "TRT4": [
+    "Três Passos"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "TRIUNFO": {
+   "TJRS": [
+    "Triunfo"
+   ],
+   "TRT4": [
+    "Triunfo"
+   ],
+   "TRF4": [
+    "Canoas"
+   ]
+  },
+  "TUCUNDUVA": {
+   "TJRS": [
+    "Tucunduva"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "NOVO MACHADO": {
+   "TJRS": [
+    "Tucunduva"
+   ],
+   "TRT4": [
+    "Santa Rosa"
+   ],
+   "TRF4": [
+    "Santa Rosa"
+   ]
+  },
+  "TUPANCIRETA": {
+   "TJRS": [
+    "Tupanciretã"
+   ],
+   "TRT4": [
+    "Cruz Alta"
+   ],
+   "TRF4": [
+    "Cruz Alta"
+   ]
+  },
+  "JARI": {
+   "TJRS": [
+    "Tupanciretã"
+   ],
+   "TRT4": [
+    "Santa Maria"
+   ],
+   "TRF4": [
+    "Santa Maria"
+   ]
+  },
+  "URUGUAIANA": {
+   "TJRS": [
+    "Uruguaiana"
+   ],
+   "TRT4": [
+    "Uruguaiana"
+   ],
+   "TRF4": [
+    "Uruguaiana"
+   ]
+  },
+  "BARRA DO QUARAI": {
+   "TJRS": [
+    "Uruguaiana"
+   ],
+   "TRT4": [
+    "Uruguaiana"
+   ],
+   "TRF4": [
+    "Uruguaiana"
+   ]
+  },
+  "VACARIA": {
+   "TJRS": [
+    "Vacaria"
+   ],
+   "TRT4": [
+    "Vacaria"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "CAMPESTRE DA SERRA": {
+   "TJRS": [
+    "Vacaria"
+   ],
+   "TRT4": [
+    "Vacaria"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "ESMERALDA": {
+   "TJRS": [
+    "Vacaria"
+   ],
+   "TRT4": [
+    "Vacaria"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "MONTE ALEGRE DOS CAMPOS": {
+   "TJRS": [
+    "Vacaria"
+   ],
+   "TRT4": [
+    "Vacaria"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "MUITOS CAPOES": {
+   "TJRS": [
+    "Vacaria"
+   ],
+   "TRT4": [
+    "Lagoa Vermelha"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "PINHAL DA SERRA": {
+   "TJRS": [
+    "Vacaria"
+   ],
+   "TRT4": [
+    "Vacaria"
+   ],
+   "TRF4": [
+    "Caxias do Sul"
+   ]
+  },
+  "VENANCIO AIRES": {
+   "TJRS": [
+    "Venâncio Aires"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "BOQUEIRAO DO LEAO": {
+   "TJRS": [
+    "Venâncio Aires"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Lajeado"
+   ]
+  },
+  "MATO LEITAO": {
+   "TJRS": [
+    "Venâncio Aires"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "VERA CRUZ": {
+   "TJRS": [
+    "Vera Cruz"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "VALE DO SOL": {
+   "TJRS": [
+    "Vera Cruz"
+   ],
+   "TRT4": [
+    "Santa Cruz do Sul"
+   ],
+   "TRF4": [
+    "Santa Cruz do Sul"
+   ]
+  },
+  "VERANOPOLIS": {
+   "TJRS": [
+    "Veranópolis"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "COTIPORA": {
+   "TJRS": [
+    "Veranópolis"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "FAGUNDES VARELA": {
+   "TJRS": [
+    "Veranópolis"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "VILA FLORES": {
+   "TJRS": [
+    "Veranópolis"
+   ],
+   "TRT4": [
+    "Bento Gonçalves",
+    "Nova Prata"
+   ],
+   "TRF4": [
+    "Bento Gonçalves"
+   ]
+  },
+  "VIAMAO": {
+   "TJRS": [
+    "Viamão"
+   ],
+   "TRT4": [
+    "Viamão"
+   ],
+   "TRF4": [
+    "Porto Alegre"
+   ]
+  }
+ }
+}
