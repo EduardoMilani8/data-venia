@@ -2,8 +2,10 @@
 # Passo 2 dos dados reais: filtra a base aberta de CNPJs da Receita para uma cidade.
 # Lê cada .zip em fluxo (nada grande fica no disco) e guarda só as linhas da cidade.
 #
-# Uso: scripts/receita.sh <lançamento> <código do município na Receita> <saída>
+# Uso: scripts/receita.sh <lançamento> <código do município na Receita | UF:<sigla>> <saída>
 #   ex.: scripts/receita.sh 2026-11 8785 dados-reais/receita-passo-fundo
+#        scripts/receita.sh 2026-11 UF:RS dados-reais/receita-rs    (estado inteiro numa leitura só;
+#        depois scripts/receita-por-cidade.mjs separa por município)
 #
 # Sai:
 #   estabelecimentos.csv  ativos da cidade, sem telefone nem e-mail
@@ -26,7 +28,8 @@ export -f baixar; export BASE TOKEN MUN
 # Guarda: cnpj básico, ordem, dv, matriz/filial, nome fantasia, situação, início, CNAE,
 #         tipo de logradouro, logradouro, número, complemento, bairro, CEP, UF, município.
 filtrar_estab() {
-  baixar "$1" | awk -F'";"' -v m="$MUN" 'BEGIN{OFS=";"} { gsub(/^"|"\r?$/, ""); if ($21 == m && $6 == "02") print $1,$2,$3,$4,$5,$6,$11,$12,$14,$15,$16,$17,$18,$19,$20,$21 }'
+  # MUN "UF:RS" filtra pela UF (campo 20); senão, pelo código do município (campo 21).
+  baixar "$1" | awk -F'";"' -v m="$MUN" 'BEGIN{OFS=";"; uf = (m ~ /^UF:/) ? substr(m, 4) : ""} { gsub(/^"|"\r?$/, ""); if ((uf != "" ? $20 == uf : $21 == m) && $6 == "02") print $1,$2,$3,$4,$5,$6,$11,$12,$14,$15,$16,$17,$18,$19,$20,$21 }'
 }
 export -f filtrar_estab
 
