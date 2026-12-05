@@ -9,7 +9,7 @@
 
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { converterProcesso, maisRecentes } from "../js/dados/converter.js";
-import { tribunaisDaUf } from "../js/dados/djen.js";
+import { tribunaisDaUf, nomeDeEmpresaSeguro } from "../js/dados/djen.js";
 
 const arqCasamento = process.argv[2];
 if (!arqCasamento) throw new Error("Uso: node scripts/cidade.mjs <casamento.json>");
@@ -54,10 +54,26 @@ const VALEM = revisada ? ["alta", "média", "revisada"] : ["alta"];
 const fora = new Set((await readFile("dados-reais/fora-do-mapa.json", "utf8").then(JSON.parse, () => []))
   .filter((f) => f.cidade === slug).map((f) => f.id));
 
+// Consultório ou escritório que leva o nome de quem atende ("Dra. Fulana de Tal", "Fulano de Tal Seguros"),
+// de empresa cujo nome pode ser de gente: o nome da loja já é o da pessoa, então ela fica fora do mapa,
+// como o MEI. Lojas com nome de marca (bar, hotel, restaurante) ficam.
+const semAcento = (t) => (t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
+const palavras = (t) => semAcento(t).replace(/[^A-Z ]/g, " ").split(/\s+/).filter((w) => w.length >= 3);
+const PROFISSIONAL = /^(amenity=(doctors|dentist|clinic|veterinary)|office=|healthcare=)/;
+function lojaComNomeDePessoa(l) {
+  if (nomeDeEmpresaSeguro(l.razao, l.natureza)) return false;
+  const daRazao = new Set(palavras(l.razao));
+  const comuns = palavras(l.nome).filter((w) => daRazao.has(w)).length;
+  const titulo = /^(DR|DRA|DOUTOR|DOUTORA)\b/.test(semAcento(l.nome).replace(/\./g, ""));
+  return (titulo && comuns >= 1) || (comuns >= 2 && PROFISSIONAL.test(l.tipo));
+}
+
 const empresas = [];
 let semConsulta = 0;
+let comNomeDePessoa = 0;
 for (const l of casamento) {
   if (!VALEM.includes(l.confianca) || l.pessoa || l.duplicadoDe || fora.has(l.osm)) continue;
+  if (lojaComNomeDePessoa(l)) { comNomeDePessoa++; continue; }
   const dados = await processosDe(l.basico);
   if (!dados) semConsulta++;
   const processos = (dados?.processos || []).map((p, i) => converterProcesso(p, l.basico, i)).sort(maisRecentes);
@@ -92,5 +108,6 @@ const existem = new Set((await readdir("lugares")).map((f) => f.replace(/\.json$
 await writeFile(arqIndice, JSON.stringify(indice.filter((c) => existem.has(c.slug)), null, 1));
 const total = empresas.reduce((s, e) => s + e.processos.length, 0);
 const porCat = empresas.flatMap((e) => e.processos).reduce((a, p) => ((a[p.categoria] = (a[p.categoria] || 0) + 1), a), {});
+if (comNomeDePessoa) console.log(`${comNomeDePessoa} consultório(s)/escritório(s) com nome de pessoa ficaram fora do mapa.`);
 console.log(`${NOME}: ${revisada ? "revisada" : "sem revisão, só ligações de confiança alta"}; lugares/${slug}.json com ${lugares.length} lugares (raio ${(raio / 1000).toFixed(1)} km).`);
 console.log(`${empresas.length} lugares no mapa, ${total} processos (${JSON.stringify(porCat)}); ${semConsulta} lugares ainda sem consulta (vão para o mapa e podem ser buscados ao vivo).`);
