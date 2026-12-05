@@ -47,10 +47,17 @@ const MOVIMENTOS_VISIVEIS = 3;
 
 export const gavetaAberta = () => gaveta.classList.contains("aberta");
 
+// Fechada, a ficha fica inerte: o Tab não passa pelos botões dela (eram 100+ invisíveis). O foco volta
+// para onde estava antes de abrir (resultado da busca, botão), ou para a busca se aquilo sumiu.
+let voltarFoco = null;
 export function fecharGaveta() {
+  const focoDentro = gaveta.contains(document.activeElement);
   gaveta.classList.remove("aberta", "cheia");
   gaveta.style.transform = "";
   gaveta.setAttribute("aria-hidden", "true");
+  gaveta.inert = true;
+  if (focoDentro) (voltarFoco?.isConnected ? voltarFoco : document.getElementById("busca"))?.focus({ preventScroll: true });
+  voltarFoco = null;
 }
 
 // ---------- Alça (celular): a ficha abre na metade da tela; arrastar para cima expande, para baixo
@@ -120,13 +127,15 @@ function cabeca(emp, cat) {
   return `
     <header class="emp-cabeca" style="--cor:var(--${cat})">
       <div class="emp-tipo">${esc(emp.tipo)}</div>
-      <h2 class="emp-nome">${esc(emp.nome)}</h2>
+      <h2 class="emp-nome" id="gaveta-titulo">${esc(emp.nome)}</h2>
       <div class="emp-cnpj">${linhaCnpj(emp)}</div>
       ${avisoMarca(emp)}
     </header>`;
 }
 
 function mostrar() {
+  if (!gaveta.classList.contains("aberta") && !gaveta.contains(document.activeElement)) voltarFoco = document.activeElement;
+  gaveta.inert = false;
   gaveta.classList.add("aberta");
   gaveta.setAttribute("aria-hidden", "false");
 }
