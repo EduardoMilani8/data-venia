@@ -195,7 +195,7 @@ export function abrirGaveta(emp, processos, leitura, cat, fecharCb, comoAutora =
         </div>
       </div>
     </div>
-    <p class="nivel">${esc(leitura.frase)}</p>
+    <p class="nivel">${esc(contexto(processos))}</p>
     <div class="lista-proc-bloco">
       <ul class="lista-proc">
         ${processos.slice(0, POR_VEZ).map((p, i) => cartao(p, i)).join("")}
@@ -232,6 +232,16 @@ function rodape(emp) {
   return `<p class="ficha-rodape"><a href="sobre.html">Como o Data Venia liga a loja à empresa</a>.${correcao}</p>`;
 }
 
+// Linha de contexto sob o placar: o tipo mais comum e a publicação mais recente (o número já está no placar).
+function contexto(processos) {
+  const conta = {};
+  for (const p of processos) conta[p.categoria] = (conta[p.categoria] || 0) + 1;
+  const [cat, q] = Object.entries(conta).sort((a, b) => b[1] - a[1])[0] || [];
+  const recente = processos.map((p) => p.movimentacoes[0]?.data).filter(Boolean).sort((a, b) => b - a)[0];
+  const tipo = cat ? `Mais comum: ${TIPOS_PROCESSO[cat].nome.toLowerCase()} (${q} de ${processos.length}).` : "";
+  return `${tipo}${recente ? ` Publicação mais recente em ${data.format(recente)}.` : ""}`.trim();
+}
+
 // Processos em que a empresa é quem processa: cobranças, execuções, ações contra fornecedores.
 // Ficam recolhidos e numa cor neutra, porque não pesam contra ela. Lista longa é cortada.
 const AUTORA_VISIVEIS = 30;
@@ -258,6 +268,7 @@ function cartao(p, i) {
         <span class="status ${p.ativo ? "andamento" : "encerrado"}">${esc(p.status)}</span>
       </div>
       <div class="proc-assunto">${esc(p.assunto)}</div>
+      ${movs[0] ? `<div class="proc-meta">Última publicação em ${data.format(movs[0].data)}, ${esc(p.tribunal)}</div>` : ""}
     </button>
     <div class="proc-detalhe"><div><div class="proc-corpo">
       ${p.resumo ? `<p class="proc-resumo">${esc(p.resumo)}</p>` : ""}

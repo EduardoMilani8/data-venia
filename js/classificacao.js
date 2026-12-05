@@ -9,7 +9,7 @@
  */
 export function lerHistorico(processos) {
   if (processos.length === 0) {
-    return { nivel: 0, frase: "Nenhum processo encontrado para este CNPJ." };
+    return { nivel: 0, frase: "Nenhum processo encontrado." };
   }
 
   // TODO(você): troque esta regra provisória pela sua.

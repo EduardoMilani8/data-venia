@@ -321,6 +321,7 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
    a mesma cor escurecida (6:1 ou mais). Pinos e tarjas continuam com a cor cheia. */
 :root[data-tema="claro"] .proc-tipo { color: color-mix(in srgb, var(--cor) 62%, #000); }
 .proc-assunto { margin-top: 2px; font-weight: 500; font-size: 14.5px; line-height: 1.35; }
+.proc-meta { margin-top: 3px; font-size: 12px; color: var(--texto-3); }
 .status { white-space: nowrap; }
 .status::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 6px; vertical-align: middle; background: currentColor; }
 .status.andamento { color: var(--ativo); }
