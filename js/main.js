@@ -638,14 +638,39 @@ function enderecoGuardado() {
   } catch { return null; }
 }
 
+// Posição escolhida nesta aba ("Tentar de novo", endereço digitado). Fica no sessionStorage, não no
+// endereço da página: assim não vai para o histórico, para um link compartilhado nem para o servidor
+// do site. A do GPS vale por 10 minutos; depois o app pergunta ao aparelho de novo.
+const CHAVE_POSICAO = "data-venia:posicao";
+function lembrarPosicao(p) {
+  try { sessionStorage.setItem(CHAVE_POSICAO, JSON.stringify({ ...p, quando: Date.now() })); } catch { /* bloqueado: vale só o GPS */ }
+}
+function posicaoLembrada() {
+  try {
+    const p = JSON.parse(sessionStorage.getItem(CHAVE_POSICAO));
+    if (!Number.isFinite(p?.lat) || !Number.isFinite(p?.lng)) return null;
+    if (p.origem === "gps" && Date.now() - p.quando > 10 * 60_000) return null;
+    const gps = p.origem === "gps";
+    return { lat: p.lat, lng: p.lng, nome: gps ? "Perto de você" : String(p.nome || "Ponto escolhido"), deGps: gps };
+  } catch { return null; }
+}
+function esquecerPosicao() { try { sessionStorage.removeItem(CHAVE_POSICAO); } catch { /* nada guardado */ } }
+// Recarrega o app inteiro (empresas, sol, tema) a partir da posição, sem ela no endereço.
+function recarregarSemPosicaoNaUrl() {
+  const url = new URL(location.href);
+  for (const k of ["lat", "lng", "origem", "nome"]) url.searchParams.delete(k);
+  location.replace(url);
+}
+
 // Tenta primeiro o modo rápido (Wi-Fi e antenas). Se não der, liga o GPS de alta precisão.
 async function ondeEstou({ ignorarUrl = false, aoDemorar } = {}) {
   const q = new URLSearchParams(location.search);
+  // Endereço da página só traz lat/lng de links públicos (o centro de uma cidade na tela de cobertura).
   if (!ignorarUrl && q.get("lat") && q.get("lng")) {
-    const gps = q.get("origem") === "gps";
-    const nome = gps ? "Perto de você" : q.get("nome") || "Ponto escolhido";
-    return { lat: +q.get("lat"), lng: +q.get("lng"), nome, deGps: gps };
+    return { lat: +q.get("lat"), lng: +q.get("lng"), nome: q.get("nome") || "Ponto escolhido", deGps: false };
   }
+  const lembrada = !ignorarUrl && posicaoLembrada();
+  if (lembrada) return lembrada;
   const guardado = enderecoGuardado();
   if (!navigator.geolocation) return guardado || { ...CENTRO_PADRAO, falha: "Este navegador não oferece localização." };
 
@@ -779,12 +804,8 @@ function avisarFalhaLocal(motivo) {
       botao.textContent = "Tentar de novo";
       return;
     }
-    // Recarrega com a posição achada: o app inteiro (empresas, sol, tema) é refeito a partir dela.
-    const url = new URL(location.href);
-    url.searchParams.set("lat", novo.lat.toFixed(5));
-    url.searchParams.set("lng", novo.lng.toFixed(5));
-    url.searchParams.set("origem", "gps");
-    location.replace(url);
+    lembrarPosicao({ lat: novo.lat, lng: novo.lng, origem: "gps" });
+    recarregarSemPosicaoNaUrl();
   };
 }
 
@@ -807,13 +828,8 @@ async function procurarEndereco(texto) {
 
 function irPara(lugar) {
   try { localStorage.setItem(CHAVE_ENDERECO, JSON.stringify({ lat: lugar.lat, lng: lugar.lng, nome: lugar.nome })); } catch { /* sem espaço ou bloqueado: vale só agora */ }
-  // Recarrega a partir do ponto: empresas, sol e tema são refeitos para ele, como no "Tentar de novo".
-  const url = new URL(location.href);
-  url.searchParams.set("lat", lugar.lat.toFixed(5));
-  url.searchParams.set("lng", lugar.lng.toFixed(5));
-  url.searchParams.set("origem", "endereco");
-  url.searchParams.set("nome", lugar.nome);
-  location.replace(url);
+  lembrarPosicao({ lat: lugar.lat, lng: lugar.lng, origem: "endereco", nome: lugar.nome });
+  recarregarSemPosicaoNaUrl();
 }
 
 function montarEndereco() {
@@ -832,9 +848,8 @@ function montarEndereco() {
   form.addEventListener("keydown", (ev) => { if (ev.key === "Escape") abrir(false); });
   form.querySelector(".endereco-gps").addEventListener("click", () => {
     try { localStorage.removeItem(CHAVE_ENDERECO); } catch { /* nada guardado */ }
-    const url = new URL(location.href);
-    for (const k of ["lat", "lng", "origem", "nome"]) url.searchParams.delete(k);
-    location.replace(url);
+    esquecerPosicao();
+    recarregarSemPosicaoNaUrl();
   });
   let ultimo = 0;
   form.addEventListener("submit", async (ev) => {
