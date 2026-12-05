@@ -50,10 +50,14 @@ async function processosDe(basico) {
 const revisada = casamento.some((l) => l.confianca === "revisada");
 const VALEM = revisada ? ["alta", "média", "revisada"] : ["alta"];
 
+// Lojas tiradas do mapa à mão (scripts/tirar-loja.mjs) não voltam ao gerar a cidade de novo.
+const fora = new Set((await readFile("dados-reais/fora-do-mapa.json", "utf8").then(JSON.parse, () => []))
+  .filter((f) => f.cidade === slug).map((f) => f.id));
+
 const empresas = [];
 let semConsulta = 0;
 for (const l of casamento) {
-  if (!VALEM.includes(l.confianca) || l.pessoa || l.duplicadoDe) continue;
+  if (!VALEM.includes(l.confianca) || l.pessoa || l.duplicadoDe || fora.has(l.osm)) continue;
   const dados = await processosDe(l.basico);
   if (!dados) semConsulta++;
   const processos = (dados?.processos || []).map((p, i) => converterProcesso(p, l.basico, i)).sort(maisRecentes);
