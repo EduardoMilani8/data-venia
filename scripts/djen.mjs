@@ -16,6 +16,7 @@
 import { readFile, writeFile, mkdir, access } from "node:fs/promises";
 import net from "node:net";
 import { API_DJEN, consultarEmpresa } from "../js/dados/djen.js";
+import { jurisdicaoDe } from "./jurisdicao-de.mjs";
 
 net.setDefaultAutoSelectFamilyAttemptTimeout(3000);
 
@@ -24,7 +25,11 @@ const arqCasamento = args[0];
 const opcao = (nome, padrao) => { const i = args.indexOf(nome); return i >= 0 ? args[i + 1] : padrao; };
 const MAX = Number(opcao("--max", 10));
 const TRIBUNAIS = opcao("--tribunais", "TJRS,TRT4,TRF4").split(",");
-const COMARCA = opcao("--comarca", "PASSO FUNDO");          // "todas" para não filtrar
+// Sem --comarca: as sedes de cada tribunal vêm da tabela de jurisdições, pela cidade do arquivo
+// (casamento-<cidade>.json). --comarca X força uma comarca só para todos; "todas" não filtra.
+const slugCidade = (arqCasamento || "").match(/casamento-(.+?)(-auto)?\.json$/)?.[1] || "";
+const JURISDICAO = opcao("--comarca") ? null : await jurisdicaoDe(slugCidade, opcao("--uf", "RS"));
+const COMARCA = opcao("--comarca") || JURISDICAO?.comarca || "PASSO FUNDO";
 if (!arqCasamento) throw new Error("Uso: node scripts/djen.mjs <casamento.json> [--max N] [--tribunais ...] [--comarca ...]");
 
 const PASTA = "dados-reais/processos";
@@ -49,7 +54,7 @@ async function pedir(params) {
   }
 }
 const buscarEmpresa = (razao, cnpj, natureza) =>
-  consultarEmpresa({ razao, cnpj, natureza, comarca: COMARCA === "todas" ? null : COMARCA, tribunais: TRIBUNAIS }, pedir);
+  consultarEmpresa({ razao, cnpj, natureza, comarca: COMARCA === "todas" ? null : COMARCA, orgaos: JURISDICAO?.orgaos, tribunais: TRIBUNAIS }, pedir);
 
 // ---------- Quem consultar ----------
 const casamento = JSON.parse(await readFile(arqCasamento, "utf8"));

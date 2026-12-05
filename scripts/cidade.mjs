@@ -10,6 +10,7 @@
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { converterProcesso, maisRecentes } from "../js/dados/converter.js";
 import { tribunaisDaUf, nomeDeEmpresaSeguro } from "../js/dados/djen.js";
+import { jurisdicaoDe } from "./jurisdicao-de.mjs";
 
 const arqCasamento = process.argv[2];
 if (!arqCasamento) throw new Error("Uso: node scripts/cidade.mjs <casamento.json>");
@@ -18,7 +19,11 @@ const iUf = process.argv.indexOf("--uf");
 const UF = iUf > 0 ? process.argv[iUf + 1] : "RS";
 const iNome = process.argv.indexOf("--nome");
 const NOME = iNome > 0 ? process.argv[iNome + 1] : slug.split("-").map((p) => p[0].toUpperCase() + p.slice(1)).join(" ");
-const COMARCA = slug.replace(/-/g, " ").toUpperCase();
+// Onde correm os processos das empresas daqui: pela tabela de jurisdições (a maioria dos municípios não é
+// sede de comarca). Sem tabela para a UF, vale o nome da cidade como comarca, como antes.
+const JURISDICAO = await jurisdicaoDe(slug, UF);
+const COMARCA = JURISDICAO?.comarca || slug.replace(/-/g, " ").toUpperCase();
+if (!JURISDICAO) console.warn(`(sem tabela de jurisdições para ${slug}/${UF}: usando "${COMARCA}" como comarca em todos os tribunais)`);
 const TRIBUNAIS = tribunaisDaUf(UF);
 
 const TIPOS = {
@@ -83,7 +88,7 @@ for (const l of casamento) {
     filialCerta: l.filialCerta !== false, unidadesNaCidade: l.unidadesNaCidade || 1,
     confianca: l.confianca, totalProcessos: dados?.envolvido.quantidade_processos ?? processos.length,
     consultado: Boolean(dados), processos,
-    busca: { basico: l.basico, razao: l.razao, natureza: l.natureza || null, comarca: COMARCA, tribunais: TRIBUNAIS },
+    busca: { basico: l.basico, razao: l.razao, natureza: l.natureza || null, comarca: COMARCA, ...(JURISDICAO && { orgaos: JURISDICAO.orgaos }), tribunais: TRIBUNAIS },
   });
 }
 
