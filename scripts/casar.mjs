@@ -1,10 +1,14 @@
 // Passo 3 dos dados reais: liga cada lugar do OpenStreetMap ao CNPJ dele na base da Receita.
-// Uso: node scripts/casar.mjs dados-reais/osm-passo-fundo.json dados-reais/receita-passo-fundo
+// Uso: node scripts/casar.mjs dados-reais/osm-passo-fundo.json dados-reais/receita-passo-fundo [--sem-revisao]
 // Saída: dados-reais/casamento-<cidade>.json e um relatório com a taxa de acerto.
 
 import { readFile, writeFile } from "node:fs/promises";
 
-const [arqOsm, pastaRf] = process.argv.slice(2);
+// --sem-revisao: ignora a planilha e grava casamento-<cidade>-auto.json, sem mexer na planilha nem no
+// casamento revisado. Serve para medir o casamento automático usando a revisão como gabarito, e é como
+// ficam as cidades que ninguém revisou.
+const SEM_REVISAO = process.argv.includes("--sem-revisao");
+const [arqOsm, pastaRf] = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 if (!arqOsm || !pastaRf) throw new Error("Uso: node scripts/casar.mjs <osm.json> <pasta da receita>");
 
 // ---------- Normalização de nomes ----------
@@ -65,11 +69,12 @@ const estabs = (await ler("estabelecimentos.csv")).map((c) => {
   // O complemento pode conter ";" ("BLOCO C;APT 201"): os 11 primeiros campos e os 4 últimos são fixos.
   const [basico, ordem, dv, matriz, fantasia, , inicio, cnae, tipoLog, logradouro, numero] = c;
   const [bairro, cep] = c.slice(-4);
+  const complemento = semAcento(c.slice(11, -4).join(" ")).toUpperCase();
   const emp = empresas.get(basico) || {};
   return {
     cnpj: `${basico}${ordem}${dv}`, basico, matriz: matriz === "1", fantasia, razao: emp.razao || "",
     natureza: emp.natureza || "", porte: emp.porte || "", cnae, inicio,
-    rua: normalRua(`${tipoLog} ${logradouro}`), numero: normalNumero(numero), bairro, cep,
+    rua: normalRua(`${tipoLog} ${logradouro}`), numero: normalNumero(numero), complemento, bairro, cep,
     pessoa: mei.has(basico) || NATUREZA_PESSOA.has(emp.natureza),
     fichas: [...new Set([...fichas(fantasia), ...fichas(emp.razao)])],
     fichasFantasia: fichas(fantasia), fichasRazao: fichas(emp.razao),
@@ -136,6 +141,9 @@ function pontuar(lugar, fl, e) {
       total += comparacao === "igual" ? 0.25 : 0.15; motivos.push(comparacao === "igual" ? "rua" : "rua parecida");
       if (lugar.numero && normalNumero(lugar.numero) === e.numero) { total += 0.25; motivos.push("número"); }
     } else { total -= 0.1; motivos.push("rua diferente"); }
+  } else if (lugar.shopping && e.rua && compararRua(lugar.shopping.rua, e.rua) && e.numero === lugar.shopping.numero) {
+    // Loja dentro de um shopping e unidade da Receita no endereço dele: vale como rua e número batendo.
+    total += 0.4; motivos.push("shopping");
   } else if (e.rua && lugar.ruasPerto.some((r) => compararRua(r, e.rua))) {
     // Sem endereço no mapa, mas a rua da Receita passa ao lado do ponto: pista média.
     // Não pune quem não bate, porque o ponto pode estar no meio da quadra ou na esquina errada.
@@ -169,6 +177,40 @@ function ruasPerto(lat, lng) {
   return [...perto];
 }
 
+// ---------- Shoppings ----------
+// Lojas de shopping quase nunca têm endereço no mapa, e as ruas em volta do shopping não ajudam: todas as
+// unidades da Receita ficam no endereço do shopping, com a loja no complemento ("LOJA 310D BELLA CITTA").
+// Loja sem endereço próprio perto do centro de um shopping é tratada como loja de dentro dele.
+const RAIO_SHOPPING = 110; // metros do centro do shopping
+const NOME_SHOPPING_VAZIAS = new Set(["SHOPPING", "CENTER", "CENTRO", "MALL", "OPEN", "PLAZA"]);
+function enderecoDoShopping(s) {
+  if (s.rua && s.numero) return { rua: normalRua(s.rua), numero: normalNumero(s.numero), de: "mapa" };
+  // Sem endereço no mapa: o endereço mais comum entre as unidades cujo complemento cita o nome do shopping.
+  const nomes = fichas(s.nome).filter((t) => !NOME_SHOPPING_VAZIAS.has(t) && t.length >= 4);
+  if (!nomes.length) return null;
+  const conta = new Map();
+  for (const e of estabs) {
+    if (!e.rua || !e.numero || !nomes.every((t) => e.complemento.includes(t))) continue;
+    const k = `${e.rua}|${e.numero}`; conta.set(k, (conta.get(k) || 0) + 1);
+  }
+  const [melhor, n] = [...conta].sort((a, b) => b[1] - a[1])[0] || [];
+  if (!melhor || n < 3) return null;
+  const [rua, numero] = melhor.split("|");
+  return { rua, numero, de: `complemento (${n} unidades)` };
+}
+function marcarShoppings(lugares) {
+  const shoppings = lugares.filter((l) => l.tipo === "shop=mall")
+    .map((s) => ({ ...s, ...enderecoDoShopping(s) })).filter((s) => s.rua);
+  for (const s of shoppings) console.log(`  shopping: ${s.nome} → ${s.rua} ${s.numero} (pelo ${s.de})`);
+  const kx = (lat) => 111320 * Math.cos((lat * Math.PI) / 180);
+  const dist = (a, b) => Math.hypot((a.lng - b.lng) * kx(a.lat), (a.lat - b.lat) * 110540);
+  for (const l of lugares) {
+    if (l.tipo === "shop=mall" || l.rua) continue;
+    const s = shoppings.map((s) => [dist(l, s), s]).filter(([d]) => d <= RAIO_SHOPPING).sort((a, b) => a[0] - b[0])[0];
+    if (s) l.shopping = { nome: s[1].nome, rua: s[1].rua, numero: s[1].numero };
+  }
+}
+
 // ---------- Revisão manual ----------
 // dados-reais/revisao-<cidade>.csv: uma linha por opção de cada lugar duvidoso. Quem revisa marca "x" na
 // coluna "certo" da opção correta (ou da linha "nenhuma destas"). As marcas valem nas próximas execuções.
@@ -177,7 +219,7 @@ const arqRevisao = `dados-reais/revisao-${slug}.csv`;
 const NENHUMA = "nenhuma destas";
 const decisoes = new Map(); // osm → cnpj escolhido ou NENHUMA
 // Lida pelo nome da coluna, então a ordem pode mudar sem perder as marcas.
-const [cab = "", ...corpo] = (await readFile(arqRevisao, "utf8").catch(() => "")).replace(/^﻿/, "").split("\n");
+const [cab = "", ...corpo] = SEM_REVISAO ? [] : (await readFile(arqRevisao, "utf8").catch(() => "")).replace(/^﻿/, "").split("\n");
 const col = Object.fromEntries(cab.split(";").map((n, i) => [n.trim(), i]));
 for (const linha of corpo) {
   const c = linha.split(";");
@@ -191,6 +233,7 @@ const porCnpj = new Map(estabs.map((e) => [e.cnpj, e]));
 // ---------- Casamento ----------
 const lugares = JSON.parse(await readFile(arqOsm, "utf8"));
 for (const l of lugares) l.ruasPerto = ruasPerto(l.lat, l.lng);
+marcarShoppings(lugares);
 const resultado = [];
 const paraRevisar = [];
 for (const lugar of lugares) {
@@ -228,9 +271,13 @@ for (const lugar of lugares) {
   }
 
   // Duvidosos vão para a revisão: confiança média, ou bom resultado travado por empate.
-  if (confianca === "média" || rebaixada || (confianca === "nenhuma" && melhor?.total >= 0.85)) {
+  // Lugar já decidido fica na planilha mesmo que deixe de ser duvidoso, para a marca não se perder.
+  if (confianca === "média" || rebaixada || (confianca === "nenhuma" && melhor?.total >= 0.85) || decisoes.has(lugar.osm)) {
     const vistas = new Set();
     const opcoes = ranking.filter((c) => !vistas.has(c.e.basico) && vistas.add(c.e.basico)).slice(0, 3);
+    // A opção escolhida na revisão sempre aparece, mesmo que tenha caído para fora das 3 primeiras.
+    const escolhida = porCnpj.get(decisoes.get(lugar.osm));
+    if (escolhida && !opcoes.some((c) => c.e === escolhida)) opcoes.push(ranking.find((c) => c.e === escolhida) || { e: escolhida, total: 0, motivos: [] });
     paraRevisar.push({ lugar, opcoes });
   }
 
@@ -245,7 +292,7 @@ for (const lugar of lugares) {
 
   // Filial: a empresa pode ter várias unidades na cidade. Só dá para dizer qual é esta quando o endereço
   // bate e nenhuma outra unidade da mesma empresa empata. Sem isso, o app mostra só o CNPJ da empresa.
-  const pistaEndereco = (c) => c.motivos.some((m) => ["número", "rua", "rua parecida", "rua próxima"].includes(m));
+  const pistaEndereco = (c) => c.motivos.some((m) => ["número", "rua", "rua parecida", "rua próxima", "shopping"].includes(m));
   const filialCerta = confianca === "revisada" || (Boolean(melhor) && pistaEndereco(melhor) &&
     !ranking.some((c) => c !== melhor && c.e.basico === melhor.e.basico && c.total >= melhor.total - 0.01));
 
@@ -313,7 +360,7 @@ for (const grupo of porFilial.values()) {
   if (ficam.length > 1) for (const r of ficam) if (!r.motivos.includes("número")) r.filialCerta = false;
 }
 
-await writeFile(`dados-reais/casamento-${slug}.json`, JSON.stringify(resultado, null, 1));
+await writeFile(`dados-reais/casamento-${slug}${SEM_REVISAO ? "-auto" : ""}.json`, JSON.stringify(resultado, null, 1));
 
 // Planilha de revisão, preservando as marcas já feitas. Empresa individual aparece sem nome.
 // Só o que a pessoa precisa para decidir; osm e cnpj vão no fim, para o script achar a escolha.
@@ -330,7 +377,7 @@ for (const { lugar, opcoes } of paraRevisar) {
   linhas.push([d === NENHUMA ? "x" : "", lugar.nome, NENHUMA, "", lugar.osm, ""].map(celula).join(";"));
   linhas.push("");
 }
-await writeFile(arqRevisao, "﻿" + linhas.join("\n") + "\n");
+if (!SEM_REVISAO) await writeFile(arqRevisao, "﻿" + linhas.join("\n") + "\n");
 
 // ---------- Relatório ----------
 const n = resultado.length;
