@@ -64,7 +64,9 @@ const ler = async (n) => (await readFile(`${pastaRf}/${n}`, "utf8")).split("\n")
 const empresas = new Map((await ler("empresas.csv")).map(([b, razao, natureza, porte]) => [b, { razao, natureza, porte }]));
 const mei = new Set((await ler("simples.csv")).filter((c) => c[1] === "S").map((c) => c[0]));
 
-const NATUREZA_PESSOA = new Set(["2135"]); // empresário individual: o nome da empresa é o nome de uma pessoa
+// O nome da empresa é o nome de uma pessoa: empresário individual (2135), sociedade unipessoal de advocacia
+// (2321, um advogado só) e as naturezas de pessoa física (4xxx). Ficam fora do mapa, como o MEI.
+const NATUREZA_PESSOA = { has: (n) => n === "2135" || n === "2321" || String(n || "").startsWith("4") };
 const estabs = (await ler("estabelecimentos.csv")).map((c) => {
   // O complemento pode conter ";" ("BLOCO C;APT 201"): os 11 primeiros campos e os 4 últimos são fixos.
   const [basico, ordem, dv, matriz, fantasia, , inicio, cnae, tipoLog, logradouro, numero] = c;
