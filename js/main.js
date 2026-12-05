@@ -653,6 +653,11 @@ const MOTIVO_LOCAL = {
 function pedirPosicao(opcoes) {
   return new Promise((ok, falha) => navigator.geolocation.getCurrentPosition(ok, falha, opcoes));
 }
+// O "timeout" do navegador só começa depois que a pessoa responde ao pedido de permissão. Se ela
+// ignorar o pedido, nada acontece nunca: este prazo geral leva a abertura adiante.
+const PRAZO_LOCAL_MS = 35_000;
+const comPrazoGeral = (promessa) => Promise.race([promessa,
+  new Promise((_, falha) => setTimeout(() => falha({ code: 3, message: "sem resposta" }), PRAZO_LOCAL_MS))]);
 
 // ---------- Endereço digitado ----------
 // PC não tem GPS: o navegador chuta a posição pelo IP ou pelo Wi-Fi, e pode errar por quilômetros.
@@ -707,14 +712,15 @@ async function ondeEstou({ ignorarUrl = false, aoDemorar } = {}) {
 
   const demora = setTimeout(() => aoDemorar?.(), 4000);
   try {
-    let p;
-    try {
-      p = await pedirPosicao({ enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 });
-    } catch (e) {
-      if (e.code === 1) throw e; // negado: não adianta insistir
-      aoDemorar?.();
-      p = await pedirPosicao({ enableHighAccuracy: true, timeout: 20000, maximumAge: 0 });
-    }
+    const p = await comPrazoGeral((async () => {
+      try {
+        return await pedirPosicao({ enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 });
+      } catch (e) {
+        if (e.code === 1) throw e; // negado: não adianta insistir
+        aoDemorar?.();
+        return pedirPosicao({ enableHighAccuracy: true, timeout: 20000, maximumAge: 0 });
+      }
+    })());
     if (guardado && p.coords.accuracy > PRECISAO_FRACA) return guardado;
     return { lat: p.coords.latitude, lng: p.coords.longitude, precisao: p.coords.accuracy, nome: "Perto de você", deGps: true };
   } catch (e) {
