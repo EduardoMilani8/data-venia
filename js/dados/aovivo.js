@@ -54,6 +54,8 @@ function criarPedir(busca) {
     const url = new URL(API_DJEN);
     for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
     for (let tentativa = 1; ; tentativa++) {
+      // Consulta já encerrada (um tribunal falhou e o Promise.all desistiu): os outros param aqui.
+      if (busca.encerrada) throw new Error("Consulta encerrada.");
       const aoAviso = (t) => busca.aoAviso?.(t);
       await aguardarVez(busca, aoAviso);
       let r;
@@ -133,7 +135,11 @@ function iniciar(emp, tipo, paginas) {
       guardar(basico, dados);
       return dados;
     })
-    .finally(() => emAndamento.delete(id));
+    .finally(() => {
+      emAndamento.delete(id);
+      // Depois do fim, nenhum aviso de andamento chega mais à tela (senão ele apagaria a mensagem de erro).
+      Object.assign(busca, { encerrada: true, aoProgresso: null, aoAviso: null });
+    });
   emAndamento.set(id, busca);
   return busca;
 }

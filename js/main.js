@@ -423,12 +423,16 @@ function esperarVizinhas(status) {
 // Se a pessoa trocar de loja no meio, o resultado ainda é guardado na empresa certa e pinta o mapa.
 async function consultarAoVivo(emp) {
   const aindaEla = () => estado.selecionada != null && estado.empresas[estado.selecionada] === emp;
-  const avisar = (texto) => aindaEla() && gavetaBuscando(emp, texto, desselecionar);
+  let terminou = false;   // aviso atrasado de um tribunal não pode trocar o resultado (ou o erro) pela roda
+  const avisar = (texto) => !terminou && aindaEla() && gavetaBuscando(emp, texto, desselecionar);
   avisar("Procurando processos no Diário de Justiça…");
   try {
-    aplicarResultado(emp, await buscarAoVivo(emp, { aoProgresso: avisar, aoAviso: avisar }));
+    const dados = await buscarAoVivo(emp, { aoProgresso: avisar, aoAviso: avisar });
+    terminou = true;
+    aplicarResultado(emp, dados);
     if (aindaEla()) abrirSelecionada();
   } catch (err) {
+    terminou = true;
     if (aindaEla()) gavetaFalhou(emp, err.message, desselecionar, () => consultarAoVivo(emp));
   }
 }
