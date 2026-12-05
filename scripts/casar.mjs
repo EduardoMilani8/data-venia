@@ -220,6 +220,7 @@ const slug = arqOsm.match(/osm-(.+)\.json$/)?.[1] || "cidade";
 const arqRevisao = `dados-reais/revisao-${slug}.csv`;
 const NENHUMA = "nenhuma destas";
 const decisoes = new Map(); // osm → cnpj escolhido ou NENHUMA
+const linhaDaMarca = new Map(); // osm → linha marcada como estava, para regravar se o lugar sair da revisão
 // Lida pelo nome da coluna, então a ordem pode mudar sem perder as marcas.
 const [cab = "", ...corpo] = SEM_REVISAO ? [] : (await readFile(arqRevisao, "utf8").catch(() => "")).replace(/^﻿/, "").split("\n");
 const col = Object.fromEntries(cab.split(";").map((n, i) => [n.trim(), i]));
@@ -228,7 +229,7 @@ for (const linha of corpo) {
   const osm = c[col.osm];
   // CNPJ vem com pontuação (planilha não trata como número nem come o zero da frente).
   const cnpj = (c[col.cnpj] || "").replace(/\D/g, "").padStart(14, "0");
-  if (osm && c[col.certo]?.trim()) decisoes.set(osm, /^0+$/.test(cnpj) ? NENHUMA : cnpj);
+  if (osm && c[col.certo]?.trim()) { decisoes.set(osm, /^0+$/.test(cnpj) ? NENHUMA : cnpj); linhaDaMarca.set(osm, [c[col.certo], c[col["loja no mapa"]], c[col["empresa na Receita"]], c[col["endereço na Receita"]], osm, c[col.cnpj]]); }
 }
 const porCnpj = new Map(estabs.map((e) => [e.cnpj, e]));
 
@@ -371,14 +372,25 @@ await writeFile(`dados-reais/casamento-${slug}${SEM_REVISAO ? "-auto" : ""}.json
 const cnpjFmt = (c) => c.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, "$1.$2.$3/$4-$5");
 const celula = (s) => String(s ?? "").replace(/[;\n]/g, " ");
 const linhas = ["certo;loja no mapa;empresa na Receita;endereço na Receita;osm;cnpj"];
+const regravadas = new Set();
 for (const { lugar, opcoes } of paraRevisar) {
   const d = decisoes.get(lugar.osm);
   for (const c of opcoes) {
     const nome = c.e.pessoa ? "(empresa individual: nome omitido)" : c.e.fantasia ? `${c.e.fantasia} (${c.e.razao})` : c.e.razao;
+    if (d === c.e.cnpj) regravadas.add(lugar.osm);
     linhas.push([d === c.e.cnpj ? "x" : "", lugar.nome, nome, `${c.e.rua} ${c.e.numero}`, lugar.osm, cnpjFmt(c.e.cnpj)].map(celula).join(";"));
   }
+  if (d === NENHUMA) regravadas.add(lugar.osm);
   linhas.push([d === NENHUMA ? "x" : "", lugar.nome, NENHUMA, "", lugar.osm, ""].map(celula).join(";"));
   linhas.push("");
+}
+// Marca cujo lugar saiu do mapa (OpenStreetMap) ou cuja empresa escolhida saiu da Receita (fechou):
+// a linha volta como estava, no fim, para a decisão não sumir em silêncio. Se a empresa voltar, vale.
+const orfas = [...linhaDaMarca].filter(([osm]) => !regravadas.has(osm));
+if (orfas.length) {
+  linhas.push("", ";(marcas guardadas: o lugar ou a empresa escolhida não estão nesta rodada);;;;");
+  for (const [, celulas] of orfas) linhas.push(celulas.map(celula).join(";"));
+  console.warn(`  atenção: ${orfas.length} marca(s) da planilha sem lugar ou empresa nesta rodada (guardadas no fim da planilha)`);
 }
 if (!SEM_REVISAO) await writeFile(arqRevisao, "﻿" + linhas.join("\n") + "\n");
 
