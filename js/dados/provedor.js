@@ -45,10 +45,15 @@ async function lugaresPerto(centro) {
 
 // "2023-03-11" sozinho vira meia-noite em UTC, que no Brasil ainda é dia 10. Lê como data local.
 const dataLocal = (s) => (/^\d{4}-\d{2}-\d{2}$/.test(s) ? new Date(`${s}T12:00:00`) : new Date(s));
+// Data que não dá para ler (vinda torta da API ou de um cache antigo) some, em vez de quebrar a ficha.
+const valida = (d) => d instanceof Date && !isNaN(d);
 export function prepararDatas(processos) {
   for (const p of processos) {
-    p.distribuicao = p.distribuicao ? dataLocal(p.distribuicao) : null;
-    p.movimentacoes.forEach((m) => (m.data = dataLocal(m.data)));
+    const d = p.distribuicao ? (p.distribuicao instanceof Date ? p.distribuicao : dataLocal(p.distribuicao)) : null;
+    p.distribuicao = valida(d) ? d : null;
+    p.movimentacoes = (p.movimentacoes || [])
+      .map((m) => ({ ...m, data: m.data instanceof Date ? m.data : dataLocal(m.data) }))
+      .filter((m) => valida(m.data));
   }
   return processos;
 }

@@ -92,11 +92,24 @@ function criarPedir(busca) {
 // "parcial" = veio da varredura rápida (1 página por tribunal) e a empresa tinha mais.
 // v3: passou a guardar "cobreDesde". As v2 de empresas grandes eram listas cortadas tidas como completas.
 const chave = (basico) => `data-venia:djen:v3:${basico}`;
+// Registros de versões antigas do cache nunca mais seriam lidos: apaga uma vez, ao abrir.
+try {
+  for (const k of Object.keys(localStorage)) if (/^data-venia:djen:v[12]:/.test(k)) localStorage.removeItem(k);
+} catch { /* localStorage bloqueado */ }
+
+// Só vale o que tem o formato certo e está no prazo. Vencido ou estragado é apagado (senão o
+// localStorage só cresce e um registro torto quebraria a ficha ou a varredura por um dia inteiro).
 function lerGuardado(basico) {
   try {
     const g = JSON.parse(localStorage.getItem(chave(basico)));
-    return g && Date.now() - g.quando < VALIDADE_MS ? g : null;
-  } catch { return null; }
+    const idade = Date.now() - g?.quando;
+    const ok = g && Array.isArray(g.processos) && idade >= 0 && idade < VALIDADE_MS;
+    if (!ok && g !== null) localStorage.removeItem(chave(basico));
+    return ok ? g : null;
+  } catch {
+    try { localStorage.removeItem(chave(basico)); } catch { /* bloqueado */ }
+    return null;
+  }
 }
 function guardar(basico, dados) {
   if (dados.parcial && lerGuardado(basico)?.parcial === false) return;   // não troca completo por parcial
