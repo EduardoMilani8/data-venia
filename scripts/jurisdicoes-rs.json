@@ -31,7 +31,9 @@
     "Cachoeira do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "ALEGRETE": {
@@ -42,7 +44,10 @@
     "Alegrete"
    ],
    "TRF4": [
-    "Uruguaiana"
+    "Uruguaiana",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "ALVORADA": {
@@ -53,7 +58,9 @@
     "Alvorada"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "ANTONIO PRADO": {
@@ -97,7 +104,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "COQUEIRO BAIXO": {
@@ -108,7 +117,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "CAPITAO": {
@@ -119,7 +130,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "NOVA BRESCIA": {
@@ -130,7 +143,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "POUSO NOVO": {
@@ -141,7 +156,9 @@
     "Soledade"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "TRAVESSEIRO": {
@@ -152,7 +169,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "ARROIO DO TIGRE": {
@@ -163,7 +182,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "TUNAS": {
@@ -174,7 +195,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "ESTRELA VELHA": {
@@ -185,7 +207,13 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "ARROIO GRANDE": {
@@ -196,7 +224,8 @@
     "Arroio Grande"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "ARVOREZINHA": {
@@ -207,7 +236,9 @@
     "Soledade"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "ILOPOLIS": {
@@ -218,7 +249,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "ITAPUCA": {
@@ -230,7 +263,9 @@
     "Marau"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "PUTINGA": {
@@ -241,7 +276,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "AUGUSTO PESTANA": {
@@ -252,7 +289,13 @@
     "Ijuí"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "JOIA": {
@@ -263,7 +306,13 @@
     "Ijuí"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "BAGE": {
@@ -274,7 +323,10 @@
     "Bagé"
    ],
    "TRF4": [
-    "Bagé"
+    "Bagé",
+    "Pelotas",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
    ]
   },
   "ACEGUA": {
@@ -285,7 +337,10 @@
     "Bagé"
    ],
    "TRF4": [
-    "Bagé"
+    "Bagé",
+    "Pelotas",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
    ]
   },
   "CANDIOTA": {
@@ -296,7 +351,10 @@
     "Bagé"
    ],
    "TRF4": [
-    "Bagé"
+    "Bagé",
+    "Pelotas",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
    ]
   },
   "HULHA NEGRA": {
@@ -307,7 +365,10 @@
     "Bagé"
    ],
    "TRF4": [
-    "Bagé"
+    "Bagé",
+    "Pelotas",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
    ]
   },
   "BARRA DO RIBEIRO": {
@@ -318,7 +379,9 @@
     "Guaíba"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "MARIANA PIMENTEL": {
@@ -329,7 +392,9 @@
     "Guaíba"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "SERTAO SANTANA": {
@@ -340,7 +405,9 @@
     "Guaíba"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "PINTO BANDEIRA": {
@@ -351,7 +418,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "BENTO GONCALVES": {
@@ -362,7 +430,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "MONTE BELO DO SUL": {
@@ -373,7 +442,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "SANTA TEREZA": {
@@ -384,7 +454,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "BOM JESUS": {
@@ -428,7 +499,9 @@
     "São Jerônimo"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "MINAS DO LEAO": {
@@ -439,7 +512,9 @@
     "São Jerônimo"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "CACAPAVA DO SUL": {
@@ -450,7 +525,9 @@
     "Cachoeira do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "SANTANA DA BOA VISTA": {
@@ -461,7 +538,10 @@
     "Cachoeira do Sul"
    ],
    "TRF4": [
-    "Bagé"
+    "Bagé",
+    "Pelotas",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
    ]
   },
   "CACEQUI": {
@@ -473,7 +553,8 @@
    ],
    "TRF4": [
     "Santana do Livramento",
-    "SANT ANA DO LIVRAMENTO"
+    "SANT ANA DO LIVRAMENTO",
+    "Pelotas"
    ]
   },
   "CACHOEIRA DO SUL": {
@@ -484,7 +565,9 @@
     "Cachoeira do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "CERRO BRANCO": {
@@ -495,7 +578,9 @@
     "Cachoeira do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "NOVO CABRAIS": {
@@ -506,7 +591,9 @@
     "Cachoeira do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "CACHOEIRINHA": {
@@ -517,7 +604,8 @@
     "Cachoeirinha"
    ],
    "TRF4": [
-    "Gravataí"
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "CAMAQUA": {
@@ -528,7 +616,9 @@
     "Camaquã"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "ARAMBARE": {
@@ -539,7 +629,9 @@
     "Camaquã"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "CHUVISCA": {
@@ -550,7 +642,9 @@
     "Camaquã"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "CRISTAL": {
@@ -561,7 +655,9 @@
     "Camaquã"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "DOM FELICIANO": {
@@ -572,7 +668,9 @@
     "Camaquã"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "CAMPINA DAS MISSOES": {
@@ -583,7 +681,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CANDIDO GODOI": {
@@ -594,7 +698,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SAO PAULO DAS MISSOES": {
@@ -605,7 +715,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CAMPO BOM": {
@@ -616,7 +732,8 @@
     "Sapiranga"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "CAMPO NOVO": {
@@ -627,7 +744,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "BRAGA": {
@@ -638,7 +761,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SEDE NOVA": {
@@ -649,7 +778,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CANDELARIA": {
@@ -660,7 +795,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "CANELA": {
@@ -671,7 +808,8 @@
     "Gramado"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "CANGUCU": {
@@ -682,7 +820,8 @@
     "Pelotas"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "CANOAS": {
@@ -693,7 +832,9 @@
     "Canoas"
    ],
    "TRF4": [
-    "Canoas"
+    "Canoas",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "NOVA SANTA RITA": {
@@ -704,7 +845,9 @@
     "Canoas"
    ],
    "TRF4": [
-    "Canoas"
+    "Canoas",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "CAPAO DA CANOA": {
@@ -716,7 +859,9 @@
     "Capão da Canoa"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "XANGRI LA": {
@@ -728,7 +873,9 @@
     "Capão da Canoa"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "CARAZINHO": {
@@ -739,7 +886,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "ALMIRANTE TAMANDARE DO SUL": {
@@ -750,7 +898,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "CHAPADA": {
@@ -761,7 +910,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "COQUEIROS DO SUL": {
@@ -772,7 +922,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "SANTO ANTONIO DO PLANALTO": {
@@ -783,7 +934,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "BARAO": {
@@ -794,7 +946,8 @@
     "Montenegro"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "CARLOS BARBOSA": {
@@ -805,7 +958,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "CASCA": {
@@ -840,7 +994,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "PARAI": {
@@ -852,7 +1007,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "SANTO ANTONIO DO PALMA": {
@@ -910,7 +1066,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CAXIAS DO SUL": {
@@ -932,7 +1094,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "ROQUE GONZALES": {
@@ -943,7 +1111,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "SALVADOR DAS MISSOES": {
@@ -954,7 +1128,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "SAO PEDRO DO BUTIA": {
@@ -965,7 +1145,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "UBIRETAMA": {
@@ -976,7 +1162,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "CHARQUEADAS": {
@@ -987,7 +1179,9 @@
     "São Jerônimo"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "CONSTANTINA": {
@@ -998,7 +1192,13 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "ENGENHO VELHO": {
@@ -1009,7 +1209,8 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "LIBERATO SALZANO": {
@@ -1020,7 +1221,8 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "NOVO XINGU": {
@@ -1031,7 +1233,8 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "CORONEL BICACO": {
@@ -1042,7 +1245,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "REDENTORA": {
@@ -1053,7 +1262,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CRISSIUMAL": {
@@ -1064,7 +1279,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "HUMAITA": {
@@ -1075,7 +1296,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CRUZ ALTA": {
@@ -1086,7 +1313,13 @@
     "Cruz Alta"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "BOA VISTA DO CADEADO": {
@@ -1097,7 +1330,13 @@
     "Cruz Alta"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "BOA VISTA DO INCRA": {
@@ -1108,7 +1347,13 @@
     "Cruz Alta"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "FORTALEZA DOS VALOS": {
@@ -1119,7 +1364,13 @@
     "Cruz Alta"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "PEJUCARA": {
@@ -1131,7 +1382,13 @@
     "Panambi"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "DOIS IRMAOS": {
@@ -1142,7 +1399,8 @@
     "Estância Velha"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "MORRO REUTER": {
@@ -1153,7 +1411,8 @@
     "Estância Velha"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "SANTA MARIA DO HERVAL": {
@@ -1164,7 +1423,8 @@
     "Estância Velha"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "DOM PEDRITO": {
@@ -1177,7 +1437,8 @@
    ],
    "TRF4": [
     "Santana do Livramento",
-    "SANT ANA DO LIVRAMENTO"
+    "SANT ANA DO LIVRAMENTO",
+    "Pelotas"
    ]
   },
   "ELDORADO DO SUL": {
@@ -1188,7 +1449,9 @@
     "Guaíba"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "ENCANTADO": {
@@ -1199,7 +1462,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "DOUTOR RICARDO": {
@@ -1210,7 +1475,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "MUCUM": {
@@ -1221,7 +1488,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "RELVADO": {
@@ -1232,7 +1501,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "ROCA SALES": {
@@ -1243,7 +1514,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "VESPASIANO CORREA": {
@@ -1254,7 +1527,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "ANTA GORDA": {
@@ -1265,7 +1540,9 @@
     "Encantado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "ENCRUZILHADA DO SUL": {
@@ -1276,7 +1553,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "AMARAL FERRADOR": {
@@ -1287,7 +1566,8 @@
     "Camaquã"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "ERECHIM": {
@@ -1298,7 +1578,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "ARATIBA": {
@@ -1309,7 +1590,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "BARAO DE COTEGIPE": {
@@ -1320,7 +1602,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "BARRA DO RIO AZUL": {
@@ -1331,7 +1614,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "CAMPINAS DO SUL": {
@@ -1342,7 +1626,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "CRUZALTENSE": {
@@ -1353,7 +1638,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "ITATIBA DO SUL": {
@@ -1364,7 +1650,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "JACUTINGA": {
@@ -1375,7 +1662,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "MARIANO MORO": {
@@ -1386,7 +1674,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "PAULO BENTO": {
@@ -1397,7 +1686,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "PONTE PRETA": {
@@ -1408,7 +1698,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "QUATRO IRMAOS": {
@@ -1419,7 +1710,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "SEVERIANO DE ALMEIDA": {
@@ -1430,7 +1722,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "TRES ARROIOS": {
@@ -1441,7 +1734,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "ESPUMOSO": {
@@ -1452,7 +1746,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "ALTO ALEGRE": {
@@ -1463,7 +1758,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "CAMPOS BORGES": {
@@ -1474,7 +1770,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "ESTANCIA VELHA": {
@@ -1485,7 +1782,8 @@
     "Estância Velha"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "ESTEIO": {
@@ -1496,7 +1794,9 @@
     "Esteio"
    ],
    "TRF4": [
-    "Canoas"
+    "Canoas",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "ESTRELA": {
@@ -1507,7 +1807,9 @@
     "Estrela"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "BOM RETIRO DO SUL": {
@@ -1518,7 +1820,9 @@
     "Estrela"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "COLINAS": {
@@ -1529,7 +1833,9 @@
     "Estrela"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "FAZENDA VILANOVA": {
@@ -1540,7 +1846,9 @@
     "Estrela"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "FARROUPILHA": {
@@ -1642,7 +1950,8 @@
     "São Sebastião do Caí"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "SAO VENDELINO": {
@@ -1654,7 +1963,8 @@
     "São Sebastião do Caí"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "VALE REAL": {
@@ -1699,7 +2009,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CAICARA": {
@@ -1710,7 +2026,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "PALMITINHO": {
@@ -1721,7 +2043,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "PINHEIRINHO DO VALE": {
@@ -1732,7 +2060,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "TAQUARUCU DO SUL": {
@@ -1743,7 +2077,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "VICENTE DUTRA": {
@@ -1754,7 +2094,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "VISTA ALEGRE": {
@@ -1765,7 +2111,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "GARIBALDI": {
@@ -1776,7 +2128,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "BOA VISTA DO SUL": {
@@ -1787,7 +2140,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "CORONEL PILAR": {
@@ -1798,7 +2152,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "GAURAMA": {
@@ -1809,7 +2164,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "AUREA": {
@@ -1820,7 +2176,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "CARLOS GOMES": {
@@ -1831,7 +2188,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "CENTENARIO": {
@@ -1842,7 +2200,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "VIADUTOS": {
@@ -1853,7 +2212,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "GENERAL CAMARA": {
@@ -1864,7 +2224,9 @@
     "São Jerônimo"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "VALE VERDE": {
@@ -1875,7 +2237,9 @@
     "São Jerônimo"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "GETULIO VARGAS": {
@@ -1886,7 +2250,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "EREBANGO": {
@@ -1897,7 +2262,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "ESTACAO": {
@@ -1908,7 +2274,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "FLORIANO PEIXOTO": {
@@ -1919,7 +2286,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "IPIRANGA DO SUL": {
@@ -1930,7 +2298,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "SERTAO": {
@@ -1952,7 +2321,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "SENADOR SALGADO FILHO": {
@@ -1963,7 +2338,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "GRAMADO": {
@@ -1985,7 +2366,8 @@
     "Gravataí"
    ],
    "TRF4": [
-    "Gravataí"
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "GLORINHA": {
@@ -1996,7 +2378,8 @@
     "Gravataí"
    ],
    "TRF4": [
-    "Gravataí"
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "GUAIBA": {
@@ -2007,7 +2390,9 @@
     "Guaíba"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "GUAPORE": {
@@ -2018,7 +2403,8 @@
     "Encantado"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "DOIS LAJEADOS": {
@@ -2029,7 +2415,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "MONTAURI": {
@@ -2052,7 +2439,8 @@
     "Bento Gonçalves"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "SERAFINA CORREA": {
@@ -2064,7 +2452,8 @@
     "Marau"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "UNIAO DA SERRA": {
@@ -2086,7 +2475,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "SETE DE SETEMBRO": {
@@ -2097,7 +2492,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "HERVAL": {
@@ -2108,7 +2509,8 @@
     "Arroio Grande"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "HORIZONTINA": {
@@ -2119,7 +2521,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "DOUTOR MAURICIO CARDOSO": {
@@ -2130,7 +2538,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "IBIRUBA": {
@@ -2141,7 +2555,13 @@
     "Cruz Alta"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "QUINZE DE NOVEMBRO": {
@@ -2152,7 +2572,13 @@
     "Cruz Alta"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "IGREJINHA": {
@@ -2163,7 +2589,8 @@
     "Taquara"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "IJUI": {
@@ -2174,7 +2601,13 @@
     "Ijuí"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "AJURICABA": {
@@ -2185,7 +2618,13 @@
     "Ijuí"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CORONEL BARROS": {
@@ -2196,7 +2635,13 @@
     "Ijuí"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "NOVA RAMADA": {
@@ -2207,7 +2652,13 @@
     "Ijuí"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "BOZANO": {
@@ -2218,7 +2669,13 @@
     "Ijuí"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "IRAI": {
@@ -2229,7 +2686,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "ITAQUI": {
@@ -2241,7 +2704,10 @@
     "Itaqui"
    ],
    "TRF4": [
-    "Uruguaiana"
+    "Uruguaiana",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "MACAMBARA": {
@@ -2253,7 +2719,14 @@
     "Itaqui"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "IVOTI": {
@@ -2264,7 +2737,8 @@
     "Estância Velha"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "LINDOLFO COLLOR": {
@@ -2275,7 +2749,8 @@
     "Estância Velha"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "PRESIDENTE LUCENA": {
@@ -2286,7 +2761,8 @@
     "Estância Velha"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "JAGUARAO": {
@@ -2297,7 +2773,8 @@
     "Arroio Grande"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "JAGUARI": {
@@ -2308,7 +2785,14 @@
     "Santiago"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "NOVA ESPERANCA DO SUL": {
@@ -2319,7 +2803,14 @@
     "Santiago"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "JULIO DE CASTILHOS": {
@@ -2407,7 +2898,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "CANUDOS DO VALE": {
@@ -2418,7 +2911,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "CRUZEIRO DO SUL": {
@@ -2429,7 +2924,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "FORQUETINHA": {
@@ -2440,7 +2937,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "MARQUES DE SOUZA": {
@@ -2451,7 +2950,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "PROGRESSO": {
@@ -2462,7 +2963,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "SANTA CLARA DO SUL": {
@@ -2473,7 +2976,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "SERIO": {
@@ -2484,7 +2989,9 @@
     "Lajeado"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "LAVRAS DO SUL": {
@@ -2495,7 +3002,10 @@
     "Bagé"
    ],
    "TRF4": [
-    "Bagé"
+    "Bagé",
+    "Pelotas",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
    ]
   },
   "MARAU": {
@@ -2578,7 +3088,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "MAXIMILIANO DE ALMEIDA": {
@@ -2589,7 +3100,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "MONTENEGRO": {
@@ -2600,7 +3112,9 @@
     "Montenegro"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "BROCHIER": {
@@ -2611,7 +3125,9 @@
     "Montenegro"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "MARATA": {
@@ -2622,7 +3138,9 @@
     "Montenegro"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "PARECI NOVO": {
@@ -2633,7 +3151,9 @@
     "Montenegro"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "SALVADOR DO SUL": {
@@ -2644,7 +3164,9 @@
     "Montenegro"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "SAO JOSE DO SUL": {
@@ -2655,7 +3177,9 @@
     "Montenegro"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "SAO PEDRO DA SERRA": {
@@ -2666,7 +3190,9 @@
     "Montenegro"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "MOSTARDAS": {
@@ -2677,7 +3203,9 @@
     "Osório"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "TAVARES": {
@@ -2688,7 +3216,9 @@
     "Osório"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "NAO ME TOQUE": {
@@ -2699,7 +3229,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "TIO HUGO": {
@@ -2710,7 +3241,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "VICTOR GRAEFF": {
@@ -2721,7 +3253,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "NONOAI": {
@@ -2732,7 +3265,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "GRAMADO DOS LOUREIROS": {
@@ -2743,7 +3277,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "RIO DOS INDIOS": {
@@ -2754,7 +3289,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "TRINDADE DO SUL": {
@@ -2765,7 +3301,8 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "NOVA PETROPOLIS": {
@@ -2799,7 +3336,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "ANDRE DA ROCHA": {
@@ -2810,7 +3348,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "GUABIJU": {
@@ -2822,7 +3361,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "NOVA BASSANO": {
@@ -2834,7 +3374,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "PROTASIO ALVES": {
@@ -2846,7 +3387,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "SAO JORGE": {
@@ -2858,7 +3400,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "VISTA ALEGRE DO PRATA": {
@@ -2870,7 +3413,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "NOVO HAMBURGO": {
@@ -2881,7 +3425,8 @@
     "Novo Hamburgo"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "OSORIO": {
@@ -2892,7 +3437,9 @@
     "Osório"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "MAQUINE": {
@@ -2904,7 +3451,9 @@
     "Capão da Canoa"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "PALMARES DO SUL": {
@@ -2915,7 +3464,9 @@
     "Osório"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "CAPIVARI DO SUL": {
@@ -2926,7 +3477,9 @@
     "Osório"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "PALMEIRA DAS MISSOES": {
@@ -2937,7 +3490,13 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "BOA VISTA DAS MISSOES": {
@@ -2948,7 +3507,13 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "LAJEADO DO BUGRE": {
@@ -2959,7 +3524,13 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "NOVO BARREIRO": {
@@ -2970,7 +3541,13 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SAGRADA FAMILIA": {
@@ -2981,7 +3558,13 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SAO JOSE DAS MISSOES": {
@@ -2992,7 +3575,13 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SAO PEDRO DAS MISSOES": {
@@ -3003,7 +3592,13 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "PANAMBI": {
@@ -3015,7 +3610,13 @@
     "Panambi"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CONDOR": {
@@ -3027,7 +3628,13 @@
     "Panambi"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "PAROBE": {
@@ -3038,7 +3645,8 @@
     "Taquara"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "PASSO FUNDO": {
@@ -3104,7 +3712,8 @@
     "Arroio Grande"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "CERRITO": {
@@ -3115,7 +3724,8 @@
     "Arroio Grande"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "PELOTAS": {
@@ -3126,7 +3736,8 @@
     "Pelotas"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "ARROIO DO PADRE": {
@@ -3137,7 +3748,8 @@
     "Pelotas"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "CAPAO DO LEAO": {
@@ -3148,7 +3760,8 @@
     "Pelotas"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "MORRO REDONDO": {
@@ -3159,7 +3772,8 @@
     "Pelotas"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "TURUCU": {
@@ -3170,7 +3784,8 @@
     "Pelotas"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "PINHEIRO MACHADO": {
@@ -3181,7 +3796,10 @@
     "Bagé"
    ],
    "TRF4": [
-    "Bagé"
+    "Bagé",
+    "Pelotas",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
    ]
   },
   "PEDRAS ALTAS": {
@@ -3192,7 +3810,10 @@
     "Bagé"
    ],
    "TRF4": [
-    "Bagé"
+    "Bagé",
+    "Pelotas",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO"
    ]
   },
   "PIRATINI": {
@@ -3203,7 +3824,8 @@
     "Pelotas"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "PLANALTO": {
@@ -3214,7 +3836,8 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "ALPESTRE": {
@@ -3225,7 +3848,8 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "PORTAO": {
@@ -3236,7 +3860,8 @@
     "São Leopoldo"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "CAPELA DE SANTANA": {
@@ -3248,7 +3873,9 @@
     "São Sebastião do Caí"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "PORTO ALEGRE": {
@@ -3259,7 +3886,9 @@
     "Porto Alegre"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "PORTO XAVIER": {
@@ -3270,7 +3899,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "PORTO LUCENA": {
@@ -3281,7 +3916,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "QUARAI": {
@@ -3294,7 +3935,8 @@
    ],
    "TRF4": [
     "Santana do Livramento",
-    "SANT ANA DO LIVRAMENTO"
+    "SANT ANA DO LIVRAMENTO",
+    "Pelotas"
    ]
   },
   "RESTINGA SECA": {
@@ -3316,7 +3958,8 @@
     "Rio Grande"
    ],
    "TRF4": [
-    "Rio Grande"
+    "Rio Grande",
+    "Pelotas"
    ]
   },
   "RIO PARDO": {
@@ -3327,7 +3970,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "PANTANO GRANDE": {
@@ -3338,7 +3983,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "RODEIO BONITO": {
@@ -3349,7 +3996,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "AMETISTA DO SUL": {
@@ -3360,7 +4013,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CERRO GRANDE": {
@@ -3371,7 +4030,13 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CRISTAL DO SUL": {
@@ -3382,7 +4047,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "JABOTICABA": {
@@ -3393,7 +4064,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "NOVO TIRADENTES": {
@@ -3404,7 +4081,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "PINHAL": {
@@ -3415,7 +4098,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "RONDA ALTA": {
@@ -3426,7 +4115,8 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "RONDINHA": {
@@ -3437,7 +4127,8 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "TRES PALMEIRAS": {
@@ -3448,7 +4139,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "ROSARIO DO SUL": {
@@ -3460,7 +4152,8 @@
    ],
    "TRF4": [
     "Santana do Livramento",
-    "SANT ANA DO LIVRAMENTO"
+    "SANT ANA DO LIVRAMENTO",
+    "Pelotas"
    ]
   },
   "JACUIZINHO": {
@@ -3471,7 +4164,13 @@
     "Soledade"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SALTO DO JACUI": {
@@ -3482,7 +4181,13 @@
     "Soledade"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SANANDUVA": {
@@ -3493,7 +4198,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "IBIACA": {
@@ -3515,7 +4221,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "SAO JOAO DA URTIGA": {
@@ -3526,7 +4233,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "SANTA BARBARA DO SUL": {
@@ -3538,7 +4246,8 @@
     "Panambi"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "SALDANHA MARINHO": {
@@ -3550,7 +4259,8 @@
     "Panambi"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "SANTA CRUZ DO SUL": {
@@ -3561,7 +4271,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "GRAMADO XAVIER": {
@@ -3572,7 +4284,9 @@
     "Soledade"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "HERVEIRAS": {
@@ -3583,7 +4297,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "PASSO DO SOBRADO": {
@@ -3594,7 +4310,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "SINIMBU": {
@@ -3605,7 +4323,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "SANTA MARIA": {
@@ -3660,7 +4380,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "PORTO MAUA": {
@@ -3671,7 +4397,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "TUPARENDI": {
@@ -3682,7 +4414,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SANTA VITORIA DO PALMAR": {
@@ -3693,7 +4431,8 @@
     "Santa Vitória do Palmar"
    ],
    "TRF4": [
-    "Rio Grande"
+    "Rio Grande",
+    "Pelotas"
    ]
   },
   "CHUI": {
@@ -3704,7 +4443,8 @@
     "Santa Vitória do Palmar"
    ],
    "TRF4": [
-    "Rio Grande"
+    "Rio Grande",
+    "Pelotas"
    ]
   },
   "SANTANA DO LIVRAMENTO": {
@@ -3718,7 +4458,8 @@
    ],
    "TRF4": [
     "Santana do Livramento",
-    "SANT ANA DO LIVRAMENTO"
+    "SANT ANA DO LIVRAMENTO",
+    "Pelotas"
    ]
   },
   "SANTIAGO": {
@@ -3729,7 +4470,14 @@
     "Santiago"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "CAPAO DO CIPO": {
@@ -3740,7 +4488,14 @@
     "Santiago"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "ITACURUBI": {
@@ -3751,7 +4506,14 @@
     "Santiago"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "UNISTALDA": {
@@ -3762,7 +4524,14 @@
     "Santiago"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "SANTO ANGELO": {
@@ -3773,7 +4542,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "ENTRE IJUIS": {
@@ -3784,7 +4559,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "EUGENIO DE CASTRO": {
@@ -3795,7 +4576,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "SAO MIGUEL DAS MISSOES": {
@@ -3806,7 +4593,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "VITORIA DAS MISSOES": {
@@ -3817,7 +4610,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "SANTO ANTONIO DA PATRULHA": {
@@ -3828,7 +4627,8 @@
     "Osório"
    ],
    "TRF4": [
-    "Gravataí"
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "CARAA": {
@@ -3839,7 +4639,9 @@
     "Osório"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "SANTO ANTONIO DAS MISSOES": {
@@ -3850,7 +4652,13 @@
     "São Borja"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "GARRUCHOS": {
@@ -3861,7 +4669,13 @@
     "São Borja"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "SANTO AUGUSTO": {
@@ -3872,7 +4686,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "CHIAPETA": {
@@ -3883,7 +4703,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "INHACORA": {
@@ -3894,7 +4720,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SAO MARTINHO": {
@@ -3905,7 +4737,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SAO VALERIO DO SUL": {
@@ -3916,7 +4754,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Ijuí"
+    "Ijuí",
+    "Cruz Alta",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SANTO CRISTO": {
@@ -3927,7 +4771,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "ALECRIM": {
@@ -3938,7 +4788,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "PORTO VERA CRUZ": {
@@ -3949,7 +4805,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SAO BORJA": {
@@ -3960,7 +4822,14 @@
     "São Borja"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "SAO FRANCISCO DE ASSIS": {
@@ -3971,7 +4840,14 @@
     "Santiago"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "MANOEL VIANA": {
@@ -3982,7 +4858,10 @@
     "Alegrete"
    ],
    "TRF4": [
-    "Uruguaiana"
+    "Uruguaiana",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "SAO FRANCISCO DE PAULA": {
@@ -4016,7 +4895,8 @@
    ],
    "TRF4": [
     "Santana do Livramento",
-    "SANT ANA DO LIVRAMENTO"
+    "SANT ANA DO LIVRAMENTO",
+    "Pelotas"
    ]
   },
   "SANTA MARGARIDA DO SUL": {
@@ -4038,7 +4918,9 @@
     "São Jerônimo"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "ARROIO DOS RATOS": {
@@ -4049,7 +4931,9 @@
     "São Jerônimo"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "BARAO DO TRIUNFO": {
@@ -4060,7 +4944,9 @@
     "São Jerônimo"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "SAO JOSE DO NORTE": {
@@ -4071,7 +4957,8 @@
     "Rio Grande"
    ],
    "TRF4": [
-    "Rio Grande"
+    "Rio Grande",
+    "Pelotas"
    ]
   },
   "SAO JOSE DO OURO": {
@@ -4082,7 +4969,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "BARRACAO": {
@@ -4093,7 +4981,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "CACIQUE DOBLE": {
@@ -4104,7 +4993,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "MACHADINHO": {
@@ -4115,7 +5005,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "SANTO EXPEDITO DO SUL": {
@@ -4126,7 +5017,8 @@
     "Lagoa Vermelha"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "TUPANCI DO SUL": {
@@ -4148,7 +5040,8 @@
     "São Leopoldo"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "SAO LOURENCO DO SUL": {
@@ -4160,7 +5053,8 @@
     "São Lourenço do Sul"
    ],
    "TRF4": [
-    "Pelotas"
+    "Pelotas",
+    "Rio Grande"
    ]
   },
   "SAO LUIZ GONZAGA": {
@@ -4171,7 +5065,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "BOSSOROCA": {
@@ -4182,7 +5082,13 @@
     "Santiago"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "CAIBATE": {
@@ -4193,7 +5099,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "DEZESSEIS DE NOVEMBRO": {
@@ -4204,7 +5116,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "MATO QUEIMADO": {
@@ -4215,7 +5133,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "PIRAPO": {
@@ -4226,7 +5150,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "ROLADOR": {
@@ -4237,7 +5167,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "SAO NICOLAU": {
@@ -4248,7 +5184,13 @@
     "Santo Ângelo"
    ],
    "TRF4": [
-    "Santo Ângelo"
+    "Santo Ângelo",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago"
    ]
   },
   "SAO MARCOS": {
@@ -4315,7 +5257,8 @@
     "São Sebastião do Caí"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "BOM PRINCIPIO": {
@@ -4327,7 +5270,8 @@
     "São Sebastião do Caí"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "HARMONIA": {
@@ -4338,7 +5282,9 @@
     "Montenegro"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "SAO JOSE DO HORTENCIO": {
@@ -4350,7 +5296,8 @@
     "São Sebastião do Caí"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "TUPANDI": {
@@ -4362,7 +5309,9 @@
     "São Sebastião do Caí"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "SAO SEPE": {
@@ -4406,7 +5355,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "BENJAMIN CONSTANT DO SUL": {
@@ -4417,7 +5367,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "ENTRE RIOS DO SUL": {
@@ -4428,7 +5379,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "ERVAL GRANDE": {
@@ -4439,7 +5391,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "FAXINALZINHO": {
@@ -4450,7 +5403,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "SAO VICENTE DO SUL": {
@@ -4461,7 +5415,14 @@
     "Santiago"
    ],
    "TRF4": [
-    "Santiago"
+    "Santiago",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "MATA": {
@@ -4483,7 +5444,8 @@
     "Sapiranga"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "ARARICA": {
@@ -4494,7 +5456,8 @@
     "Sapiranga"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "NOVA HARTZ": {
@@ -4505,7 +5468,8 @@
     "Sapiranga"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "SAPUCAIA DO SUL": {
@@ -4516,7 +5480,9 @@
     "Sapucaia do Sul"
    ],
    "TRF4": [
-    "Canoas"
+    "Canoas",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "SARANDI": {
@@ -4527,7 +5493,8 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "BARRA FUNDA": {
@@ -4538,7 +5505,8 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "NOVA BOA VISTA": {
@@ -4549,7 +5517,8 @@
     "Palmeira das Missões"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "SEBERI": {
@@ -4560,7 +5529,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "DOIS IRMAOS DAS MISSOES": {
@@ -4571,7 +5546,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "ERVAL SECO": {
@@ -4582,7 +5563,13 @@
     "Frederico Westphalen"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SOBRADINHO": {
@@ -4593,7 +5580,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "IBARAMA": {
@@ -4604,7 +5593,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "LAGOA BONITA DO SUL": {
@@ -4615,7 +5606,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "LAGOAO": {
@@ -4626,7 +5619,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "PASSA SETE": {
@@ -4637,7 +5631,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "SEGREDO": {
@@ -4648,7 +5644,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Cachoeira do Sul"
+    "Cachoeira do Sul",
+    "Novo Hamburgo",
+    "Porto Alegre"
    ]
   },
   "SOLEDADE": {
@@ -4659,7 +5657,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "BARROS CASSAL": {
@@ -4670,7 +5669,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "FONTOURA XAVIER": {
@@ -4681,7 +5681,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "IBIRAPUITA": {
@@ -4692,7 +5693,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "MORMACO": {
@@ -4703,7 +5705,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "SAO JOSE DO HERVAL": {
@@ -4714,7 +5717,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "TAPEJARA": {
@@ -4747,7 +5751,8 @@
     "Erechim"
    ],
    "TRF4": [
-    "Erechim"
+    "Erechim",
+    "Passo Fundo"
    ]
   },
   "SANTA CECILIA DO SUL": {
@@ -4780,7 +5785,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "COLORADO": {
@@ -4791,7 +5797,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "LAGOA DOS TRES CANTOS": {
@@ -4802,7 +5809,8 @@
     "Carazinho"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "SELBACH": {
@@ -4813,7 +5821,8 @@
     "Soledade"
    ],
    "TRF4": [
-    "Carazinho"
+    "Carazinho",
+    "Passo Fundo"
    ]
   },
   "TAPES": {
@@ -4824,7 +5833,9 @@
     "Camaquã"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "CERRO GRANDE DO SUL": {
@@ -4835,7 +5846,9 @@
     "Camaquã"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "SENTINELA DO SUL": {
@@ -4846,7 +5859,9 @@
     "Camaquã"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "TAQUARA": {
@@ -4857,7 +5872,8 @@
     "Taquara"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "RIOZINHO": {
@@ -4868,7 +5884,8 @@
     "Taquara"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "ROLANTE": {
@@ -4879,7 +5896,8 @@
     "Taquara"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "TAQUARI": {
@@ -4891,7 +5909,9 @@
     "Taquari"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "TABAI": {
@@ -4903,7 +5923,9 @@
     "Taquari"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "TENENTE PORTELA": {
@@ -4914,7 +5936,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "BARRA DO GUARITA": {
@@ -4925,7 +5953,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "DERRUBADAS": {
@@ -4936,7 +5970,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "MIRAGUAI": {
@@ -4947,7 +5987,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "VISTA GAUCHA": {
@@ -4958,7 +6004,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "TERRA DE AREIA": {
@@ -4969,7 +6021,9 @@
     "Torres"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "ITATI": {
@@ -4980,7 +6034,9 @@
     "Torres"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "TEUTONIA": {
@@ -4991,7 +6047,9 @@
     "Estrela"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "IMIGRANTE": {
@@ -5002,7 +6060,9 @@
     "Estrela"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "PAVERAMA": {
@@ -5013,7 +6073,9 @@
     "Estrela"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   },
   "POCO DAS ANTAS": {
@@ -5024,7 +6086,9 @@
     "Estrela"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "WESTFALIA": {
@@ -5035,7 +6099,9 @@
     "Estrela"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "TORRES": {
@@ -5046,7 +6112,9 @@
     "Torres"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "ARROIO DO SAL": {
@@ -5057,7 +6125,9 @@
     "Torres"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "DOM PEDRO DE ALCANTARA": {
@@ -5068,7 +6138,9 @@
     "Torres"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "MAMPITUBA": {
@@ -5079,7 +6151,9 @@
     "Torres"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "MORRINHOS DO SUL": {
@@ -5090,7 +6164,9 @@
     "Torres"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "TRES CACHOEIRAS": {
@@ -5101,7 +6177,9 @@
     "Torres"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "TRES FORQUILHAS": {
@@ -5112,7 +6190,9 @@
     "Torres"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "TRAMANDAI": {
@@ -5124,7 +6204,9 @@
     "Tramandaí"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "CIDREIRA": {
@@ -5136,7 +6218,9 @@
     "Tramandaí"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "IMBE": {
@@ -5148,7 +6232,9 @@
     "Tramandaí"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "BALNEARIO PINHAL": {
@@ -5160,7 +6246,9 @@
     "Tramandaí"
    ],
    "TRF4": [
-    "Capão da Canoa"
+    "Capão da Canoa",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "TRES COROAS": {
@@ -5171,7 +6259,8 @@
     "Taquara"
    ],
    "TRF4": [
-    "Novo Hamburgo"
+    "Novo Hamburgo",
+    "Santa Maria"
    ]
   },
   "TRES DE MAIO": {
@@ -5182,7 +6271,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "ALEGRIA": {
@@ -5193,7 +6288,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "BOA VISTA DO BURICA": {
@@ -5204,7 +6305,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "INDEPENDENCIA": {
@@ -5215,7 +6322,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "NOVA CANDELARIA": {
@@ -5226,7 +6339,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "SAO JOSE DO INHACORA": {
@@ -5237,7 +6356,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "BOM PROGRESSO": {
@@ -5248,7 +6373,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "TRES PASSOS": {
@@ -5259,7 +6390,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "ESPERANCA DO SUL": {
@@ -5270,7 +6407,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Palmeira das Missões"
+    "Palmeira das Missões",
+    "Cruz Alta",
+    "Ijuí",
+    "Passo Fundo",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "TIRADENTES DO SUL": {
@@ -5281,7 +6424,13 @@
     "Três Passos"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "TRIUNFO": {
@@ -5292,7 +6441,9 @@
     "Triunfo"
    ],
    "TRF4": [
-    "Canoas"
+    "Canoas",
+    "Gravataí",
+    "Porto Alegre"
    ]
   },
   "TUCUNDUVA": {
@@ -5303,7 +6454,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "NOVO MACHADO": {
@@ -5314,7 +6471,13 @@
     "Santa Rosa"
    ],
    "TRF4": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "TUPANCIRETA": {
@@ -5325,7 +6488,13 @@
     "Cruz Alta"
    ],
    "TRF4": [
-    "Cruz Alta"
+    "Cruz Alta",
+    "Ijuí",
+    "Palmeira das Missões",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Santo Ângelo"
    ]
   },
   "JARI": {
@@ -5347,7 +6516,10 @@
     "Uruguaiana"
    ],
    "TRF4": [
-    "Uruguaiana"
+    "Uruguaiana",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "BARRA DO QUARAI": {
@@ -5358,7 +6530,10 @@
     "Uruguaiana"
    ],
    "TRF4": [
-    "Uruguaiana"
+    "Uruguaiana",
+    "Santana do Livramento",
+    "SANT ANA DO LIVRAMENTO",
+    "Santo Ângelo"
    ]
   },
   "VACARIA": {
@@ -5435,7 +6610,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "BOQUEIRAO DO LEAO": {
@@ -5446,7 +6623,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Lajeado"
+    "Lajeado",
+    "Caxias do Sul",
+    "Passo Fundo"
    ]
   },
   "MATO LEITAO": {
@@ -5457,7 +6636,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "VERA CRUZ": {
@@ -5468,7 +6649,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "VALE DO SOL": {
@@ -5479,7 +6662,9 @@
     "Santa Cruz do Sul"
    ],
    "TRF4": [
-    "Santa Cruz do Sul"
+    "Santa Cruz do Sul",
+    "Gravataí",
+    "Novo Hamburgo"
    ]
   },
   "VERANOPOLIS": {
@@ -5491,7 +6676,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "COTIPORA": {
@@ -5503,7 +6689,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "FAGUNDES VARELA": {
@@ -5515,7 +6702,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "VILA FLORES": {
@@ -5527,7 +6715,8 @@
     "Nova Prata"
    ],
    "TRF4": [
-    "Bento Gonçalves"
+    "Bento Gonçalves",
+    "Caxias do Sul"
    ]
   },
   "VIAMAO": {
@@ -5538,7 +6727,9 @@
     "Viamão"
    ],
    "TRF4": [
-    "Porto Alegre"
+    "Porto Alegre",
+    "Canoas",
+    "Gravataí"
    ]
   }
  }
