@@ -67,7 +67,20 @@ const map = new maplibregl.Map({
 });
 map.addControl(new maplibregl.NavigationControl({ visualizePitch: true, showCompass: true }), "bottom-right");
 
-const mapaPronto = new Promise((ok) => map.once("load", ok));
+// O mapa tem 25 s para carregar o fundo (estilo da CARTO e as primeiras peças). Se o estilo falhar ou o
+// prazo passar, a abertura explica e oferece recarregar, em vez de ficar parada.
+const PRAZO_MAPA_MS = 25_000;
+const mapaPronto = new Promise((ok, falha) => {
+  const prazo = setTimeout(() => falha(new Error("O mapa de fundo não carregou. Confira a conexão e recarregue.")), PRAZO_MAPA_MS);
+  map.once("load", () => { clearTimeout(prazo); ok(); });
+  map.on("error", (e) => {
+    if (map.loaded()) return;   // peça do mapa que falha depois de aberto não é motivo para parar
+    if (/style/i.test(String(e?.error?.url || e?.error?.message || ""))) {
+      clearTimeout(prazo);
+      falha(new Error("O mapa de fundo não respondeu. Tente recarregar daqui a pouco."));
+    }
+  });
+});
 
 function tingirMapa() {
   const v = V();
@@ -926,14 +939,15 @@ async function iniciar() {
     [empresas] = await Promise.all([carregarEmpresas(centro), mapaPronto]);
   } catch (err) {
     if (err instanceof ForaDaCobertura) return mostrarForaDaCobertura(centro, err.cidades);
-    status.textContent = `Não deu para carregar as empresas. ${err.message}`;
+    window.falhaNaAbertura?.(`Não deu para abrir o mapa. ${err.message}`);
     return;
   }
   // Com a posição em mãos, o tema passa a seguir o sol daquele lugar. Isso acontece antes de
   // guardar as empresas, para trocarEstilo() só trocar o mapa base sem montar camadas.
   const temaAntes = tema.atual;
   tema.definirCentro(centro);
-  if (tema.atual !== temaAntes) await new Promise((ok) => map.once("style.load", ok));
+  // Troca de tema na abertura: espera o novo fundo, mas no máximo 15 s (se ele falhar, segue com o que tem).
+  if (tema.atual !== temaAntes) await new Promise((ok) => { map.once("style.load", ok); setTimeout(ok, 15_000); });
 
   estado.empresas = anotarEmpresas(empresas);
   empresas.forEach((e) => estado.porId.set(e.id, e));
@@ -973,4 +987,4 @@ async function iniciar() {
   });
 }
 
-iniciar();
+iniciar().catch(() => window.falhaNaAbertura?.());

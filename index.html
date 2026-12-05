@@ -29,6 +29,7 @@
     <div class="intro-inner">
       <span class="intro-logo">Data Venia</span>
       <span class="intro-sub" id="intro-status">Procurando onde você está…</span>
+      <button type="button" id="intro-recarregar" class="intro-recarregar" hidden onclick="location.reload()">Recarregar</button>
       <div class="fora" id="intro-fora" hidden>
         <p>Por enquanto, ele mostra as lojas destas cidades:</p>
         <ul class="fora-cidades"></ul>
@@ -98,6 +99,20 @@
 
   <div class="selo-demo" id="selo-demo">Dados de demonstração: empresas e processos fictícios</div>
 
+  <script>
+    // Se algo essencial falhar antes do mapa abrir (biblioteca do mapa, mapa de fundo, erro no código),
+    // a abertura explica e oferece recarregar, em vez de ficar parada para sempre. Depois que o mapa
+    // abriu, não faz nada: o app segue com o que tem.
+    window.falhaNaAbertura = function (texto) {
+      var intro = document.getElementById("intro");
+      if (!intro || intro.classList.contains("saindo")) return;
+      document.getElementById("intro-status").textContent = texto || "Não deu para abrir o mapa agora. Confira a conexão e recarregue.";
+      document.getElementById("intro-recarregar").hidden = false;
+      intro.setAttribute("aria-hidden", "false");
+    };
+    addEventListener("error", function () { window.falhaNaAbertura(); });
+    addEventListener("unhandledrejection", function () { window.falhaNaAbertura(); });
+  </script>
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
   <script type="module" src="js/main.js"></script>
 </body>
