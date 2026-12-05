@@ -60,6 +60,8 @@ Os scripts em `scripts/` montam os dados de uma cidade. Tudo fica em `dados-reai
 | 5′ | `node --env-file=.env scripts/processos.mjs …` | Alternativa paga ([BuscaProcessos](https://buscaprocessos.app.br)), com valor da causa e histórico completo |
 | 6 | `node scripts/cidade.mjs dados-reais/casamento-passo-fundo.json` | Junta tudo no formato do app |
 
+**Onde correm os processos de cada cidade:** a maioria dos municípios não é sede de comarca (no RS, 164 de 497), e a Justiça do Trabalho e a Federal têm mapas próprios. `scripts/jurisdicoes-rs.json` diz, para cada município, a comarca do TJRS, a Vara do Trabalho (TRT4) e a subseção federal (TRF4); `cidade.mjs` e `djen.mjs` usam essa tabela para filtrar as publicações. Para atualizar a partir das páginas oficiais dos três tribunais: `node scripts/jurisdicoes.mjs`.
+
 Depois, `npm start` e abra `http://localhost:5173/?modo=api`.
 
 **Modo ao vivo (o padrão):** só os lugares vêm prontos, de `lugares/<cidade>.json` e do índice `lugares/cidades.json`, que o `cidade.mjs` gera. Cidade revisada à mão publica as ligações de confiança alta, média e revisadas; cidade sem revisão, só as de confiança alta. Os processos de cada loja são buscados no DJEN pelo próprio navegador quando alguém toca nela (`js/dados/aovivo.js`), com as mesmas regras de privacidade do lote (`js/dados/djen.js`). É o caminho para funcionar no país todo sem baixar processos de ninguém. O resultado fica guardado no navegador por um dia.
