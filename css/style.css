@@ -207,6 +207,7 @@ button { font: inherit; color: inherit; }
   transition: opacity 200ms, transform 160ms var(--ease);
 }
 .chip-acao { padding-left: 13px; color: var(--texto-2); }
+.chip, .chip-acao { white-space: nowrap; flex-shrink: 0; }
 a.chip-acao { text-decoration: none; }
 .chip-acao:hover { color: var(--texto); }
 .chip:active, .chip-acao:active { transform: scale(0.96); }
@@ -425,8 +426,9 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
 .dica strong { display: block; font-size: 14px; font-weight: 600; }
 .dica span { font-size: 12px; color: var(--texto-2); }
 
-.maplibregl-ctrl-attrib { background: var(--painel) !important; color: var(--texto-3); font-size: 10px; }
+.maplibregl-ctrl.maplibregl-ctrl-attrib, .maplibregl-ctrl-attrib-inner { background: var(--painel) !important; color: var(--texto-2) !important; font-size: 10px; }
 .maplibregl-ctrl-attrib a { color: var(--texto-2) !important; }
+:root:not([data-tema="claro"]) .maplibregl-ctrl-attrib-button { filter: invert(1); }
 .maplibregl-ctrl-bottom-right { bottom: 46px; }
 .maplibregl-ctrl-group { background: var(--painel-forte); border: 1px solid var(--linha); box-shadow: none !important; }
 :root:not([data-tema="claro"]) .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(1) opacity(0.8); }
@@ -451,7 +453,16 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
     background: var(--texto-3); opacity: 0.6;
   }
   .gaveta-fechar { top: 30px; margin-top: 4px; }
-  .filtros-linha, .filtros-acoes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  /* Fileiras rolam de lado; o esmaecido na borda mostra que tem mais. */
+  .filtros-linha, .filtros-acoes {
+    flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    padding-right: 24px;
+  }
+  /* Zoom pela pinça; os botões ficavam embaixo do resumo. Créditos do mapa num canto livre. */
+  .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group { display: none; }
+  .maplibregl-ctrl-bottom-right { top: 158px; bottom: auto; }
   .selo-demo { top: 146px; bottom: auto; right: 16px; }
   body.com-aviso-local .selo-demo { display: none; }
   .emp-nome { font-size: 23px; }
