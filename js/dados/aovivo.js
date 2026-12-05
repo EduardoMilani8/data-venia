@@ -93,36 +93,38 @@ function criarPedir(busca) {
 // ---------- Guardado neste navegador ----------
 // v2: os resultados passaram a trazer o link do documento no tribunal.
 // "parcial" = veio da varredura rápida (1 página por tribunal) e a empresa tinha mais.
-// v3: passou a guardar "cobreDesde". As v2 de empresas grandes eram listas cortadas tidas como completas.
-const chave = (basico) => `data-venia:djen:v3:${basico}`;
+// Uma consulta é de uma empresa NUMA comarca: a mesma rede em duas cidades tem listas diferentes.
+// v4: a chave passou a levar a comarca (v3 era só o CNPJ básico; v2, listas cortadas sem aviso).
+export const idBusca = (b) => `${b.basico}:${b.comarca || "todas"}`;
+const chave = (id) => `data-venia:djen:v4:${id}`;
 // Registros de versões antigas do cache nunca mais seriam lidos: apaga uma vez, ao abrir.
 try {
-  for (const k of Object.keys(localStorage)) if (/^data-venia:djen:v[12]:/.test(k)) localStorage.removeItem(k);
+  for (const k of Object.keys(localStorage)) if (/^data-venia:djen:v[123]:/.test(k)) localStorage.removeItem(k);
 } catch { /* localStorage bloqueado */ }
 
 // Só vale o que tem o formato certo e está no prazo. Vencido ou estragado é apagado (senão o
 // localStorage só cresce e um registro torto quebraria a ficha ou a varredura por um dia inteiro).
-function lerGuardado(basico) {
+function lerGuardado(id) {
   try {
-    const g = JSON.parse(localStorage.getItem(chave(basico)));
+    const g = JSON.parse(localStorage.getItem(chave(id)));
     const idade = Date.now() - g?.quando;
     const ok = g && Array.isArray(g.processos) && idade >= 0 && idade < VALIDADE_MS;
-    if (!ok && g !== null) localStorage.removeItem(chave(basico));
+    if (!ok && g !== null) localStorage.removeItem(chave(id));
     return ok ? g : null;
   } catch {
-    try { localStorage.removeItem(chave(basico)); } catch { /* bloqueado */ }
+    try { localStorage.removeItem(chave(id)); } catch { /* bloqueado */ }
     return null;
   }
 }
-function guardar(basico, dados) {
-  if (dados.parcial && lerGuardado(basico)?.parcial === false) return;   // não troca completo por parcial
-  try { localStorage.setItem(chave(basico), JSON.stringify({ quando: Date.now(), ...dados })); } catch { /* sem espaço ou bloqueado: só não guarda */ }
+function guardar(id, dados) {
+  if (dados.parcial && lerGuardado(id)?.parcial === false) return;   // não troca completo por parcial
+  try { localStorage.setItem(chave(id), JSON.stringify({ quando: Date.now(), ...dados })); } catch { /* sem espaço ou bloqueado: só não guarda */ }
 }
 
 // Ao abrir o mapa: o que já foi consultado aqui nas últimas 24 h volta na hora, sem pedido nenhum.
 // Devolve [empresa, dados] para quem chama aplicar.
 export const jaGuardadas = (empresas) =>
-  empresas.filter((e) => e.consultado === false && e.busca).map((e) => [e, lerGuardado(e.busca.basico)]).filter(([, g]) => g);
+  empresas.filter((e) => e.consultado === false && e.busca).map((e) => [e, lerGuardado(idBusca(e.busca))]).filter(([, g]) => g);
 
 // ---------- Busca de uma empresa ----------
 // Duas profundidades: a varredura faz 1 pedido só, de todos os tribunais juntos (completo para a
@@ -135,11 +137,11 @@ const PAGINAS_VARREDURA = 1;
 // emp.busca = { basico, razao, comarca, tribunais } (gerado por scripts/cidade.mjs).
 // Devolve { processos, totalProcessos, parcial } no formato do app, com datas ainda como texto.
 export function buscarAoVivo(emp, { aoProgresso, aoAviso, tipo = "clique" } = {}) {
-  const { basico } = emp.busca;
-  const guardado = lerGuardado(basico);
+  const id = idBusca(emp.busca);
+  const guardado = lerGuardado(id);
   if (guardado && (tipo === "fundo" || !guardado.parcial)) return Promise.resolve(guardado);
   const paginas = tipo === "fundo" ? PAGINAS_VARREDURA : PAGINAS;
-  const busca = emAndamento.get(`${basico}:${paginas}`) || iniciar(emp, tipo, paginas);
+  const busca = emAndamento.get(`${id}:${paginas}`) || iniciar(emp, tipo, paginas);
   if (tipo === "clique") {
     Object.assign(busca, { aoProgresso, aoAviso });
     cliquesEmAndamento++;
@@ -153,7 +155,8 @@ function iniciar(emp, tipo, paginas) {
   const { basico } = emp.busca;
   const cnpj = emp.cnpj.replace(/\D/g, "");
   const busca = { tipo, aoProgresso: null, aoAviso: null };
-  const id = `${basico}:${paginas}`;
+  const idCache = idBusca(emp.busca);
+  const id = `${idCache}:${paginas}`;
   // Os tribunais correm juntos; o texto conta quantas páginas já chegaram. Empresa grande tem várias.
   busca.promessa = consultarEmpresa({ ...emp.busca, cnpj }, criarPedir(busca), ({ pedidos }) =>
     busca.aoProgresso?.(`Lendo o Diário de Justiça… ${pedidos} ${pedidos > 1 ? "páginas lidas" : "página lida"}`),
@@ -163,7 +166,7 @@ function iniciar(emp, tipo, paginas) {
       // parcial: da varredura rápida, o clique lê de novo. cobreDesde: lido no máximo e ainda cortado.
       const dados = { processos, totalProcessos: processos.length, parcial: r.cortado && paginas < PAGINAS,
         cobreDesde: r.cortado && paginas >= PAGINAS ? r.cobreDesde : null };
-      guardar(basico, dados);
+      guardar(idCache, dados);
       return dados;
     })
     .finally(() => {

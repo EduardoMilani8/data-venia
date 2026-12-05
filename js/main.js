@@ -1,4 +1,4 @@
-import { carregarEmpresas, MODO, buscarAoVivo, prepararDatas, jaGuardadas, iniciarVarredura, ForaDaCobertura } from "./dados/provedor.js";
+import { carregarEmpresas, MODO, buscarAoVivo, prepararDatas, jaGuardadas, iniciarVarredura, ForaDaCobertura, idBusca } from "./dados/provedor.js";
 import { TIPOS_PROCESSO } from "./dados/demo.js";
 import { lerHistorico } from "./classificacao.js";
 import { abrirGaveta, fecharGaveta, gavetaAberta, gavetaBuscando, gavetaFalhou } from "./gaveta.js";
@@ -125,7 +125,8 @@ function tingirMapa() {
 // Polo desconhecido ("parte") conta junto, para não esconder o que não sabemos classificar.
 const ehAutora = (p) => p.polo === "autora";
 // Os 8 primeiros dígitos do CNPJ são a empresa; os 4 depois da barra, a filial. Processos são da empresa.
-const empresaDe = (e) => e.busca?.basico || String(e.cnpj || e.id).replace(/\D/g, "").slice(0, 8);
+// Mesma empresa na mesma comarca = mesma lista de processos (a mesma rede em outra cidade tem outra).
+const empresaDe = (e) => (e.busca ? idBusca(e.busca) : String(e.cnpj || e.id).replace(/\D/g, "").slice(0, 8));
 const palavras = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase().match(/[A-Z0-9]{3,}/g) || [];
 // Prepara as lojas para a ficha: quantas unidades da mesma empresa há no mapa e, quando o nome da loja
 // não aparece na razão social (Stok Center × Comercial Zaffari Ltda), de quem ela é.

@@ -6,7 +6,7 @@
 //   ?modo=api        → lugares e processos já baixados (server.js lê dados-reais/cidade-*.json; só local).
 
 import { gerarEmpresas } from "./demo.js";
-export { buscarAoVivo, jaGuardadas, iniciarVarredura } from "./aovivo.js";
+export { buscarAoVivo, jaGuardadas, iniciarVarredura, idBusca } from "./aovivo.js";
 
 const pedido = new URLSearchParams(location.search).get("modo");
 export const MODO = ["api", "demo"].includes(pedido) ? pedido : "vivo";
