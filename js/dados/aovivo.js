@@ -176,19 +176,30 @@ function iniciar(emp, tipo, paginas) {
 }
 
 // ---------- Varredura em segundo plano ----------
-// Consulta as lojas ainda cinzas, da mais perto para a mais longe do centro, uma de cada vez.
+// Consulta as lojas ainda cinzas, uma de cada vez, sempre a mais perto do ponto que a pessoa está
+// olhando agora (pontoDe é chamado a cada loja: se ela arrasta o mapa, a varredura vai junto).
 // Cede a vez enquanto houver um clique em andamento. Devolve uma função que para a varredura
 // (usada quando o mapa muda de lugar).
-export function iniciarVarredura(empresas, centro, aoResultado, aoTerminar) {
+export function iniciarVarredura(empresas, pontoDe, aoResultado, aoTerminar) {
   let parada = false;
-  const kx = Math.cos((centro.lat * Math.PI) / 180);
-  const dist = (e) => Math.hypot((e.lng - centro.lng) * kx, e.lat - centro.lat);
-  const fila = empresas.filter((e) => e.consultado === false && e.busca).sort((a, b) => dist(a) - dist(b));
+  const ponto = typeof pontoDe === "function" ? pontoDe : () => pontoDe;
+  const pendentes = new Set(empresas.filter((e) => e.consultado === false && e.busca));
+  const proxima = () => {
+    const c = ponto(), kx = Math.cos((c.lat * Math.PI) / 180);
+    let melhor = null, menor = Infinity;
+    for (const e of pendentes) {
+      const d = Math.hypot((e.lng - c.lng) * kx, e.lat - c.lat);
+      if (d < menor) { menor = d; melhor = e; }
+    }
+    pendentes.delete(melhor);
+    return melhor;
+  };
   let falhou = false;
   (async () => {
     let falhasSeguidas = 0;
     try {
-      for (const e of fila) {
+      while (pendentes.size) {
+        const e = proxima();
         while (cliquesEmAndamento > 0 && !parada) await espera(500);
         if (parada) return;
         if (e.consultado !== false) continue;   // um clique já resolveu esta

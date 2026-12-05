@@ -423,7 +423,9 @@ function comecarVarredura() {
   for (const [e, dados] of jaGuardadas(estado.empresas)) aplicarResultado(e, dados);
   estado.varredura = "rodando";
   clearTimeout(religar);
-  pararVarredura = iniciarVarredura(estado.empresas, estado.centro, aplicarResultado, ({ falhou } = {}) => {
+  // Vai primeiro onde a pessoa está olhando: o centro do mapa, se ela já mexeu nele.
+  const pontoDe = () => (estado.mexeuNoMapa ? map.getCenter() : estado.centro);
+  pararVarredura = iniciarVarredura(estado.empresas, pontoDe, aplicarResultado, ({ falhou } = {}) => {
     estado.varredura = falhou ? "falhou" : "parada";
     // DJEN fora: tenta de novo sozinho daqui a 2 minutos, ou assim que a conexão voltar.
     if (falhou) religar = setTimeout(() => estado.varredura === "falhou" && comecarVarredura(), 120_000);
@@ -618,7 +620,9 @@ function mostrarVarredura(caixa) {
   }
   linha.querySelector(".varredura-texto").textContent = faltam === 0
     ? `Todas as ${total} lojas consultadas no DJEN`
-    : `${total - faltam} de ${total} lojas consultadas${estado.varredura === "rodando" ? ", das mais próximas para as mais longe" : ""}. O anel marca as que faltam.`;
+    : `${total - faltam} de ${total} lojas consultadas. ${estado.varredura === "rodando"
+      ? "As outras vão chegando, primeiro as perto de onde você está olhando (o Diário de Justiça limita as consultas por minuto). "
+      : ""}Toque numa loja com anel para consultar na hora.`;
   if (faltam === 0 && abrirParaVer) linha.querySelector(".varredura-texto").textContent =
     `Todas consultadas. ${abrirParaVer} ${abrirParaVer > 1 ? "redes grandes ficaram" : "rede grande ficou"} com anel: toque para a busca completa.`;
   linha.querySelector(".varredura-barra i").style.width = `${((total - faltam) / Math.max(1, total)) * 100}%`;
