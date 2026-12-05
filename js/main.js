@@ -953,6 +953,23 @@ function mostrarForaDaCobertura(centro, cidades) {
     url.searchParams.set("lat", c.lat); url.searchParams.set("lng", c.lng); url.searchParams.set("nome", `Centro de ${c.nome}`);
     return `<li><a href="${esc(url.pathname + url.search)}">${esc(c.nome)}, ${esc(c.uf)}${perto(c)}</a></li>`;
   }).join("");
+  // Localização negada ou sem resposta: dá para tentar de novo aqui mesmo (o botão do aviso no mapa fica
+  // escondido atrás da abertura). Achando, recarrega a partir dela, como o "Tentar de novo" do mapa.
+  const tentar = caixa.querySelector(".fora-tentar");
+  tentar.hidden = !centro.falha;
+  tentar.onclick = async () => {
+    tentar.disabled = true;
+    tentar.textContent = "Procurando…";
+    const novo = await ondeEstou({ ignorarUrl: true });
+    if (novo.falha) {
+      status.textContent = `Ainda não deu para saber onde você está. ${novo.falha}`;
+      tentar.disabled = false;
+      tentar.textContent = "Tentar de novo";
+      return;
+    }
+    lembrarPosicao({ lat: novo.lat, lng: novo.lng, origem: "gps" });
+    recarregarSemPosicaoNaUrl();
+  };
   caixa.hidden = false;
   document.getElementById("intro").setAttribute("aria-hidden", "false");
   caixa.querySelector("a")?.focus({ preventScroll: true });
