@@ -308,6 +308,7 @@ for (const lugar of lugares) {
     razao: melhor && !melhor.e.pessoa ? melhor.e.razao : melhor ? "(empresa individual: nome omitido)" : null,
     fantasia: melhor?.e.fantasia || null,
     cnae: melhor?.e.cnae || null,
+    natureza: melhor?.e.natureza || null,
     pontos: melhor ? +melhor.total.toFixed(2) : 0,
     motivos: melhor?.motivos || [],
     candidatos: ranking.length,

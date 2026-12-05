@@ -67,7 +67,7 @@ for (const l of casamento) {
     filialCerta: l.filialCerta !== false, unidadesNaCidade: l.unidadesNaCidade || 1,
     confianca: l.confianca, totalProcessos: dados?.envolvido.quantidade_processos ?? processos.length,
     consultado: Boolean(dados), processos,
-    busca: { basico: l.basico, razao: l.razao, comarca: COMARCA, tribunais: TRIBUNAIS },
+    busca: { basico: l.basico, razao: l.razao, natureza: l.natureza || null, comarca: COMARCA, tribunais: TRIBUNAIS },
   });
 }
 

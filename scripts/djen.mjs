@@ -48,15 +48,15 @@ async function pedir(params) {
     }
   }
 }
-const buscarEmpresa = (razao, cnpj) =>
-  consultarEmpresa({ razao, cnpj, comarca: COMARCA === "todas" ? null : COMARCA, tribunais: TRIBUNAIS }, pedir);
+const buscarEmpresa = (razao, cnpj, natureza) =>
+  consultarEmpresa({ razao, cnpj, natureza, comarca: COMARCA === "todas" ? null : COMARCA, tribunais: TRIBUNAIS }, pedir);
 
 // ---------- Quem consultar ----------
 const casamento = JSON.parse(await readFile(arqCasamento, "utf8"));
 const empresas = new Map();
 for (const l of casamento) {
   if (!["alta", "média", "revisada"].includes(l.confianca) || l.pessoa || !l.razao) continue;
-  if (!empresas.has(l.basico)) empresas.set(l.basico, { cnpj: l.cnpj, razao: l.razao });
+  if (!empresas.has(l.basico)) empresas.set(l.basico, { cnpj: l.cnpj, razao: l.razao, natureza: l.natureza });
 }
 const existe = (f) => access(f).then(() => true, () => false);
 const pendentes = [];
@@ -64,9 +64,9 @@ for (const [basico, e] of empresas) if (!(await existe(`${PASTA}/${basico}.json`
 console.log(`${empresas.size} empresas; ${empresas.size - pendentes.length} já consultadas; consultando ${Math.min(MAX, pendentes.length)} ` +
   `(tribunais ${TRIBUNAIS.join(", ")}; comarca ${COMARCA}).`);
 
-for (const { basico, cnpj, razao } of pendentes.slice(0, MAX)) {
+for (const { basico, cnpj, razao, natureza } of pendentes.slice(0, MAX)) {
   try {
-    const r = await buscarEmpresa(razao, cnpj);
+    const r = await buscarEmpresa(razao, cnpj, natureza);
     await writeFile(`${PASTA}/${basico}.json`, JSON.stringify({
       basico, fonte: "djen", tribunais: TRIBUNAIS, comarca: COMARCA, consultado_em: new Date().toISOString(),
       envolvido: { nome: razao, quantidade_processos: r.processos.length }, processos: r.processos,
