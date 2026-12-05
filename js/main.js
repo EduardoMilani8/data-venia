@@ -570,6 +570,15 @@ function mostrarVarredura(caixa) {
   linha.querySelector(".varredura-barra i").style.width = `${((total - faltam) / Math.max(1, total)) * 100}%`;
 }
 
+// Rótulo de cada resultado da busca. Loja ainda não consultada (modo ao vivo) não tem "nenhum processo":
+// tem "ainda não consultada"; dizer o contrário seria afirmar uma ficha limpa que ninguém conferiu.
+function rotuloBusca(e) {
+  if (e.consultado === false) return "ainda não consultada";
+  const n = e.processos.filter((p) => !ehAutora(p)).length;
+  const desde = e.cobreDesde || e.parcial ? " (lista incompleta)" : "";
+  return (n ? `${n} processo${n === 1 ? "" : "s"} contra` : "nenhum processo contra") + desde;
+}
+
 function montarBusca() {
   const campo = document.getElementById("busca");
   const lista = document.getElementById("busca-resultados");
@@ -584,7 +593,7 @@ function montarBusca() {
       .slice(0, 8);
     lista.innerHTML = achados.length
       ? achados.map((e) => `<button class="busca-item" role="option" data-eid="${e.id}">
-          <span><strong>${esc(e.nome)}</strong><small>${esc(e.tipo)}, ${(() => { const n = e.processos.filter((p) => !ehAutora(p)).length; return n ? `${n} processo${n === 1 ? "" : "s"} contra` : "nenhum processo contra"; })()}</small></span></button>`).join("")
+          <span><strong>${esc(e.nome)}</strong><small>${esc(e.tipo)}, ${rotuloBusca(e)}</small></span></button>`).join("")
       : `<div class="busca-item"><span>Nenhuma empresa com esse nome por perto.</span></div>`;
     lista.hidden = false;
   });
