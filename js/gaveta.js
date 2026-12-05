@@ -67,7 +67,9 @@ export function fecharGaveta() {
   gaveta.style.transform = "";
   gaveta.setAttribute("aria-hidden", "true");
   gaveta.inert = true;
-  if (focoDentro) (voltarFoco?.isConnected ? voltarFoco : document.getElementById("busca"))?.focus({ preventScroll: true });
+  // Volta só para algo ainda visível (o resultado da busca some ao abrir a loja); senão, para a busca.
+  const visivel = voltarFoco?.isConnected && voltarFoco.getClientRects().length > 0;
+  if (focoDentro) (visivel ? voltarFoco : document.getElementById("busca"))?.focus({ preventScroll: true });
   voltarFoco = null;
 }
 
