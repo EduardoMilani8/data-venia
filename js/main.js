@@ -124,7 +124,7 @@ function anotarEmpresas(empresas) {
     const razao = e.busca?.razao;
     const daRazao = new Set(palavras(razao));
     e.marcaDe = razao && !palavras(e.nome).some((p) => daRazao.has(p)) ? razao : null;
-    e.razaoPessoal = Boolean(razao) && razaoComNomeDePessoa(razao);   // a ficha não mostra esse nome
+    e.razaoPessoal = Boolean(razao) && razaoComNomeDePessoa(razao, e.busca?.natureza);   // a ficha não mostra esse nome
   }
   return empresas;
 }

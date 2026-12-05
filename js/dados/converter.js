@@ -39,7 +39,7 @@ export function converterProcesso(proc, basico, i) {
     assunto: f.segredo_justica ? "Processo em segredo de justiça" : frase(capa.assunto || capa.classe) || "Assunto não informado",
     resumo: null,
     polo,
-    // Empresa com nome de gente ("FERNANDO MEZZOMO LTDA", "FULANO - ME") também fica sem nome, como a pessoa física.
+    // Empresa com nome de gente ("FULANO DE TAL LTDA", "BELTRANO - ME") também fica sem nome, como a pessoa física.
     outraParte: !outro ? null : outro.tipo_pessoa === "FISICA" ? "Pessoa física (nome omitido)"
       : razaoComNomeDePessoa(outro.nome) ? "Empresa (nome omitido)" : outro.nome,
     status: capa.situacao || (ativo ? "Em andamento" : "Encerrado"),

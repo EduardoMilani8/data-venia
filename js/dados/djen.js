@@ -35,23 +35,50 @@ export function normalNome(s) {
   }
   return fica.join(" ");
 }
-const ehParte = (item, alvo) => (item.destinatarios || []).some((d) => normalNome(d.nome) === alvo);
-// Parece empresa ou órgão público? Só então o nome pode aparecer no app.
-const PJ = /\b(LTDA|S\/?A|EIRELI|EPP|ME|BANCO|CAIXA|COMPANHIA|CIA|COOPERATIVA|ASSOCIA|SINDICATO|CONDOMINIO|INSTITUTO|FUNDACAO|FUNDO|MUNICIPIO|ESTADO|UNIAO|FAZENDA|INSS|MINISTERIO|PREFEITURA|EMPRESA|COMERCIO|INDUSTRIA|SERVICOS|CONSTRUTORA|INCORPORADORA|SHOPPING|SUPERMERCADO|FARMACIA|SEGURADORA|SEGUROS|TELECOM|ENERGIA|HOSPITAL|UNIVERSIDADE|ESCOLA|IGREJA|PARTICIPACOES|ADMINISTRADORA|HOLDING|S\.A\.)\b/;
-export const pareceEmpresa = (nome) => PJ.test(` ${semAcento(nome || "").toUpperCase()} `);
+// Palavras inteiras do nome, sem acento, em maiúsculas.
+const fichasNome = (s) => semAcento(s || "").toUpperCase().replace(/[^A-Z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
+// Parece empresa ou órgão público? Só então o nome pode aparecer no app (e ainda passa por
+// nomeDeEmpresaSeguro). Palavras inteiras; S.A. só com pontuação ("DE SA" é o sobrenome Sá).
+const PALAVRAS_PJ = new Set(`LTDA LIMITADA EIRELI EPP ME BANCO CAIXA COMPANHIA CIA COOPERATIVA ASSOCIACAO SINDICATO
+  CONDOMINIO INSTITUTO FUNDACAO FUNDO MUNICIPIO ESTADO UNIAO FAZENDA INSS MINISTERIO PREFEITURA EMPRESA COMERCIO
+  INDUSTRIA SERVICOS CONSTRUTORA INCORPORADORA SHOPPING SUPERMERCADO FARMACIA SEGURADORA SEGUROS TELECOM ENERGIA
+  HOSPITAL UNIVERSIDADE ESCOLA IGREJA PARTICIPACOES ADMINISTRADORA HOLDING`.split(/\s+/));
+export const pareceEmpresa = (nome) =>
+  fichasNome(nome).some((t) => PALAVRAS_PJ.has(t)) || /(^|[^A-Z])S\s*[./]\s*A([^A-Z]|$)/.test(semAcento(nome || "").toUpperCase());
 
-// Razão social que é, na prática, o nome de uma pessoa ("RICARDO BONAMIGO TONIAL LTDA", "STUMPF & STUMPF
-// LTDA", "LEONARDO BUSSOLOTTO SOCIEDADE INDIVIDUAL DE ADVOCACIA"). É dado público de empresa, mas mostrar
-// ao lado de processos expõe a pessoa; o app mostra a loja e os processos sem esse nome.
-// Critério: não é S.A. e não tem nenhuma palavra de ramo de negócio. Na dúvida, esconde.
-const NEGOCIO = /(COMERCI|INDUSTRI|SERVIC|DISTRIBUI|ALIMENT|MOVEIS|CONFEC|FARMA|DROGA|HOTE|RESTAURA|AUTO|TRANSPORT|CONSTRU|EDUCA|SAUDE|ODONTO|MEDIC|LOJA|MERCADO|COMBUSTI|POSTO|BANCO|COOPERATIV|PARTICIPA|EMPREEND|ADMINISTRA|TECNOLOG|SOLUC|VAREJ|ATACAD|CALCADO|ESPORT|PRODUTO|ARTIGO|PRESENTE|IMPORT|EXPORT|AGRO|PANIFIC|PADARIA|SORVET|CAFE|BAR\b|LANCHE|PIZZ|BURGER|SUSHI|TEMAKI|GRILL|CHURRASC|ACADEMIA|CLINICA|LABORAT|OTICA|OPTICA|JOIA|PET\b|VETERIN|CABELE|ESTETICA|BELEZA|COSMETIC|ELETRO|INFORMATICA|TELECOM|CELULAR|VEICULO|PECAS|MATERIA|FERRAGE|TINTAS|MADEIRA|HOTEIS|TURISMO|VIAGE|EVENTO|LOTERI|ESCOLA|CURSO|IDIOMA|IMOVE|IMOBILI|SEGURO|CORRETORA|MODA|ROUPA|VESTUARIO|CLOTHING|PAPELARIA|LIVRARIA|GAMES|BRINQUED|PISCINA|CONCRETO|MAQUINA|CLUBE|ASSOCIA|FUNDACAO|INSTITUTO|SINDICATO|IGREJA|MITRA|PAROQUIA|HOSPITAL|DELIVERY|SABORES|COZINHA|DOCES|BEBIDA|SUPER|SHOP|STORE|CENTER|CENTRO|GRUPO|REDE|EMPRESA|NEGOCIO|GESTAO|CONSULTORIA|ENGENHARIA|ARQUITET|ADVOCACIA SOCIEDADE|CONTABIL|LOGISTIC|EXPRESS|FRANQUIA|FRANCHISING|ACESSORIO|PERFUM|CALCADOS|ESTOFAD|DECORA|ILUMINA|VIDRA|MARMOR|METALURG|PLASTIC|EMBALAG|GRAFICA|EDITORA|MIDIA|COMUNICA|PUBLICIDAD|MARKETING|ENERGIA|SOLAR|AGUA|GAS\b|PNEU|MECANICA|FUNILARIA|LAVAGEM|ESTACIONAMENTO|LOCADORA|LOCACAO|ALUGUEL|EVENT|SANDALIA|UTILIDADE|DOMESTIC|ARQUIDIOCES|DIOCES|ASSISTENCIA|CAIXA|FEDERAL|ESTADUAL|MUNICIP|CONGREGAC|CRISTA|EVANGELIC|FRUTEIRA|FRUTA|HORTI|STORAGE|ARMAZEM|DEPOSITO)/;
-export function razaoComNomeDePessoa(razao) {
+// Órgãos e empresas públicas: o nome sempre pode aparecer.
+const PUBLICO = /(^|[^A-Z])(UNIAO|FAZENDA (NACIONAL|PUBLICA|ESTADUAL|MUNICIPAL|DO ESTADO)|ESTADO D[OE] |MUNICIPIO D|PREFEITURA|INSS|INSTITUTO NACIONAL DO SEGURO|MINISTERIO PUBLICO|DEFENSORIA|PROCURADORIA|CAIXA ECONOMICA FEDERAL|BANCO DO BRASIL|CONSELHO (REGIONAL|FEDERAL)|ORDEM DOS ADVOGADOS|AGENCIA NACIONAL|UNIVERSIDADE FEDERAL|INSTITUTO FEDERAL|DETRAN|CORSAN|AUTARQUIA|SECRETARIA D)/;
+
+// Natureza jurídica da Receita (quando se sabe): decide antes de qualquer palpite pelo nome.
+//   1xxx administração pública; 2011 empresa pública; 2038 economia mista; 2046/2054 S.A.; 2143 cooperativa;
+//   3xxx associações, fundações, condomínios, igrejas, sindicatos → nome pode aparecer.
+//   2135 empresário individual; 2321 sociedade unipessoal de advocacia; 4xxx pessoa física → nunca.
+const NATUREZA_SEGURA = new Set(["2011", "2038", "2046", "2054", "2143"]);
+const NATUREZA_PESSOA = new Set(["2135", "2321"]);
+
+// Palavras de ramo de negócio (início da palavra): "COMERCIAL", "DISTRIBUIDORA", "FARMACIA"…
+// Comparadas palavra por palavra, para "VARGAS" não virar "GAS" nem "FREDERICO" virar "REDE".
+const NEGOCIO = /^(COMERCI|INDUSTRI|SERVIC|DISTRIBUI|ALIMENT|MOVEIS|CONFEC|FARMA|DROGA|HOTE|RESTAURA|AUTO|TRANSPORT|CONSTRU|EDUCA|SAUDE|ODONTO|MEDIC|LOJA|MERCADO|COMBUSTI|POSTO|BANCO|COOPERATIV|PARTICIPA|EMPREEND|ADMINISTRA|TECNOLOG|SOLUC|VAREJ|ATACAD|CALCADO|ESPORT|PRODUTO|ARTIGO|PRESENTE|IMPORT|EXPORT|AGRO|PANIFIC|PADARIA|SORVET|CAFE|BAR$|LANCHE|PIZZ|BURGER|SUSHI|TEMAKI|GRILL$|CHURRASC|ACADEMIA|CLINICA|LABORAT|OTICA|OPTICA|JOIA|PET$|VETERIN|CABELE|ESTETICA|BELEZA|COSMETIC|ELETRO|INFORMATICA|TELECOM|CELULAR|VEICULO|PECAS|MATERIA|FERRAGE|TINTAS|MADEIREIRA|HOTEIS|TURISMO|VIAGE|EVENTO|LOTERI|ESCOLA|CURSO|IDIOMA|IMOVE|IMOBILI|SEGURO|CORRETORA|MODA|ROUPA|VESTUARIO|CLOTHING|PAPELARIA|LIVRARIA|GAMES|BRINQUED|PISCINA|CONCRETO|MAQUINA|CLUBE|ASSOCIA|FUNDACAO|INSTITUTO|SINDICATO|IGREJA|MITRA|PAROQUIA|HOSPITAL|DELIVERY|SABORES|COZINHA|DOCES|BEBIDA|SUPER|SHOP|STORE|CENTER|CENTRO|GRUPO|REDE$|EMPRESA|NEGOCIO|GESTAO|CONSULTORIA|ENGENHARIA|ARQUITET|CONTABIL|LOGISTIC|EXPRESS|FRANQUIA|FRANCHISING|ACESSORIO|PERFUM|ESTOFAD|DECORA|ILUMINA|VIDRA|MARMOR|METALURG|PLASTIC|EMBALAG|GRAFICA|EDITORA|MIDIA|COMUNICA|PUBLICIDAD|MARKETING|ENERGIA|SOLAR|AGUA$|GAS$|PNEU|MECANICA|FUNILARIA|LAVAGEM|ESTACIONAMENTO|LOCADORA|LOCACAO|ALUGUEL|SANDALIA|UTILIDADE|DOMESTIC|ARQUIDIOCES|DIOCES|ASSISTENCIA|CAIXA|FEDERAL|ESTADUAL|MUNICIP|CONGREGAC|CRISTA|EVANGELIC|FRUTEIRA|FRUTA|HORTI|STORAGE|ARMAZEM|DEPOSITO|CONFEITARIA|PAES|CARNES|ACOUGUE|EMPORIO|BOUTIQUE|ATELIE|STUDIO|ESTUDIO|DESIGN|SISTEMA|DIGITAL|NET$|WEB$|ONLINE)/;
+// "SA" solto não sai: sem pontuação pode ser o sobrenome Sá. IRMAOS/FILHOS só dizem que é negócio de família.
+const VAZIAS = new Set(`DE DA DO DAS DOS E EM LTDA LIMITADA ME EPP EIRELI CIA COMPANHIA SOCIEDADE SS IRMAOS IRMAO FILHOS`.split(/\s+/));
+
+// O nome desta empresa pode aparecer na tela sem expor uma pessoa? Só quando claramente não é nome de
+// gente. Na dúvida, não: o app mostra a loja e os processos sem o nome.
+export function nomeDeEmpresaSeguro(razao, natureza) {
+  const nat = String(natureza || "");
+  if (NATUREZA_PESSOA.has(nat) || nat.startsWith("4")) return false;
+  if (NATUREZA_SEGURA.has(nat) || nat.startsWith("1") || nat.startsWith("3")) return true;
   const r = semAcento(razao || "").toUpperCase();
-  if (/SOCIEDADE INDIVIDUAL DE ADVOCACIA/.test(r)) return true;
-  // Sociedade anônima só com pontuação ("S.A.", "S/A", "S. A"): "GOMES SA" pode ser o sobrenome Sá.
-  if (/\bS\s*[./]\s*A\b/.test(r)) return false;
-  return !NEGOCIO.test(r);
+  if (!r.trim()) return false;
+  if (/ADVOGAD|ADVOCACIA/.test(r)) return false;               // escritório de advocacia leva o nome do advogado
+  if (/(^|[^A-Z])S\s*[./]\s*A([^A-Z]|$)/.test(r)) return true; // S.A.
+  if (PUBLICO.test(r)) return true;
+  // Tirando palavras de ramo, conectivos e sufixos, o que sobra é o "nome próprio" da empresa.
+  // Inicial solta ("R A ZANATTA") ou dois nomes ou mais ("JOLVANI GAUER") → pode ser gente.
+  const resto = fichasNome(r).filter((t) => !VAZIAS.has(t) && !NEGOCIO.test(t) && !/^\d+$/.test(t));
+  return resto.length <= 1 && !resto.some((t) => t.length === 1);
 }
+export const razaoComNomeDePessoa = (razao, natureza) => !nomeDeEmpresaSeguro(razao, natureza);
 
 const CLASSE_FISCAL = /EXECU[CÇ][AÃ]O FISCAL/i, JUIZADO = /JUIZADO ESPECIAL/i;
 const POLO = { P: "PASSIVO", A: "ATIVO" };
@@ -70,13 +97,15 @@ function linkOficial(u) {
 // rapida: um pedido só, sem escolher tribunal (o DJEN devolve de todos), filtrado aqui pelos tribunais
 // da cidade. Para a maioria das lojas (menos de 100 publicações) já é o resultado completo, com 1 pedido
 // em vez de 3. É o que a varredura do navegador usa para colorir o mapa.
-export async function consultarEmpresa({ razao, cnpj, comarca, tribunais }, pedir, aoProgresso, { emParalelo = false, paginas = PAGINAS, rapida = false } = {}) {
+export async function consultarEmpresa({ razao, cnpj, comarca, tribunais, natureza }, pedir, aoProgresso, { emParalelo = false, paginas = PAGINAS, rapida = false } = {}) {
   let cortado = false;
   // Quando um tribunal tem mais publicações do que dá para ler, guarda a data da mais antiga lida:
   // a lista só está completa daí em diante. Empresa grande (banco, rede) esgota 500 publicações do
   // estado em poucos dias, e sem esse aviso pareceria ter quase nenhum processo.
   const cortes = [];
   const alvo = normalNome(razao);
+  const ehAlvo = (nome) => normalNome(nome) === alvo;
+  const ehParte = (it) => (it.destinatarios || []).some((d) => ehAlvo(d.nome));
   const porProcesso = new Map();
   let publicacoes = 0, descartadas = 0, foraDaComarca = 0, feitos = 0;
   async function lerTribunal(tribunal) {   // tribunal null = todos de uma vez (modo rápido)
@@ -92,7 +121,7 @@ export async function consultarEmpresa({ razao, cnpj, comarca, tribunais }, pedi
         // Só conta quando a empresa é PARTE (destinatária). Mencionada só no texto, ela costuma ser
         // terceira (ex.: empregadora mandada descontar pensão de alguém) ou é um sobrenome comum.
         if (!tribunais.includes(it.siglaTribunal)) continue;   // modo rápido: tribunal de outro estado
-        if (!ehParte(it, alvo)) { descartadas++; continue; }
+        if (!ehParte(it)) { descartadas++; continue; }
         if (comarca && !semAcento(it.nomeOrgao || "").toUpperCase().includes(comarca)) { foraDaComarca++; continue; }
         const numero = it.numeroprocessocommascara || it.numero_processo;
         const p = porProcesso.get(numero) || { numero, tribunal: it.siglaTribunal, classe: it.nomeClasse, orgao: it.nomeOrgao, datas: [], partes: new Map() };
@@ -100,7 +129,7 @@ export async function consultarEmpresa({ razao, cnpj, comarca, tribunais }, pedi
         // Guarda o link da publicação mais recente: é o documento que prova o processo.
         if (!p.ultima || it.data_disponibilizacao >= p.ultima) { p.ultima = it.data_disponibilizacao; p.link = linkOficial(it.link) || p.link; }
         for (const d of it.destinatarios || []) {
-          const daEmpresa = normalNome(d.nome) === alvo;
+          const daEmpresa = ehAlvo(d.nome);
           const chave = daEmpresa ? "__empresa" : normalNome(d.nome);
           if (!p.partes.has(chave)) p.partes.set(chave, daEmpresa
             ? { nome: razao, tipo_pessoa: "JURIDICA", cnpj, polo: POLO[d.polo] || null }
