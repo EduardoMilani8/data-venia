@@ -8,7 +8,7 @@ import { razaoComNomeDePessoa } from "./dados/djen.js";
 const CENTRO_PADRAO = { lat: -23.5503, lng: -46.6339, nome: "Centro de São Paulo" };
 const FONTE = ["Montserrat Medium"];
 const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const celular = () => innerWidth <= 720;
+const celular = () => innerWidth <= 900;   // mesmo corte do CSS: até aqui a ficha é a folha de baixo
 
 // Tudo o que muda entre dia e noite no mapa fica aqui.
 const VISUAL = {

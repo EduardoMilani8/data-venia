@@ -433,8 +433,9 @@ body.gaveta-aberta .resumo { opacity: 0; transform: translateY(-10px); pointer-e
 .maplibregl-ctrl-group { background: var(--painel-forte); border: 1px solid var(--linha); box-shadow: none !important; }
 :root:not([data-tema="claro"]) .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(1) opacity(0.8); }
 
-/* ---------- Celular: gaveta vira folha de baixo ---------- */
-@media (max-width: 720px) {
+/* ---------- Celular e tablet em pé: gaveta vira folha de baixo ----------
+   Até 900 px: no tablet (768 px) a ficha lateral cobria a busca e os botões. */
+@media (max-width: 900px) {
   .resumo { top: auto; bottom: 128px; right: 16px; padding: 9px 13px; gap: 14px; }
   .resumo .num { font-size: 19px; }
   /* Folha de baixo: abre na metade (a loja tocada continua à vista em cima) e expande pela alça. */

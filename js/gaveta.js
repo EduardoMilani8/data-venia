@@ -56,7 +56,7 @@ export function fecharGaveta() {
 // ---------- Alça (celular): a ficha abre na metade da tela; arrastar para cima expande, para baixo
 // recolhe ou fecha. Tocar na alça alterna entre metade e tela cheia (vale também pelo teclado).
 const alca = document.getElementById("gaveta-alca");
-const ehFolha = () => matchMedia("(max-width: 720px)").matches;
+const ehFolha = () => matchMedia("(max-width: 900px)").matches;
 function cheia(sim) {
   gaveta.classList.toggle("cheia", sim);
   alca.setAttribute("aria-label", sim ? "Recolher a ficha" : "Expandir a ficha");
