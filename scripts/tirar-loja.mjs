@@ -28,12 +28,14 @@ if (achados.length !== 1) {
 }
 const loja = achados[0];
 
-await writeFile(arqLugares, JSON.stringify(lugares.filter((l) => l !== loja)));
-
+// Primeiro a anotação, depois o arquivo público: se a anotação falhar (pasta dados-reais/ ausente), nada
+// muda; na ordem inversa, a loja sumiria do site e voltaria na próxima geração da cidade.
 const arqFora = "dados-reais/fora-do-mapa.json";
 const fora = await readFile(arqFora, "utf8").then(JSON.parse, () => []);
 fora.push({ cidade: slug, id: loja.id, nome: loja.nome, cnpj: loja.cnpj, motivo, quando: new Date().toISOString().slice(0, 10) });
 await writeFile(arqFora, JSON.stringify(fora, null, 1));
+
+await writeFile(arqLugares, JSON.stringify(lugares.filter((l) => l !== loja)));
 
 const arqIndice = "lugares/cidades.json";
 const indice = JSON.parse(await readFile(arqIndice, "utf8"));
