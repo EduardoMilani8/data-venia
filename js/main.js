@@ -653,7 +653,7 @@ function montarBusca() {
       .slice(0, 8);
     lista.innerHTML = achados.length
       ? achados.map((e) => `<button class="busca-item" role="option" data-eid="${e.id}">
-          <span><strong>${esc(e.nome)}</strong><small>${esc(e.tipo)}, ${rotuloBusca(e)}</small></span></button>`).join("")
+          <span><strong>${esc(e.nome)}</strong><small>${esc(e.tipo)}, a ${formatarDistancia(distanciaMetros(estado.centro, e))}, ${rotuloBusca(e)}</small></span></button>`).join("")
       : `<div class="busca-item"><span>Nenhuma empresa com esse nome por perto.</span></div>`;
     lista.hidden = false;
   });
