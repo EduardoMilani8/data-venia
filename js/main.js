@@ -948,7 +948,16 @@ function mostrarForaDaCobertura(centro, cidades) {
     ? `Não deu para saber onde você está. ${centro.falha}`
     : "O Data Venia ainda não chegou aqui.";
   const perto = (c) => (centro.falha ? "" : ` <small>a ${formatarDistancia(distanciaMetros(centro, c))}</small>`);
-  const ordem = centro.falha ? cidades : [...cidades].sort((a, b) => distanciaMetros(centro, a) - distanciaMetros(centro, b));
+  // Com centenas de cidades, a lista mostra 6: as mais perto, ou, sem localização ou a mais de 100 km de
+  // qualquer uma (outro estado), as com mais lojas no mapa.
+  const MOSTRAR = 6;
+  const porDistancia = centro.falha ? [] : [...cidades].sort((a, b) => distanciaMetros(centro, a) - distanciaMetros(centro, b));
+  const longe = !porDistancia.length || distanciaMetros(centro, porDistancia[0]) > 100_000;
+  const ordem = (longe ? [...cidades].sort((a, b) => b.lugares - a.lugares) : porDistancia).slice(0, MOSTRAR);
+  const intro = caixa.querySelector("p");
+  intro.textContent = cidades.length > MOSTRAR
+    ? `Por enquanto, ele cobre ${cidades.length} cidades. ${longe ? "As com mais lojas no mapa:" : "As mais perto de você:"}`
+    : "Por enquanto, ele mostra as lojas destas cidades:";
   caixa.querySelector(".fora-cidades").innerHTML = ordem.map((c) => {
     const url = new URL(location.pathname, location.origin);
     url.searchParams.set("lat", c.lat); url.searchParams.set("lng", c.lng); url.searchParams.set("nome", `Centro de ${c.nome}`);
