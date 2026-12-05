@@ -32,15 +32,24 @@ export async function cidadesCobertas() {
   return indice;
 }
 
-// Lojas a até 2 km, da cidade mais perto que cubra a posição. Caminho relativo: funciona em
-// localhost e em eduardomilani8.github.io/data-venia/.
+// Lojas a até 2 km da pessoa. Perto da divisa (Porto Alegre e Canoas, por exemplo) os 2 km caem em mais de
+// uma cidade: vale toda cidade cujo alcance chega até lá (no máximo as 3 mais perto), e as lojas se juntam.
+// Caminho relativo: funciona em localhost e em eduardomilani8.github.io/data-venia/.
+const CIDADES_POR_VEZ = 3;
+const arquivoDe = (slug) => {
+  if (!arquivos.has(slug)) arquivos.set(slug, json(`lugares/${slug}.json`).catch((e) => { arquivos.delete(slug); throw e; }));
+  return arquivos.get(slug);
+};
 async function lugaresPerto(centro) {
   const cidades = await cidadesCobertas();
-  const cidade = cidades.map((c) => [distancia(centro, c), c]).filter(([d, c]) => d <= c.raio).sort((a, b) => a[0] - b[0])[0]?.[1];
-  if (!cidade) throw new ForaDaCobertura(cidades);
-  if (!arquivos.has(cidade.slug)) arquivos.set(cidade.slug, json(`lugares/${cidade.slug}.json`).catch((e) => { arquivos.delete(cidade.slug); throw e; }));
-  const lugares = await arquivos.get(cidade.slug);
-  return lugares.filter((e) => distancia(centro, e) <= RAIO_LOJAS).map((e) => ({ ...e, consultado: false, processos: [] }));
+  const perto = cidades.map((c) => [distancia(centro, c), c]).filter(([d, c]) => d <= c.raio + RAIO_LOJAS)
+    .sort((a, b) => a[0] - b[0]).slice(0, CIDADES_POR_VEZ).map(([, c]) => c);
+  if (!perto.length) throw new ForaDaCobertura(cidades);
+  const lugares = (await Promise.all(perto.map((c) => arquivoDe(c.slug)))).flat();
+  const achados = lugares.filter((e) => distancia(centro, e) <= RAIO_LOJAS);
+  // Dentro do alcance de uma cidade, mas sem nenhuma loja a 2 km (zona rural, cidade com poucas lojas no mapa).
+  if (!achados.length && !perto.some((c) => distancia(centro, c) <= c.raio)) throw new ForaDaCobertura(cidades);
+  return achados.map((e) => ({ ...e, consultado: false, processos: [] }));
 }
 
 // "2023-03-11" sozinho vira meia-noite em UTC, que no Brasil ainda é dia 10. Lê como data local.
