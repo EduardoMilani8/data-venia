@@ -6,3 +6,6 @@ node_modules/
 
 # Dados reais ficam só na máquina (ver README)
 dados-reais/
+
+# Configurações locais do Claude Code (permissões desta máquina) não vão para o repositório público
+.claude/settings.local.json
