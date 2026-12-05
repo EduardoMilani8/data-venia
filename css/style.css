@@ -103,6 +103,7 @@ button { font: inherit; color: inherit; }
 .intro-sub { color: var(--texto-2); max-width: 46ch; }
 /* Fora das cidades cobertas: a abertura lista as cidades que existem */
 .fora { display: grid; gap: 14px; justify-items: center; margin-top: 18px; }
+.fora[hidden] { display: none; }
 .fora p { margin: 0; color: var(--texto-2); }
 .fora-cidades { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; width: min(320px, 100%); }
 .fora-cidades a {
