@@ -25,7 +25,8 @@ async function carregarCidades() {
   return (await Promise.all(arquivos.map((f) => readFile(join(RAIZ, "dados-reais", f), "utf8").then(JSON.parse)))).flat();
 }
 async function empresasReais(lat, lng) {
-  cidades ??= await carregarCidades();
+  // Vazio não fica guardado: depois de rodar os scripts, o servidor acha as cidades sem reiniciar.
+  if (!cidades?.length) cidades = await carregarCidades();
   if (!cidades.length) {
     const e = new Error("Nenhum dados-reais/cidade-*.json. Rode os scripts/ (veja o README).");
     e.status = 501;
@@ -35,8 +36,14 @@ async function empresasReais(lat, lng) {
   return cidades.filter((e) => Math.hypot((e.lng - lng) * kx, (e.lat - lat) * 110540) <= RAIO_METROS);
 }
 
-createServer(async (req, res) => {
-  const url = new URL(req.url, `http://${req.headers.host}`);
+// Endereço malformado ("/%", Host estranho) respondia com uma exceção que derrubava o processo.
+createServer((req, res) => atender(req, res).catch(() => { if (!res.headersSent) res.writeHead(400).end("Pedido inválido"); else res.end(); }))
+  // Só neste computador: /api/empresas entrega os processos baixados, que não devem ir para a rede de casa.
+  // Para abrir no celular pelo Wi-Fi, rode com HOST=0.0.0.0 (sabendo que fica visível na rede).
+  .listen(PORTA, process.env.HOST || "127.0.0.1", () => console.log(`Data Venia em http://localhost:${PORTA}`));
+
+async function atender(req, res) {
+  const url = new URL(req.url, "http://localhost");
 
   if (url.pathname === "/api/empresas") {
     try {
@@ -60,4 +67,4 @@ createServer(async (req, res) => {
   } catch {
     res.writeHead(404).end("Não encontrado");
   }
-}).listen(PORTA, () => console.log(`Data Venia em http://localhost:${PORTA}`));
+}
