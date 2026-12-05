@@ -70,6 +70,10 @@ Depois, `npm start` e abra `http://localhost:5173/?modo=api`.
 
 ## Uso responsável
 
+A página [Sobre](sobre.html) explica ao público de onde vêm os dados, como a loja é ligada à empresa e o que fica (e o que não fica) guardado.
+
+**Correções:** o e-mail de correção fica só em `js/contato.js` (`EMAIL_CORRECOES`). Enquanto estiver vazio, o site não mostra convite para escrever. Quando chegar um pedido, `node scripts/tirar-loja.mjs <cidade> "<código da loja>" "<motivo>"` tira a loja de `lugares/<cidade>.json` na hora e anota em `dados-reais/fora-do-mapa.json`, para ela não voltar ao gerar a cidade de novo. Depois é só commit e push de `lugares/`.
+
 Processo público não é sentença. Ter processos é comum, principalmente para empresas grandes, e muitos terminam arquivados ou em acordo.
 O app mostra contexto junto com cada número, oculta nomes de pessoas físicas e é feito para curiosidade, não para expor ninguém.
 
