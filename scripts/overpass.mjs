@@ -22,9 +22,13 @@ export function areaDaCidade(argv) {
 net.setDefaultAutoSelectFamilyAttemptTimeout(3000);
 
 // O Overpass é público e às vezes lota: tenta de novo com espera crescente, alternando servidores.
-const SERVIDORES = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+const SERVIDORES = [
+  "https://overpass-api.de/api/interpreter",
+  "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+  "https://overpass.kumi.systems/api/interpreter",
+];
 export async function perguntar(consulta) {
-  for (let i = 0, espera = 5000; i < 6; i++, espera *= 2) {
+  for (let i = 0, espera = 5000; i < 8; i++, espera = Math.min(espera * 2, 60_000)) {
     const url = SERVIDORES[i % SERVIDORES.length];
     try {
       const r = await fetch(url, {
@@ -32,12 +36,19 @@ export async function perguntar(consulta) {
         headers: { "content-type": "application/x-www-form-urlencoded", "user-agent": "data-venia/0.1 (projeto pessoal)" },
         body: "data=" + encodeURIComponent(consulta),
       });
-      if (r.ok) return r.json();
-      console.warn(`  ${new URL(url).host} respondeu ${r.status}; nova tentativa em ${espera / 1000}s`);
+      if (r.ok) {
+        // Servidor quebrado responde 200 com uma página de erro em HTML; consulta que estourou o tempo vem
+        // com "remark" de erro e só parte dos dados. As duas contam como falha: tenta o próximo servidor.
+        const texto = await r.text();
+        let dados = null;
+        try { dados = JSON.parse(texto); } catch { /* HTML de erro */ }
+        if (dados && !/error/i.test(dados.remark || "")) return dados;
+        console.warn(`  ${new URL(url).host} respondeu com erro (${(dados?.remark || texto).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").slice(0, 90)}); nova tentativa em ${espera / 1000}s`);
+      } else console.warn(`  ${new URL(url).host} respondeu ${r.status}; nova tentativa em ${espera / 1000}s`);
     } catch (e) {
       console.warn(`  ${new URL(url).host} falhou (${e.cause?.code || e.message}); nova tentativa em ${espera / 1000}s`);
     }
     await new Promise((ok) => setTimeout(ok, espera));
   }
-  throw new Error("Overpass indisponível depois de 6 tentativas");
+  throw new Error("Overpass indisponível depois de 8 tentativas");
 }
