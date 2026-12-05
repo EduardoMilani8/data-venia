@@ -388,11 +388,16 @@ function comecarVarredura() {
   pararVarredura?.();
   for (const [e, dados] of jaGuardadas(estado.empresas)) aplicarResultado(e, dados);
   estado.varredura = "rodando";
-  pararVarredura = iniciarVarredura(estado.empresas, estado.centro, aplicarResultado, () => {
-    estado.varredura = "parada";
+  clearTimeout(religar);
+  pararVarredura = iniciarVarredura(estado.empresas, estado.centro, aplicarResultado, ({ falhou } = {}) => {
+    estado.varredura = falhou ? "falhou" : "parada";
+    // DJEN fora: tenta de novo sozinho daqui a 2 minutos, ou assim que a conexão voltar.
+    if (falhou) religar = setTimeout(() => estado.varredura === "falhou" && comecarVarredura(), 120_000);
     atualizarResumo();
   });
 }
+let religar = null;
+addEventListener("online", () => { if (estado.varredura === "falhou") comecarVarredura(); });
 
 // ---------- Abertura que espera as vizinhas ----------
 // No modo ao vivo, a tela de abertura segura até as lojas mais perto da pessoa terem processos,
@@ -411,7 +416,7 @@ function esperarVizinhas(status) {
     const vigia = setInterval(() => {
       const n = prontas();
       status.textContent = `Consultando o Diário de Justiça das lojas mais perto… ${n} de ${alvo.length}`;
-      if (n === alvo.length || Date.now() - t0 > ESPERA_MAX_MS || estado.varredura === "parada") {
+      if (n === alvo.length || Date.now() - t0 > ESPERA_MAX_MS || estado.varredura !== "rodando") {
         clearInterval(vigia);
         ok();
       }
@@ -566,6 +571,15 @@ function mostrarVarredura(caixa) {
   const faltam = estado.empresas.filter((e) => e.consultado === false).length;
   const abrirParaVer = estado.empresas.filter((e) => e.parcial && !processosVisiveis(e).length).length;
   linha.classList.toggle("completa", faltam === 0);
+  linha.classList.toggle("falhou", estado.varredura === "falhou" && faltam > 0);
+  if (estado.varredura === "falhou" && faltam > 0) {
+    linha.querySelector(".varredura-texto").innerHTML =
+      `O Diário de Justiça não está respondendo agora, e ${faltam} de ${total} lojas ficaram sem consulta. ` +
+      `<button type="button" class="varredura-tentar">Tentar de novo</button>`;
+    linha.querySelector(".varredura-tentar").onclick = () => { comecarVarredura(); atualizarResumo(); };
+    linha.querySelector(".varredura-barra i").style.width = `${((total - faltam) / Math.max(1, total)) * 100}%`;
+    return;
+  }
   linha.querySelector(".varredura-texto").textContent = faltam === 0
     ? `Todas as ${total} lojas consultadas no DJEN`
     : `${total - faltam} de ${total} lojas consultadas${estado.varredura === "rodando" ? ", das mais próximas para as mais longe" : ""}. O anel marca as que faltam.`;

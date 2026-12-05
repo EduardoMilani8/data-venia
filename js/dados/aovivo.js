@@ -14,7 +14,8 @@ import { converterProcesso, maisRecentes } from "./converter.js";
 
 const VALIDADE_MS = 24 * 3600 * 1000;
 const PAUSA_LIMITE_S = 15;           // espera quando o DJEN responde 429; o cabeçalho de reset não é exposto ao navegador
-const TENTATIVAS = 6;
+const TENTATIVAS_LIMITE = 6;        // 429: o limite passa sozinho
+const TENTATIVAS_FALHA = 3;         // sem resposta ou erro do servidor: não adianta insistir muito
 const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
 // Um pedido que não responde nunca seguraria a gaveta girando e a varredura parada para sempre.
 // A busca fria do DJEN leva ~15 s; passou disso com folga, conta como falha de rede e tenta de novo.
@@ -58,16 +59,30 @@ function criarPedir(busca) {
       if (busca.encerrada) throw new Error("Consulta encerrada.");
       const aoAviso = (t) => busca.aoAviso?.(t);
       await aguardarVez(busca, aoAviso);
+      // Sem resposta (rede caiu, prazo estourou, bloqueio sem CORS) ou erro do servidor: poucas tentativas
+      // e com contagem na tela. O 429 (limite) tem mais paciência: é passageiro por definição.
+      const pausa = async (seg, texto) => { for (let f = seg; f > 0; f--) { aoAviso?.(`${texto} Tentando de novo em ${f}s…`); await espera(1000); } };
       let r;
       try { r = await fetch(url, { headers: { Accept: "application/json" }, signal: sinalComPrazo(PRAZO_PEDIDO_MS) }); }
-      catch { if (tentativa >= TENTATIVAS) throw new Error("Sem conexão com o DJEN."); await espera(2000 * tentativa); continue; }
-      if (r.ok) return r.json();
-      if ((r.status === 429 || r.status >= 500) && tentativa < TENTATIVAS) {
-        const s = r.status === 429 ? PAUSA_LIMITE_S : 3 * tentativa;
-        for (let falta = s; falta > 0; falta--) { aoAviso?.(r.status === 429 ? `O DJEN pediu uma pausa. Continuando em ${falta}s…` : `O DJEN está instável. Tentando de novo em ${falta}s…`); await espera(1000); }
+      catch {
+        if (tentativa >= TENTATIVAS_FALHA) throw new Error("O Diário de Justiça não respondeu. Pode estar fora do ar ou sem conexão aqui.");
+        await pausa(3 * tentativa, "O Diário de Justiça não respondeu.");
         continue;
       }
-      throw new Error(`O DJEN respondeu ${r.status}.`);
+      if (r.status === 429 && tentativa < TENTATIVAS_LIMITE) {
+        for (let falta = PAUSA_LIMITE_S; falta > 0; falta--) { aoAviso?.(`O DJEN pediu uma pausa. Continuando em ${falta}s…`); await espera(1000); }
+        continue;
+      }
+      if (r.status >= 500 && tentativa < TENTATIVAS_FALHA) { await pausa(3 * tentativa, "O Diário de Justiça está instável."); continue; }
+      if (r.ok) {
+        // Página de erro em HTML com status 200 também acontece: conta como instabilidade.
+        try { return await r.json(); } catch {
+          if (tentativa >= TENTATIVAS_FALHA) throw new Error("O Diário de Justiça respondeu algo inesperado.");
+          await pausa(3 * tentativa, "O Diário de Justiça respondeu algo inesperado.");
+          continue;
+        }
+      }
+      throw new Error(r.status >= 500 ? `O Diário de Justiça está instável (erro ${r.status}). Tente daqui a pouco.` : `O Diário de Justiça recusou a consulta (erro ${r.status}).`);
     }
   };
 }
@@ -153,6 +168,7 @@ export function iniciarVarredura(empresas, centro, aoResultado, aoTerminar) {
   const kx = Math.cos((centro.lat * Math.PI) / 180);
   const dist = (e) => Math.hypot((e.lng - centro.lng) * kx, e.lat - centro.lat);
   const fila = empresas.filter((e) => e.consultado === false && e.busca).sort((a, b) => dist(a) - dist(b));
+  let falhou = false;
   (async () => {
     let falhasSeguidas = 0;
     try {
@@ -164,13 +180,14 @@ export function iniciarVarredura(empresas, centro, aoResultado, aoTerminar) {
           aoResultado(e, await buscarAoVivo(e, { tipo: "fundo" }));
           falhasSeguidas = 0;
         } catch {
-          // Fica cinza e segue. Muitas falhas seguidas = o DJEN está fora; desiste por agora.
-          if (++falhasSeguidas >= 3) return;
-          await espera(10_000);
+          // Uma falha pode ser só daquela empresa (nome genérico demais dá 500). Duas seguidas = o DJEN
+          // está fora ou inacessível daqui: desiste por agora e avisa (main.js tenta de novo depois).
+          if (++falhasSeguidas >= 2) { falhou = true; return; }
+          await espera(5_000);
         }
       }
     } finally {
-      if (!parada) aoTerminar?.();
+      if (!parada) aoTerminar?.({ falhou });
     }
   })();
   return () => { parada = true; };
