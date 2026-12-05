@@ -1,4 +1,5 @@
 import { TIPOS_PROCESSO } from "./dados/demo.js";
+import { EMAIL_CORRECOES, linkCorrecao } from "./contato.js";
 
 const gaveta = document.getElementById("gaveta");
 const conteudo = document.getElementById("gaveta-conteudo");
@@ -122,6 +123,7 @@ export function abrirGaveta(emp, processos, leitura, cat, fecharCb, comoAutora =
     </div>`}
     ${secaoAutora(comoAutora)}
     ${n || comoAutora.length ? `<p class="aviso-partes">Nomes de pessoas físicas ficam ocultos. Ter processo não significa culpa: muitos são arquivados ou terminam em acordo.</p>` : ""}
+    ${rodape(emp)}
   `;
 
   conteudo.querySelectorAll(".proc-botao").forEach((b) =>
@@ -145,6 +147,15 @@ export function abrirGaveta(emp, processos, leitura, cat, fecharCb, comoAutora =
   mostrar();
   gaveta.scrollTop = 0;
   gaveta.focus({ preventScroll: true });
+}
+
+// Fim da ficha: como o site funciona e, quando houver e-mail, o convite para corrigir esta ficha.
+function rodape(emp) {
+  const link = linkCorrecao(emp);
+  const correcao = link
+    ? ` Encontrou algo errado nesta ficha? Escreva para <a href="${esc(link)}">${esc(EMAIL_CORRECOES)}</a>.`
+    : "";
+  return `<p class="ficha-rodape"><a href="sobre.html">Como o Data Venia liga a loja à empresa</a>.${correcao}</p>`;
 }
 
 // Processos em que a empresa é quem processa: cobranças, execuções, ações contra fornecedores.
