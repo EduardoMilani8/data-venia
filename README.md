@@ -7,7 +7,7 @@ Abra no centro da cidade, toque na loja à sua frente e veja o histórico dela n
 
 > *Data venia* é a expressão que advogados usam para discordar "com a devida licença". Aqui, também é um trocadilho com dados.
 
-**Estado atual:** em teste, com dados reais de **Passo Fundo (RS)**. Em outras cidades o site avisa que ainda não chegou lá e oferece a demonstração, em que empresas, CNPJs e processos são fictícios.
+**Estado atual:** em teste, com dados reais de **332 cidades do Rio Grande do Sul**. Passo Fundo foi revisada à mão; nas outras entram só as ligações loja ↔ empresa de confiança alta. Fora delas o site avisa que ainda não chegou lá e oferece a demonstração, em que empresas, CNPJs e processos são fictícios.
 
 Como funciona: as lojas de cada cidade e a empresa por trás de cada uma (loja ↔ CNPJ) ficam em `lugares/<cidade>.json`, publicados com o site. Os processos são buscados na hora, pelo navegador de quem usa, no Diário de Justiça Eletrônico Nacional (DJEN) do CNJ. Não há servidor: o site é estático.
 
@@ -59,6 +59,19 @@ Os scripts em `scripts/` montam os dados de uma cidade. Tudo fica em `dados-reai
 | 5 | `node scripts/djen.mjs dados-reais/casamento-passo-fundo.json --max 1000` | Busca os processos de graça no [DJEN](https://comunica.pje.jus.br) do CNJ (TJRS, TRT4 e TRF4, só a comarca da cidade), com cache por empresa |
 | 5′ | `node --env-file=.env scripts/processos.mjs …` | Alternativa paga ([BuscaProcessos](https://buscaprocessos.app.br)), com valor da causa e histórico completo |
 | 6 | `node scripts/cidade.mjs dados-reais/casamento-passo-fundo.json` | Junta tudo no formato do app |
+
+**O RS inteiro de uma vez:** em vez de repetir os passos 1 a 4 para cada cidade,
+
+```bash
+node scripts/rs.mjs municipios                               # lista oficial dos 497 municípios (OSM, código IBGE)
+curl -LO https://download.geofabrik.de/south-america/brazil/sul-latest.osm.pbf   # extrato do Sul (~430 MB)
+node scripts/rs-mapa.mjs sul-latest.osm.pbf                  # lojas e ruas de cada município (~1 min)
+scripts/receita.sh 2026-11 UF:RS dados-reais/receita-rs      # Receita do estado numa leitura só (horas)
+node scripts/receita-por-cidade.mjs dados-reais/receita-rs   # separa por município
+node scripts/rs.mjs gerar                                    # casamento e publicação de cada cidade (~3 min)
+```
+
+Passo Fundo, revisada à mão, fica de fora do lote. Cidade sem nenhuma ligação de confiança alta não é publicada.
 
 **Onde correm os processos de cada cidade:** a maioria dos municípios não é sede de comarca (no RS, 164 de 497), e a Justiça do Trabalho e a Federal têm mapas próprios. `scripts/jurisdicoes-rs.json` diz, para cada município, a comarca do TJRS, a Vara do Trabalho (TRT4) e a subseção federal (TRF4); `cidade.mjs` e `djen.mjs` usam essa tabela para filtrar as publicações. Para atualizar a partir das páginas oficiais dos três tribunais: `node scripts/jurisdicoes.mjs`.
 
