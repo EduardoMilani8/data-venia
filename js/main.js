@@ -338,8 +338,10 @@ function ligarInteracoes() {
     map.getCanvas().style.cursor = "pointer";
     if (estado.hover !== f.id) { marcar("hover", estado.hover, false); estado.hover = f.id; marcar("hover", f.id, true); }
     const q = f.properties.qtd;
+    // Loja ainda não consultada não é "sem processos": ninguém conferiu ainda.
+    const info = f.properties.pendente ? "Ainda não consultada: clique para ver" : q ? `${q} processo${q > 1 ? "s" : ""}` : "Nenhum processo encontrado";
     dica.setLngLat(f.geometry.coordinates)
-      .setHTML(`<strong>${esc(f.properties.nome)}</strong><span>${q ? `${q} processo${q > 1 ? "s" : ""}` : "Sem processos"}</span>`)
+      .setHTML(`<strong>${esc(f.properties.nome)}</strong><span>${info}</span>`)
       .addTo(map);
   });
   map.on("mouseleave", "pontos", () => {
